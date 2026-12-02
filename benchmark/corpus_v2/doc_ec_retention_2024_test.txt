@@ -1,0 +1,1 @@
+Audit access logs must be retained in cold storage for 3 years.

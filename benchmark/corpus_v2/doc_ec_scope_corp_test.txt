@@ -1,0 +1,1 @@
+In the corporate development environment, SSH key authentication is permitted for direct host access.

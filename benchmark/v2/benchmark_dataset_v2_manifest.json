@@ -1,0 +1,73 @@
+{
+  "manifest_version": "2.0.0",
+  "benchmark_phase": "milestone_2_phase_3_2",
+  "certification_status": "UNCERTIFIED_PENDING_HUMAN_ANNOTATION",
+  "summary_counts": {
+    "total_staged_candidates": 168,
+    "total_certified_v2_cases": 0,
+    "total_pending_human_annotation": 168,
+    "total_adjudicated_cases": 0,
+    "total_unresolved_disagreements": 0,
+    "total_legacy_rejected_records": 79
+  },
+  "pre_annotation_distributions": {
+    "verdicts": {
+      "SUPPORTED": 67,
+      "CONTRADICTED": 47,
+      "INSUFFICIENT": 54
+    },
+    "domains": {
+      "hr_policy": 29,
+      "finance_expense": 28,
+      "infosec_cloud": 30,
+      "healthcare_info": 23,
+      "technical_docs": 29,
+      "product_specs": 29
+    },
+    "primary_challenge_categories": {
+      "CAT-09": 7,
+      "CAT-02": 25,
+      "CAT-10": 16,
+      "CAT-05": 10,
+      "CAT-07": 24,
+      "CAT-11": 19,
+      "CAT-01": 18,
+      "CAT-03": 13,
+      "CAT-06": 12,
+      "CAT-08": 9,
+      "CAT-04": 12,
+      "CAT-12": 3
+    },
+    "evidence_dependencies": {
+      "single_chunk": 93,
+      "unrelated_distractor": 20,
+      "conflicting_precedence": 16,
+      "multi_chunk_complementary": 39
+    },
+    "structural_metrics": {
+      "multi_chunk_cases": 64,
+      "temporal_conflict_cases": 12,
+      "entity_mismatch_cases": 24,
+      "scope_and_jurisdiction_cases": 9
+    }
+  },
+  "annotation_progress": {
+    "required_annotators_per_case": 2,
+    "packets_generated": 168,
+    "submissions_received": 0,
+    "completion_percentage": 0.0,
+    "inter_annotator_agreement_ready": false
+  },
+  "leakage_governance": {
+    "total_edges": 51,
+    "confirmed_components_count": 131,
+    "precautionary_components_count": 130,
+    "max_component_size": 3,
+    "partitioning_completed": false
+  },
+  "certification_blockers": [
+    "Independent dual-blind human annotation is pending for all 168 candidate verification packets.",
+    "Human adjudication of inter-annotator disagreements has not yet been conducted.",
+    "Certified BenchmarkCaseV2 records cannot be constructed without authentic human annotator records."
+  ]
+}

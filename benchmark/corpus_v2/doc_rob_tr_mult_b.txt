@@ -1,0 +1,1 @@
+Deploying the bytecode optimizer reduced average service response latency by 28% across all benchmark suites.

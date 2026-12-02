@@ -1,0 +1,1 @@
+The memory caching layer reserves 16 gigabytes of RAM for in-memory session indexes.

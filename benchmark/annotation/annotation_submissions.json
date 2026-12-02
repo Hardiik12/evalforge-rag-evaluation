@@ -1,0 +1,10 @@
+{
+  "schema_version": "2.0.0",
+  "phase": "milestone_2_phase_3_2",
+  "status": "AWAITING_HUMAN_SUBMISSIONS",
+  "total_submissions": 0,
+  "required_total_submissions": 336,
+  "pending_submissions_count": 336,
+  "submissions_by_case": {},
+  "audit_note": "In strict accordance with EvalForge data governance, synthetic annotator identities, automated approvals, and fake human judgments are prohibited. This registry awaits authentic dual-blind human submissions."
+}

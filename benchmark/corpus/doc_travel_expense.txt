@@ -1,0 +1,11 @@
+Corporate Travel, Flight Reservations, and Expense Reimbursement Standards
+
+[Section 1: Domestic Travel Guidelines, Lodging Caps, and Meal Allowances]
+All domestic corporate travel must be booked through the Navan corporate portal at least 14 calendar days prior to departure. Nightly hotel rates are capped at $250 in Tier-1 metropolitan areas (San Francisco, New York, London, Tokyo) and $175 in other standard locations. Employees receive a flat daily per diem meal allowance of $75 for domestic trips, which does not require itemized meal receipts.
+
+[Section 2: International Airfare Class Authorizations and Flight Approvals]
+For international itineraries exceeding 8 continuous hours of flight duration, travelers are authorized to book Premium Economy or Business Class with prior written sign-off from their department Vice President. All international flights under 8 continuous hours must strictly be booked in standard Economy Class. Any flight booked outside the preferred corporate portal will not be reimbursed without CFO approval.
+
+[Section 3: Expense Submission Timelines, Currency Conversion, and Concur Audit]
+Itemized expense reports must be submitted through SAP Concur within 30 calendar days following the conclusion of travel. Scanned original receipts are mandatory for all non-per-diem expenditures exceeding $25. Currency exchange conversions are automatically calculated based on the official OANDA exchange rate on the transaction date. Submissions beyond 60 days are permanently rejected.
+

@@ -1,0 +1,804 @@
+{
+  "schema_version": "v2_staging",
+  "phase": "milestone_2_phase_3_1",
+  "rejection_count": 79,
+  "classification_breakdown": {
+    "EXTRACTION_BENCHMARK_EXCLUDED": 15,
+    "EXACT_DUPLICATE_DEDUPLICATED": 10,
+    "RETRIEVAL_REQUIRES_REANNOTATION": 44,
+    "INSUFFICIENT_CORPUS_EVIDENCE": 8,
+    "DEMO_FIXTURE_EXCLUDED": 2
+  },
+  "records": [
+    {
+      "record_id": "ext-001",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-002",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-003",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-004",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-005",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-006",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-007",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-008",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-009",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-010",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-011",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-012",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-013",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-014",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "ext-015",
+      "repository": "evalforge-hallucination-detector",
+      "source_file": "benchmark/extraction_benchmark_v1.json",
+      "original_kind": "proposition_extraction",
+      "rejection_classification": "EXTRACTION_BENCHMARK_EXCLUDED",
+      "rejection_reason": "Extraction-only benchmark case evaluating proposition boundary detection. Lacks evidence documents, domain tags, claims, and verification verdicts.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-kw-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'kw-01' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-kw-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'kw-02' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-sem-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'sem-01' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-sem-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'sem-02' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-acronym-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'acronym-01' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-acronym-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'acronym-02' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-hardneg-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'hardneg-01' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-hardneg-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'hardneg-02' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-nomatch-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'nomatch-01' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "bench-nomatch-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1.json",
+      "original_kind": "retrieval_duplicate",
+      "rejection_classification": "EXACT_DUPLICATE_DEDUPLICATED",
+      "rejection_reason": "Exact duplicate of canonical case 'nomatch-02' in benchmark_dataset_v1_1.json. Deduplicated in favor of canonical record.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "kw-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-03",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-04",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-05",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-06",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-07",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-08",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-09",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-10",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-11",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "kw-12",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-03",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-04",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-05",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-06",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-07",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-08",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-09",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-10",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-11",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "sem-12",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-03",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-04",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-05",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-06",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-07",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-08",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-09",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "acronym-10",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-03",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-04",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-05",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-06",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-07",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-08",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-09",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "hardneg-10",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_reannotation_candidate",
+      "rejection_classification": "RETRIEVAL_REQUIRES_REANNOTATION",
+      "rejection_reason": "Retrieval query with verified reference context and corpus document targets, but lacking candidate answers, atomic claim extractions, and verification verdicts. Preserved as a high-potential reannotation asset for Phase 3.2.",
+      "eligible_for_verification": false,
+      "reannotation_potential": true
+    },
+    {
+      "record_id": "nomatch-01",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-02",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-03",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-04",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-05",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-06",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-07",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "nomatch-08",
+      "repository": "rag-evaluation-system",
+      "source_file": "benchmark/benchmark_dataset_v1_1.json",
+      "original_kind": "retrieval_no_match",
+      "rejection_classification": "INSUFFICIENT_CORPUS_EVIDENCE",
+      "rejection_reason": "Retrieval rejection query with null reference context and empty document targets. Corpus contains no evidence to support claim extraction, grounding, or verification.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "leave-001",
+      "repository": "rag-evaluation-system",
+      "source_file": "sample_data/demo_dataset.json",
+      "original_kind": "demo_fixture",
+      "rejection_classification": "DEMO_FIXTURE_EXCLUDED",
+      "rejection_reason": "Synthetic demonstration fixture with empty relevant_document_ids ([]), lacking retrieval targets, claims, and verification ground truth.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    },
+    {
+      "record_id": "remote-001",
+      "repository": "rag-evaluation-system",
+      "source_file": "sample_data/demo_dataset.json",
+      "original_kind": "demo_fixture",
+      "rejection_classification": "DEMO_FIXTURE_EXCLUDED",
+      "rejection_reason": "Synthetic demonstration fixture with empty relevant_document_ids ([]), lacking retrieval targets, claims, and verification ground truth.",
+      "eligible_for_verification": false,
+      "reannotation_potential": false
+    }
+  ]
+}

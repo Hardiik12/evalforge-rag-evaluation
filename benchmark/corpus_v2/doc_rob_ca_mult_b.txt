@@ -1,0 +1,1 @@
+Cryptographic encryption keys stored in hardware modules are automatically rotated every 60 calendar days.

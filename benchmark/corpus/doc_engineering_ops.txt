@@ -1,0 +1,14 @@
+Engineering Operations, On-Call Escalation, and Incident Response Guidelines
+
+[Section 1: On-Call Rotation, PagerDuty Schedules, and Pager Compensation]
+Engineering services operate weekly primary and secondary on-call rotations managed through PagerDuty. Primary on-call engineers receive a flat weekly compensation stipend of $750, plus overtime pay for active paging hours exceeding normal working hours. Secondary on-call engineers receive $250 weekly to guarantee fallback availability. Shift handovers occur every Wednesday at 10:00 AM UTC following the weekly operational review.
+
+[Section 2: Incident Severity Classification and SLA Response Thresholds]
+Incidents are categorized into three distinct operational severity levels. Severity 1 (Sev-1) denotes catastrophic outages or critical customer data impairment; the mandatory response Service Level Agreement (SLA) is 15 minutes, 24/7/365. Severity 2 (Sev-2) denotes major service degradation without total loss of function; the SLA is 60 minutes during standard business hours. Severity 3 (Sev-3) represents minor anomalies with a response SLA of 24 hours.
+
+[Section 3: Incident Commander Protocols and Blameless Postmortems]
+All Sev-1 and critical Sev-2 incidents require the immediate designation of an Incident Commander (IC). The IC manages incident response communications, orchestrates technical workstreams in the incident war room, and interfaces with executive leadership. Following service resolution, a blameless postmortem document must be drafted within 48 hours and reviewed in the weekly engineering postmortem forum to prevent systemic recurrence.
+
+[Section 4: Production Deployment Freezes and Change Advisory Board Review]
+To safeguard system stability, routine production deployments are strictly prohibited after 2:00 PM on Fridays. Additionally, a global production change freeze is enforced annually from December 15 through January 2. Emergency patches during freeze windows require formal architectural review and emergency authorization from the Change Advisory Board (CAB) and Director of Reliability Engineering.
+

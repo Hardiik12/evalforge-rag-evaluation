@@ -1,0 +1,1 @@
+TLS version 1.3 is strictly enforced for all public API endpoints.

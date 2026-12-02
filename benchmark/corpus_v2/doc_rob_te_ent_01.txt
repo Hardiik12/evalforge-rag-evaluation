@@ -1,0 +1,1 @@
+The OmniRouter X500 enterprise router provides 10 Gigabit optical SFP+ uplink ports.

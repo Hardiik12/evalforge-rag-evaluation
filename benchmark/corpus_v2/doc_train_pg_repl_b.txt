@@ -1,0 +1,1 @@
+Standby instances are strictly read-only and will reject any SQL write transaction.

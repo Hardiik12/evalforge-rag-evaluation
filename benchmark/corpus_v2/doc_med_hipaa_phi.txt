@@ -1,0 +1,1 @@
+Covered entities must make reasonable efforts to limit protected health information (PHI) requests to the minimum necessary to accomplish the intended purpose.

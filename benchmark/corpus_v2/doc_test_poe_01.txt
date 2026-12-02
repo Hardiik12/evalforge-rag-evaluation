@@ -1,0 +1,1 @@
+The IP phone supports power over ethernet (PoE) according to IEEE 802.3af standards.

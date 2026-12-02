@@ -1,0 +1,1 @@
+All automated background analytics queries are restricted to 10 concurrent threads, with the exception of system health monitor queries.

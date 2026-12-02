@@ -1,0 +1,1 @@
+High-availability deployment guidelines mandate a minimum of 3 master nodes in any production cluster.

@@ -1,0 +1,1 @@
+Redis cluster mode partitions keyspace automatically across exactly 16384 hash slots.

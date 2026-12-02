@@ -1,0 +1,312 @@
+{
+  "confirmed_edges_count": 51,
+  "all_edges_count": 51,
+  "edges": [
+    {
+      "source_id": "ef2-hr-001",
+      "target_id": "ef2-hr-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_leave'"
+    },
+    {
+      "source_id": "ef2-hr-001",
+      "target_id": "ef2-hr-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_leave'"
+    },
+    {
+      "source_id": "ef2-hr-002",
+      "target_id": "ef2-hr-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_leave'"
+    },
+    {
+      "source_id": "ef2-hr-004",
+      "target_id": "ef2-hr-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_remote'"
+    },
+    {
+      "source_id": "ef2-hr-006",
+      "target_id": "ef2-hr-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_probation'"
+    },
+    {
+      "source_id": "ef2-hr-008",
+      "target_id": "ef2-hr-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_severance'"
+    },
+    {
+      "source_id": "ef2-hr-008",
+      "target_id": "ef2-hr-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_severance'"
+    },
+    {
+      "source_id": "ef2-hr-009",
+      "target_id": "ef2-hr-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_hr_severance'"
+    },
+    {
+      "source_id": "ef2-fin-001",
+      "target_id": "ef2-fin-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_perdiem'"
+    },
+    {
+      "source_id": "ef2-fin-001",
+      "target_id": "ef2-fin-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_perdiem'"
+    },
+    {
+      "source_id": "ef2-fin-002",
+      "target_id": "ef2-fin-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_perdiem'"
+    },
+    {
+      "source_id": "ef2-fin-004",
+      "target_id": "ef2-fin-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_receipts'"
+    },
+    {
+      "source_id": "ef2-fin-006",
+      "target_id": "ef2-fin-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_approvals'"
+    },
+    {
+      "source_id": "ef2-fin-008",
+      "target_id": "ef2-fin-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_depreciation'"
+    },
+    {
+      "source_id": "ef2-fin-008",
+      "target_id": "ef2-fin-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_depreciation'"
+    },
+    {
+      "source_id": "ef2-fin-009",
+      "target_id": "ef2-fin-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_fin_depreciation'"
+    },
+    {
+      "source_id": "ef2-sec-001",
+      "target_id": "ef2-sec-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_passwords'"
+    },
+    {
+      "source_id": "ef2-sec-001",
+      "target_id": "ef2-sec-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_passwords'"
+    },
+    {
+      "source_id": "ef2-sec-002",
+      "target_id": "ef2-sec-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_passwords'"
+    },
+    {
+      "source_id": "ef2-sec-004",
+      "target_id": "ef2-sec-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_cloud_iam'"
+    },
+    {
+      "source_id": "ef2-sec-006",
+      "target_id": "ef2-sec-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_network'"
+    },
+    {
+      "source_id": "ef2-sec-008",
+      "target_id": "ef2-sec-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_crypto'"
+    },
+    {
+      "source_id": "ef2-sec-008",
+      "target_id": "ef2-sec-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_crypto'"
+    },
+    {
+      "source_id": "ef2-sec-009",
+      "target_id": "ef2-sec-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_sec_crypto'"
+    },
+    {
+      "source_id": "ef2-med-001",
+      "target_id": "ef2-med-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_coldchain'"
+    },
+    {
+      "source_id": "ef2-med-001",
+      "target_id": "ef2-med-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_coldchain'"
+    },
+    {
+      "source_id": "ef2-med-002",
+      "target_id": "ef2-med-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_coldchain'"
+    },
+    {
+      "source_id": "ef2-med-004",
+      "target_id": "ef2-med-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_records'"
+    },
+    {
+      "source_id": "ef2-med-006",
+      "target_id": "ef2-med-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_triage'"
+    },
+    {
+      "source_id": "ef2-med-008",
+      "target_id": "ef2-med-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_hipaa'"
+    },
+    {
+      "source_id": "ef2-med-008",
+      "target_id": "ef2-med-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_hipaa'"
+    },
+    {
+      "source_id": "ef2-med-009",
+      "target_id": "ef2-med-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_health_hipaa'"
+    },
+    {
+      "source_id": "ef2-tech-001",
+      "target_id": "ef2-tech-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_postgres'"
+    },
+    {
+      "source_id": "ef2-tech-001",
+      "target_id": "ef2-tech-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_postgres'"
+    },
+    {
+      "source_id": "ef2-tech-002",
+      "target_id": "ef2-tech-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_postgres'"
+    },
+    {
+      "source_id": "ef2-tech-004",
+      "target_id": "ef2-tech-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_kafka'"
+    },
+    {
+      "source_id": "ef2-tech-006",
+      "target_id": "ef2-tech-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_redis'"
+    },
+    {
+      "source_id": "ef2-tech-008",
+      "target_id": "ef2-tech-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_storage'"
+    },
+    {
+      "source_id": "ef2-tech-008",
+      "target_id": "ef2-tech-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_storage'"
+    },
+    {
+      "source_id": "ef2-tech-009",
+      "target_id": "ef2-tech-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_tech_storage'"
+    },
+    {
+      "source_id": "ef2-prod-001",
+      "target_id": "ef2-prod-002",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_display'"
+    },
+    {
+      "source_id": "ef2-prod-001",
+      "target_id": "ef2-prod-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_display'"
+    },
+    {
+      "source_id": "ef2-prod-002",
+      "target_id": "ef2-prod-003",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_display'"
+    },
+    {
+      "source_id": "ef2-prod-004",
+      "target_id": "ef2-prod-005",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_battery'"
+    },
+    {
+      "source_id": "ef2-prod-006",
+      "target_id": "ef2-prod-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_waterproof'"
+    },
+    {
+      "source_id": "ef2-prod-008",
+      "target_id": "ef2-prod-009",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_warranty'"
+    },
+    {
+      "source_id": "ef2-prod-008",
+      "target_id": "ef2-prod-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_warranty'"
+    },
+    {
+      "source_id": "ef2-prod-009",
+      "target_id": "ef2-prod-010",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Shared claim_family_id 'fam_prod_warranty'"
+    },
+    {
+      "source_id": "ec_td_011",
+      "target_id": "ef2-prod-007",
+      "edge_type": "CONFIRMED_SAME_FAMILY",
+      "rationale": "Confirmed paraphrase relationship: both cases evaluate scuba diving water resistance up to 50 meters contradicted by ingress testing"
+    },
+    {
+      "source_id": "ec_test_010",
+      "target_id": "rob-train-011",
+      "edge_type": "PRECAUTIONARY_LEAKAGE_GUARD",
+      "rationale": "Precautionary leakage guard: clinical antibiotic suspension refrigeration at 2-8 \u00b0C across distinct active compounds (Amoxicillin vs Penicillin)"
+    },
+    {
+      "source_id": "ef2-fin-001",
+      "target_id": "rob-train-001",
+      "edge_type": "REJECTED_RELATIONSHIP",
+      "rationale": "Evaluated in Phase 3.0.1 audit: distinct per diem allowances (meals $85 vs lodging $150); verified as non-overlapping"
+    }
+  ]
+}

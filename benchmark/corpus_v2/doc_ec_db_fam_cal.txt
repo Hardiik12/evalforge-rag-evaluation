@@ -1,0 +1,1 @@
+All DataStore engines, including DataStore Core and DataStore Distributed, support full ACID transactions for primary key writes.

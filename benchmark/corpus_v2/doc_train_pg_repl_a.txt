@@ -1,0 +1,1 @@
+PostgreSQL streaming replication operates asynchronously by default across standby instances.

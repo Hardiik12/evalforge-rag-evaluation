@@ -1,0 +1,1 @@
+Privileged users are logged out of management dashboards after a quarter hour of inactivity.

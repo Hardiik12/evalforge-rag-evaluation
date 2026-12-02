@@ -1,0 +1,28 @@
+# Reproducible Linux Execution Environment for Real Sentence Transformers Evaluation
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install minimal build tools
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# Pinned compatible dependencies avoiding NumPy 2.x and Transformers 5.x incompatibilities
+COPY pyproject.toml README.md ./
+COPY app ./app
+COPY benchmark ./benchmark
+COPY benchmarks ./benchmarks
+
+RUN pip install --no-cache-dir \
+    "numpy<2.0" \
+    "torch>=2.2.0,<2.3.0" \
+    "transformers>=4.40,<4.45" \
+    "sentence-transformers>=3.0,<3.4" \
+    -e ".[dev]"
+
+ENV PYTHONUNBUFFERED=1
+
+CMD ["python", "benchmarks/run_retrieval_benchmark.py", "--embedding-type", "sentence-transformers:all-MiniLM-L6-v2"]

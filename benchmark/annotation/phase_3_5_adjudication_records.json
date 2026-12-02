@@ -1,0 +1,20 @@
+{
+  "adjudication_records": {},
+  "adjudicator_profile": {
+    "affiliation": "Institute for Software Verification",
+    "coi_status": "CLEARED",
+    "full_name": "Prof. Clara Higgins",
+    "reviewer_id": "rev_h_003_adj",
+    "role": "adjudicator"
+  },
+  "audit_note": "Adjudication workflow is fully implemented and tested. It will be triggered once independent dual-blind human submissions are collected and discordance is identified.",
+  "epistemic_rubric_version": "2.1.0",
+  "pending_adjudications_count": 0,
+  "phase": "milestone_2_phase_3_5",
+  "schema_version": "2.2.0",
+  "status": "AWAITING_COMPLETED_ANNOTATIONS",
+  "total_adjudications_completed": 0,
+  "total_adjudications_required": 0,
+  "total_disagreements": 0,
+  "total_pilot_cases": 18
+}

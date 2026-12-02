@@ -1,0 +1,65 @@
+{
+  "active_submissions_count": 0,
+  "audit_timestamp": "2026-11-09T14:06:36.378321+00:00",
+  "blocking_reasons": [
+    "No authentic independent human reviewer submissions exist on disk.",
+    "Zero review tasks have been completed by registered reviewers rev_h_001 and rev_h_002.",
+    "Cryptographic attestation and live interactive identity verification have not occurred."
+  ],
+  "campaign_id": "evalforge-m2-phase35-pilot-audit",
+  "campaign_status": "BLOCKED_ON_HUMAN_PARTICIPATION",
+  "entries": [],
+  "governance_note": "In accordance with strict scientific integrity mandates, synthetic annotator identities, automated approvals, and fake human judgments are prohibited. The campaign remains fail-closed until authentic human reviews are collected.",
+  "manifest_version": "2.2.0",
+  "missing_submissions_count": 36,
+  "phase": "milestone_2_phase_3_5",
+  "pilot_cases_count": 18,
+  "pilot_tasks_count": 36,
+  "registered_reviewers_count": 3,
+  "rejected_submissions_count": 0,
+  "reviewer_audit": [
+    {
+      "affiliation": "BioHealth Research Institute",
+      "assigned_slot": "rater_1",
+      "assigned_task_count": 18,
+      "coi_status": "CLEARED",
+      "cryptographic_signature_verified": false,
+      "full_name": "Dr. Alice Vance",
+      "participation_status": "PENDING_LIVE_SESSION",
+      "pseudonym": "reviewer_alpha",
+      "reviewer_id": "rev_h_001",
+      "role": "annotator",
+      "submissions_received": 0,
+      "verification_method": "MANUAL_CREDENTIAL_CHECK"
+    },
+    {
+      "affiliation": "CloudSec Governance Labs",
+      "assigned_slot": "rater_2",
+      "assigned_task_count": 18,
+      "coi_status": "CLEARED",
+      "cryptographic_signature_verified": false,
+      "full_name": "Dr. Bob Sterling",
+      "participation_status": "PENDING_LIVE_SESSION",
+      "pseudonym": "reviewer_beta",
+      "reviewer_id": "rev_h_002",
+      "role": "annotator",
+      "submissions_received": 0,
+      "verification_method": "MANUAL_CREDENTIAL_CHECK"
+    },
+    {
+      "affiliation": "Institute for Software Verification",
+      "assigned_slot": "none",
+      "assigned_task_count": 0,
+      "coi_status": "CLEARED",
+      "cryptographic_signature_verified": false,
+      "full_name": "Prof. Clara Higgins",
+      "participation_status": "PENDING_DISCORDANT_SUBMISSIONS",
+      "pseudonym": "adjudicator_prime",
+      "reviewer_id": "rev_h_003_adj",
+      "role": "adjudicator",
+      "submissions_received": 0,
+      "verification_method": "MANUAL_CREDENTIAL_CHECK"
+    }
+  ],
+  "submissions_received_count": 0
+}

@@ -1,0 +1,72 @@
+{
+  "manifest_version": "2.1.0",
+  "phase": "milestone_2_phase_3_3",
+  "campaign_status": "AWAITING_HUMAN_SUBMISSIONS",
+  "rubric_version": "2.1.0",
+  "total_cases": 168,
+  "completed_human_reviews": 0,
+  "pilot_status": "AWAITING_HUMAN_SUBMISSIONS",
+  "pilot_cases_count": 18,
+  "pilot_completed_reviews": 0,
+  "pilot_agreement": {
+    "total_paired_cases": 0,
+    "raw_agreement": 0.0,
+    "cohens_kappa": null,
+    "is_defined": false,
+    "diagnostic": "INSUFFICIENT_PAIRED_SUBMISSIONS",
+    "per_class_dice": {
+      "SUPPORTED": 1.0,
+      "CONTRADICTED": 1.0,
+      "INSUFFICIENT": 1.0
+    },
+    "confusion_matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      },
+      "INSUFFICIENT": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      }
+    }
+  },
+  "full_campaign_agreement": {
+    "total_paired_cases": 0,
+    "raw_agreement": 0.0,
+    "cohens_kappa": null,
+    "is_defined": false,
+    "diagnostic": "INSUFFICIENT_PAIRED_SUBMISSIONS",
+    "per_class_dice": {
+      "SUPPORTED": 1.0,
+      "CONTRADICTED": 1.0,
+      "INSUFFICIENT": 1.0
+    },
+    "confusion_matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      },
+      "INSUFFICIENT": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0
+      }
+    }
+  },
+  "target_cohens_kappa": 0.85,
+  "generated_at": "2026-11-08T09:42:45.047378+00:00",
+  "governance_note": "Awaiting authentic human annotator submissions. Synthetic human submissions and automated approvals are strictly prohibited."
+}

@@ -1,0 +1,1 @@
+Kafka log segments are retained for a default period of 7 days (168 hours) before eviction. Message compaction retains only the latest record for each key on compacted topics.

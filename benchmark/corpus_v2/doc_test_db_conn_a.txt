@@ -1,0 +1,1 @@
+The maximum client connection pool size is 200 concurrent connections.

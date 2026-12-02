@@ -1,0 +1,1 @@
+The distributed file cluster does not permit connections from unencrypted storage volumes under any operating profile.

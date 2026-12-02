@@ -1,0 +1,1 @@
+Standard 2026 supersedes Data Retention Policy 2024. Audit access logs must be retained in cold storage for 7 years.

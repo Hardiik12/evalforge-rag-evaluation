@@ -1,0 +1,1 @@
+Inactive administrative user accounts are disabled automatically after 45 days of dormancy.

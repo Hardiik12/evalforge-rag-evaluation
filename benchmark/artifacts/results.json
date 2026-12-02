@@ -1,0 +1,6047 @@
+[
+  {
+    "query_id": "kw-01",
+    "query_text": "What is the weekly stipend amount for primary on-call duty?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      28.9034,
+      9.8898,
+      7.7157
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 28.9034,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-02",
+    "query_text": "How many days of paid sick leave are provided before requiring a medical certificate?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      35.99,
+      18.9293,
+      7.5018
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 35.99,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-03",
+    "query_text": "How many consecutive unsuccessful authentication attempts result in an account lock?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      16.9647,
+      10.2805,
+      8.3754
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 16.9647,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "kw-04",
+    "query_text": "What is the nightly hotel cap for corporate lodging in Tier-1 cities?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_hr_policies_c0000",
+      "doc_engineering_ops_c0001"
+    ],
+    "retrieval_scores": [
+      31.8174,
+      7.5534,
+      6.4364
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 31.8174,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-05",
+    "query_text": "What tax form must international vendors provide during onboarding?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000"
+    ],
+    "retrieval_scores": [
+      36.6732,
+      5.926,
+      5.6636
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 36.6732,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-06",
+    "query_text": "What contract value requires a Purchase Order countersigned by the Finance Director?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_engineering_ops_c0003"
+    ],
+    "retrieval_scores": [
+      45.1375,
+      25.5332,
+      6.2521
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 45.1375,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-07",
+    "query_text": "How many weeks of paid parental leave are granted to primary caregivers?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      37.485,
+      22.6025,
+      7.7275
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 37.485,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-08",
+    "query_text": "What is the standard payment terms for verified vendor invoices?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      20.4403,
+      13.5143,
+      10.5972
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 20.4403,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-09",
+    "query_text": "Within how many hours must a blameless postmortem document be drafted?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0002",
+      "doc_travel_expense_c0001",
+      "doc_engineering_ops_c0001"
+    ],
+    "retrieval_scores": [
+      33.9837,
+      10.3661,
+      8.9391
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 33.9837,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-10",
+    "query_text": "What is the daily per diem meal allowance for domestic business travel?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      39.6817,
+      14.7458,
+      9.1801
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 39.6817,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-11",
+    "query_text": "How many free therapy sessions are provided per calendar year via Lyra Health?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      31.5664,
+      12.9326,
+      12.7335
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 31.5664,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-12",
+    "query_text": "What minimum password length is enforced by Okta Single Sign-On?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      32.4614,
+      10.9344,
+      9.3019
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 32.4614,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-01",
+    "query_text": "taking emotional wellness time and accessing psychological counseling sessions",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      15.7164,
+      7.9798,
+      4.2701
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 15.7164,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-02",
+    "query_text": "safeguarding company laptops against unauthorized physical disk inspection while traveling",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0001",
+      "doc_it_security_c0002",
+      "doc_finance_procurement_c0000"
+    ],
+    "retrieval_scores": [
+      16.3827,
+      13.1304,
+      5.9314
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 16.3827,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-03",
+    "query_text": "long-term unpaid sabbatical leave for senior engineers seeking self-renewal",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_hr_policies_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      12.8133,
+      9.2841,
+      8.1995
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 12.8133,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-04",
+    "query_text": "safely disposing of retired servers and destroying confidential storage drives",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001",
+      "doc_engineering_ops_c0001"
+    ],
+    "retrieval_scores": [
+      6.858,
+      0.9655,
+      0.9622
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.25806451612903225
+    },
+    "acceptance_decision": {
+      "top_score": 6.858,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-05",
+    "query_text": "restricting software release pushes ahead of weekend periods to maintain infrastructure availability",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0002",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      10.6245,
+      9.9759,
+      9.2747
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.375
+    },
+    "acceptance_decision": {
+      "top_score": 10.6245,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-06",
+    "query_text": "financial stipend supporting attendance at technical workshops and earning cloud certifications",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_engineering_ops_c0000",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      16.799,
+      7.3341,
+      6.1944
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 16.799,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-07",
+    "query_text": "notifying security response teams promptly after clicking a suspicious email hyperlink",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_finance_procurement_c0001",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      11.5934,
+      11.0836,
+      10.5409
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.8846153846153846
+    },
+    "acceptance_decision": {
+      "top_score": 11.5934,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-08",
+    "query_text": "converting overseas expenditures into home currency on expense filings",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0001",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      13.2955,
+      9.1616,
+      6.5994
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 13.2955,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-09",
+    "query_text": "consequences for failing to reconcile monthly company charge card balances on time",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0002",
+      "doc_hr_policies_c0002",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      12.1344,
+      10.9216,
+      8.5164
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 12.1344,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-10",
+    "query_text": "managing major catastrophic customer outages with designated incident leadership",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      29.2528,
+      11.9745,
+      5.9172
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 29.2528,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-11",
+    "query_text": "assessing privacy and data protection compliance before onboarding external cloud software",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0000",
+      "doc_it_security_c0003"
+    ],
+    "retrieval_scores": [
+      22.4287,
+      11.2992,
+      10.9648
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 22.4287,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-12",
+    "query_text": "mandated encryption tunneling when connecting to enterprise systems from coffee shop WiFi",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_hr_policies_c0001",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      20.4246,
+      9.0294,
+      7.7987
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 20.4246,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-01",
+    "query_text": "What are the requirements for FIDO2 WebAuthn hardware tokens in Okta SSO?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      24.1218,
+      18.3837,
+      9.1994
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 24.1218,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-02",
+    "query_text": "What is the P1 SLA response time for the Incident Commander?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      25.0604,
+      16.1904,
+      14.2785
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 25.0604,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-03",
+    "query_text": "What EDR software is required on corporate macOS endpoints?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      18.0183,
+      13.4719,
+      7.0918
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 18.0183,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "acronym-04",
+    "query_text": "How does FMLA coordinate with paid parental and caregiver leave?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_travel_expense_c0000"
+    ],
+    "retrieval_scores": [
+      31.221,
+      20.6919,
+      6.1515
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 31.221,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-05",
+    "query_text": "What standard dictates end-of-life hardware sanitization for CapEx assets?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0004",
+      "doc_finance_procurement_c0003",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      21.8565,
+      16.2473,
+      5.9365
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 21.8565,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-06",
+    "query_text": "What compliance reports must SaaS vendors supply for security reviews under SOC2?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_travel_expense_c0001",
+      "doc_it_security_c0002"
+    ],
+    "retrieval_scores": [
+      33.8319,
+      14.2642,
+      12.3563
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 33.8319,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-07",
+    "query_text": "When does the Change Advisory Board CAB convene for emergency patches?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      39.9523,
+      15.4019,
+      8.2592
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 39.9523,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-08",
+    "query_text": "What portal is used for Coupa onboarding and PO generation?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0002",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      22.2544,
+      7.1265,
+      7.0281
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 22.2544,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-09",
+    "query_text": "How are SAP Concur exchange rates calculated via OANDA?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_finance_procurement_c0002",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      23.2148,
+      12.7172,
+      11.0796
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 23.2148,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-10",
+    "query_text": "What weekly rotation tool manages primary and secondary pager duty schedules?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      35.9165,
+      10.8418,
+      9.3143
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 35.9165,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-01",
+    "query_text": "What approval is required to fly Business Class on long international flights?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      25.1853,
+      9.904,
+      9.4115
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 25.1853,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-02",
+    "query_text": "When is the scheduled end-of-year deployment freeze window?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0004",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0003"
+    ],
+    "retrieval_scores": [
+      19.7308,
+      13.136,
+      10.7905
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg_at_k": 0.5,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 19.7308,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-03",
+    "query_text": "What compensation is provided for secondary on-call backup engineers?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0001",
+      "doc_engineering_ops_c0003"
+    ],
+    "retrieval_scores": [
+      32.6592,
+      7.3088,
+      5.5234
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 32.6592,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-04",
+    "query_text": "How much paid leave is granted for family caregivers assisting sick relatives?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      27.8197,
+      22.9601,
+      4.714
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 27.8197,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-05",
+    "query_text": "What contract value triggers a required Purchase Order versus a SaaS security review?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      26.3727,
+      17.3678,
+      16.1449
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6934264036172708,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 26.3727,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-06",
+    "query_text": "What is the lodging cap for hotels in standard non-metropolitan locations?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_engineering_ops_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      23.9293,
+      6.6907,
+      6.4206
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 23.9293,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-07",
+    "query_text": "What is the SLA response time for Sev-2 major service degradations during business hours?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      42.4406,
+      17.8432,
+      14.4282
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 42.4406,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-08",
+    "query_text": "Within how many calendar days must travel expenses be submitted before permanent rejection?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0002",
+      "doc_travel_expense_c0000"
+    ],
+    "retrieval_scores": [
+      18.2604,
+      13.784,
+      11.9837
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.8333333333333334
+    },
+    "acceptance_decision": {
+      "top_score": 18.2604,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-09",
+    "query_text": "What is the minimum acquisition cost and useful lifespan defining a CapEx hardware asset?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_it_security_c0000",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      42.1184,
+      11.7297,
+      7.7908
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 42.1184,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-10",
+    "query_text": "When do unused annual leave rollover days permanently expire?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_travel_expense_c0002",
+      "doc_it_security_c0000"
+    ],
+    "retrieval_scores": [
+      18.4948,
+      9.5225,
+      7.9677
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 18.4948,
+      "calibrated_threshold": 18.2604,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "nomatch-01",
+    "query_text": "What is the reimbursement policy for bringing domestic pets to the corporate office?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      17.2248,
+      8.3573,
+      5.3769
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 17.2248,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-02",
+    "query_text": "How many ISO 27001 physical datacenter inspections are conducted annually in Singapore?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0002",
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      7.4176,
+      6.736,
+      6.6736
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 7.4176,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-03",
+    "query_text": "What dental implant and orthodontic subsidy is provided under corporate health plans?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      8.0111,
+      5.8692,
+      4.787
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 8.0111,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-04",
+    "query_text": "What is the corporate matching percentage for employee charitable donations?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      7.8065,
+      7.0143,
+      6.0961
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 7.8065,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-05",
+    "query_text": "How many employee stock options accelerate upon a corporate change of control or IPO?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      8.2896,
+      7.4746,
+      6.0837
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 8.2896,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-06",
+    "query_text": "What is the reimbursement cap for electric vehicle home charging station installation?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_hr_policies_c0000",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      7.4129,
+      4.1186,
+      4.0966
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 7.4129,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-07",
+    "query_text": "Can employees accept corporate supplier holiday gifts valued over $500?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_hr_policies_c0003"
+    ],
+    "retrieval_scores": [
+      8.6744,
+      6.4304,
+      5.0462
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 8.6744,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-08",
+    "query_text": "What are the SLA terms for AWS Direct Connect 100Gbps dedicated fiber cross-connects?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "bm25",
+    "model_metadata": {
+      "type": "lexical_bm25_plus",
+      "delta": 1.0,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_it_security_c0001",
+      "doc_engineering_ops_c0001"
+    ],
+    "retrieval_scores": [
+      8.1544,
+      8.0704,
+      7.8141
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 8.1544,
+      "calibrated_threshold": 18.2604,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "kw-01",
+    "query_text": "What is the weekly stipend amount for primary on-call duty?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0003",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.5256,
+      0.3824,
+      0.3819
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5256,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-02",
+    "query_text": "How many days of paid sick leave are provided before requiring a medical certificate?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.7767,
+      0.4918,
+      0.4345
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.7767,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-03",
+    "query_text": "How many consecutive unsuccessful authentication attempts result in an account lock?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_it_security_c0003"
+    ],
+    "retrieval_scores": [
+      0.4807,
+      0.3501,
+      0.2691
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4807,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-04",
+    "query_text": "What is the nightly hotel cap for corporate lodging in Tier-1 cities?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.4882,
+      0.2722,
+      0.2588
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4882,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-05",
+    "query_text": "What tax form must international vendors provide during onboarding?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.5813,
+      0.4837,
+      0.4035
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5813,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-06",
+    "query_text": "What contract value requires a Purchase Order countersigned by the Finance Director?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.5775,
+      0.4366,
+      0.4005
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5775,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-07",
+    "query_text": "How many weeks of paid parental leave are granted to primary caregivers?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.8453,
+      0.6355,
+      0.3943
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.8453,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-08",
+    "query_text": "What is the standard payment terms for verified vendor invoices?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.5756,
+      0.5524,
+      0.423
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg_at_k": 0.5,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5756,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-09",
+    "query_text": "Within how many hours must a blameless postmortem document be drafted?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.4569,
+      0.3161,
+      0.2444
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4569,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-10",
+    "query_text": "What is the daily per diem meal allowance for domestic business travel?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0002"
+    ],
+    "retrieval_scores": [
+      0.5914,
+      0.3872,
+      0.3361
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5914,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-11",
+    "query_text": "How many free therapy sessions are provided per calendar year via Lyra Health?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      0.5874,
+      0.3485,
+      0.2997
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5874,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-12",
+    "query_text": "What minimum password length is enforced by Okta Single Sign-On?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.6909,
+      0.4201,
+      0.2738
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6909,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-01",
+    "query_text": "taking emotional wellness time and accessing psychological counseling sessions",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      0.4635,
+      0.2628,
+      0.2582
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4635,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-02",
+    "query_text": "safeguarding company laptops against unauthorized physical disk inspection while traveling",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0001",
+      "doc_it_security_c0002",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      0.3591,
+      0.3261,
+      0.2816
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.3591,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-03",
+    "query_text": "long-term unpaid sabbatical leave for senior engineers seeking self-renewal",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.6199,
+      0.434,
+      0.3684
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6199,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-04",
+    "query_text": "safely disposing of retired servers and destroying confidential storage drives",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0004",
+      "doc_engineering_ops_c0003",
+      "doc_it_security_c0003"
+    ],
+    "retrieval_scores": [
+      0.3989,
+      0.251,
+      0.2472
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.3989,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-05",
+    "query_text": "restricting software release pushes ahead of weekend periods to maintain infrastructure availability",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.5018,
+      0.3058,
+      0.2806
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5018,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-06",
+    "query_text": "financial stipend supporting attendance at technical workshops and earning cloud certifications",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.4935,
+      0.4032,
+      0.3433
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4935,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-07",
+    "query_text": "notifying security response teams promptly after clicking a suspicious email hyperlink",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0003",
+      "doc_it_security_c0002",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      0.4441,
+      0.3211,
+      0.1931
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4441,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-08",
+    "query_text": "converting overseas expenditures into home currency on expense filings",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.4928,
+      0.3899,
+      0.301
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4928,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-09",
+    "query_text": "consequences for failing to reconcile monthly company charge card balances on time",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0002",
+      "doc_finance_procurement_c0003",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.5209,
+      0.3871,
+      0.3061
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5209,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-10",
+    "query_text": "managing major catastrophic customer outages with designated incident leadership",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      0.4624,
+      0.429,
+      0.3451
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4624,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-11",
+    "query_text": "assessing privacy and data protection compliance before onboarding external cloud software",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0001",
+      "doc_it_security_c0002"
+    ],
+    "retrieval_scores": [
+      0.4577,
+      0.3892,
+      0.3595
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4577,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-12",
+    "query_text": "mandated encryption tunneling when connecting to enterprise systems from coffee shop WiFi",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_it_security_c0001",
+      "doc_it_security_c0000"
+    ],
+    "retrieval_scores": [
+      0.5217,
+      0.4352,
+      0.3297
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5217,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-01",
+    "query_text": "What are the requirements for FIDO2 WebAuthn hardware tokens in Okta SSO?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.6394,
+      0.5782,
+      0.4016
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6394,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-02",
+    "query_text": "What is the P1 SLA response time for the Incident Commander?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      0.583,
+      0.4607,
+      0.3083
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.583,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-03",
+    "query_text": "What EDR software is required on corporate macOS endpoints?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0000"
+    ],
+    "retrieval_scores": [
+      0.4239,
+      0.3242,
+      0.306
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4239,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "acronym-04",
+    "query_text": "How does FMLA coordinate with paid parental and caregiver leave?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.7371,
+      0.5567,
+      0.3438
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.7371,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-05",
+    "query_text": "What standard dictates end-of-life hardware sanitization for CapEx assets?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0004",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.5432,
+      0.4808,
+      0.3755
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5432,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-06",
+    "query_text": "What compliance reports must SaaS vendors supply for security reviews under SOC2?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0003",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.7093,
+      0.4738,
+      0.4282
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg_at_k": 0.5,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.7093,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-07",
+    "query_text": "When does the Change Advisory Board CAB convene for emergency patches?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0001"
+    ],
+    "retrieval_scores": [
+      0.548,
+      0.4248,
+      0.4235
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.548,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-08",
+    "query_text": "What portal is used for Coupa onboarding and PO generation?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.4485,
+      0.3669,
+      0.3088
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4485,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-09",
+    "query_text": "How are SAP Concur exchange rates calculated via OANDA?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.6411,
+      0.4247,
+      0.3177
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6411,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-10",
+    "query_text": "What weekly rotation tool manages primary and secondary pager duty schedules?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.4824,
+      0.3146,
+      0.2777
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4824,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-01",
+    "query_text": "What approval is required to fly Business Class on long international flights?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0000"
+    ],
+    "retrieval_scores": [
+      0.6131,
+      0.361,
+      0.3059
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6131,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-02",
+    "query_text": "When is the scheduled end-of-year deployment freeze window?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.6256,
+      0.3928,
+      0.2439
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6256,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-03",
+    "query_text": "What compensation is provided for secondary on-call backup engineers?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_hr_policies_c0003"
+    ],
+    "retrieval_scores": [
+      0.6257,
+      0.3483,
+      0.3272
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6257,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-04",
+    "query_text": "How much paid leave is granted for family caregivers assisting sick relatives?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.655,
+      0.6534,
+      0.3763
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.655,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-05",
+    "query_text": "What contract value triggers a required Purchase Order versus a SaaS security review?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.5022,
+      0.4498,
+      0.3726
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.9197207891481876,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.5022,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-06",
+    "query_text": "What is the lodging cap for hotels in standard non-metropolitan locations?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.448,
+      0.3116,
+      0.2354
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.448,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "hardneg-07",
+    "query_text": "What is the SLA response time for Sev-2 major service degradations during business hours?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.6047,
+      0.416,
+      0.405
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.6047,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-08",
+    "query_text": "Within how many calendar days must travel expenses be submitted before permanent rejection?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0000"
+    ],
+    "retrieval_scores": [
+      0.4993,
+      0.4399,
+      0.3728
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4993,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-09",
+    "query_text": "What is the minimum acquisition cost and useful lifespan defining a CapEx hardware asset?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.7011,
+      0.4287,
+      0.2955
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.7011,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-10",
+    "query_text": "When do unused annual leave rollover days permanently expire?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.4774,
+      0.3903,
+      0.3847
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.4774,
+      "calibrated_threshold": 0.4485,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "nomatch-01",
+    "query_text": "What is the reimbursement policy for bringing domestic pets to the corporate office?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.313,
+      0.2893,
+      0.2685
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.313,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-02",
+    "query_text": "How many ISO 27001 physical datacenter inspections are conducted annually in Singapore?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.4028,
+      0.3728,
+      0.3673
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.4028,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-03",
+    "query_text": "What dental implant and orthodontic subsidy is provided under corporate health plans?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.3197,
+      0.3192,
+      0.2871
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.3197,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-04",
+    "query_text": "What is the corporate matching percentage for employee charitable donations?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.2202,
+      0.2159,
+      0.1973
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.2202,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-05",
+    "query_text": "How many employee stock options accelerate upon a corporate change of control or IPO?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0002",
+      "doc_finance_procurement_c0003",
+      "doc_engineering_ops_c0003"
+    ],
+    "retrieval_scores": [
+      0.2311,
+      0.2281,
+      0.2253
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.2311,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-06",
+    "query_text": "What is the reimbursement cap for electric vehicle home charging station installation?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.3891,
+      0.3596,
+      0.2559
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.3891,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-07",
+    "query_text": "Can employees accept corporate supplier holiday gifts valued over $500?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000"
+    ],
+    "retrieval_scores": [
+      0.3453,
+      0.2847,
+      0.2842
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.3453,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-08",
+    "query_text": "What are the SLA terms for AWS Direct Connect 100Gbps dedicated fiber cross-connects?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "dense",
+    "model_metadata": {
+      "type": "dense_embedding",
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384,
+      "normalized": true
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.3325,
+      0.3051,
+      0.2556
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.3325,
+      "calibrated_threshold": 0.4485,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "kw-01",
+    "query_text": "What is the weekly stipend amount for primary on-call duty?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0003",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0315,
+      0.0308
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-02",
+    "query_text": "How many days of paid sick leave are provided before requiring a medical certificate?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0317
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-03",
+    "query_text": "How many consecutive unsuccessful authentication attempts result in an account lock?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0312
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-04",
+    "query_text": "What is the nightly hotel cap for corporate lodging in Tier-1 cities?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0313,
+      0.0306
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-05",
+    "query_text": "What tax form must international vendors provide during onboarding?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-06",
+    "query_text": "What contract value requires a Purchase Order countersigned by the Finance Director?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.031
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-07",
+    "query_text": "How many weeks of paid parental leave are granted to primary caregivers?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-08",
+    "query_text": "What is the standard payment terms for verified vendor invoices?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.0323,
+      0.032
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "kw-09",
+    "query_text": "Within how many hours must a blameless postmortem document be drafted?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0001",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-10",
+    "query_text": "What is the daily per diem meal allowance for domestic business travel?",
+    "query_archetype": "exact_keyword",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.032
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-11",
+    "query_text": "How many free therapy sessions are provided per calendar year via Lyra Health?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.032
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "kw-12",
+    "query_text": "What minimum password length is enforced by Okta Single Sign-On?",
+    "query_archetype": "exact_keyword",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0318,
+      0.0308
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-01",
+    "query_text": "taking emotional wellness time and accessing psychological counseling sessions",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0003"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.0312
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-02",
+    "query_text": "safeguarding company laptops against unauthorized physical disk inspection while traveling",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0001",
+      "doc_it_security_c0002",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-03",
+    "query_text": "long-term unpaid sabbatical leave for senior engineers seeking self-renewal",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-04",
+    "query_text": "safely disposing of retired servers and destroying confidential storage drives",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_it_security_c0000",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      0.0311,
+      0.031,
+      0.0307
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg_at_k": 0.5,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0311,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-05",
+    "query_text": "restricting software release pushes ahead of weekend periods to maintain infrastructure availability",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0002",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      0.032,
+      0.0313,
+      0.0304
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.375
+    },
+    "acceptance_decision": {
+      "top_score": 0.032,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-06",
+    "query_text": "financial stipend supporting attendance at technical workshops and earning cloud certifications",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0003",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0313,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-07",
+    "query_text": "notifying security response teams promptly after clicking a suspicious email hyperlink",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_it_security_c0003",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.032,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "sem-08",
+    "query_text": "converting overseas expenditures into home currency on expense filings",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_travel_expense_c0001",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-09",
+    "query_text": "consequences for failing to reconcile monthly company charge card balances on time",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0002",
+      "doc_finance_procurement_c0003",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0313,
+      0.0308
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-10",
+    "query_text": "managing major catastrophic customer outages with designated incident leadership",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-11",
+    "query_text": "assessing privacy and data protection compliance before onboarding external cloud software",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0001",
+      "doc_it_security_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0318,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "sem-12",
+    "query_text": "mandated encryption tunneling when connecting to enterprise systems from coffee shop WiFi",
+    "query_archetype": "paraphrased_semantic",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_it_security_c0001",
+      "doc_it_security_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0315,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-01",
+    "query_text": "What are the requirements for FIDO2 WebAuthn hardware tokens in Okta SSO?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0000",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0301
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-02",
+    "query_text": "What is the P1 SLA response time for the Incident Commander?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0317
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-03",
+    "query_text": "What EDR software is required on corporate macOS endpoints?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_it_security_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_it_security_c0002",
+      "doc_it_security_c0001",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0318,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-04",
+    "query_text": "How does FMLA coordinate with paid parental and caregiver leave?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-05",
+    "query_text": "What standard dictates end-of-life hardware sanitization for CapEx assets?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0004",
+      "doc_it_security_c0001"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.0325,
+      0.0308
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "acronym-06",
+    "query_text": "What compliance reports must SaaS vendors supply for security reviews under SOC2?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_it_security_c0003",
+      "doc_it_security_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0318,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-07",
+    "query_text": "When does the Change Advisory Board CAB convene for emergency patches?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_finance_procurement_c0004"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-08",
+    "query_text": "What portal is used for Coupa onboarding and PO generation?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0002",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.0318
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.9197207891481876,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-09",
+    "query_text": "How are SAP Concur exchange rates calculated via OANDA?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0002",
+      "doc_finance_procurement_c0002",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.032
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "acronym-10",
+    "query_text": "What weekly rotation tool manages primary and secondary pager duty schedules?",
+    "query_archetype": "acronym_proper_noun",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-01",
+    "query_text": "What approval is required to fly Business Class on long international flights?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.031
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-02",
+    "query_text": "When is the scheduled end-of-year deployment freeze window?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0003"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_engineering_ops_c0002",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0323,
+      0.0323,
+      0.0308
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0323,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "hardneg-03",
+    "query_text": "What compensation is provided for secondary on-call backup engineers?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0000",
+      "doc_hr_policies_c0001",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0306,
+      0.0301
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-04",
+    "query_text": "How much paid leave is granted for family caregivers assisting sick relatives?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0001",
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0317
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-05",
+    "query_text": "What contract value triggers a required Purchase Order versus a SaaS security review?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.0325,
+      0.0317
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6934264036172708,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "hardneg-06",
+    "query_text": "What is the lodging cap for hotels in standard non-metropolitan locations?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.032,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-07",
+    "query_text": "What is the SLA response time for Sev-2 major service degradations during business hours?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_engineering_ops_c0001"
+    ],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_engineering_ops_c0002",
+      "doc_engineering_ops_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.031
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-08",
+    "query_text": "Within how many calendar days must travel expenses be submitted before permanent rejection?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_travel_expense_c0002"
+    ],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0001",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0317,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 0.8333333333333334
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-09",
+    "query_text": "What is the minimum acquisition cost and useful lifespan defining a CapEx hardware asset?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_finance_procurement_c0004"
+    ],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.031,
+      0.0304
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_k": 0.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "hardneg-10",
+    "query_text": "When do unused annual leave rollover days permanently expire?",
+    "query_archetype": "hard_negative_distractor",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [
+      "doc_hr_policies_c0000"
+    ],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_hr_policies_c0001",
+      "doc_travel_expense_c0002"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0318,
+      0.0311
+    ],
+    "per_query_metrics": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "reference_context_coverage": 1.0
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "nomatch-01",
+    "query_text": "What is the reimbursement policy for bringing domestic pets to the corporate office?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.0328,
+      0.0323,
+      0.0317
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0328,
+      "calibrated_threshold": 0.0328,
+      "accepted": true
+    }
+  },
+  {
+    "query_id": "nomatch-02",
+    "query_text": "How many ISO 27001 physical datacenter inspections are conducted annually in Singapore?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0001",
+      "doc_finance_procurement_c0003",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      0.0323,
+      0.0323,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0323,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-03",
+    "query_text": "What dental implant and orthodontic subsidy is provided under corporate health plans?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0002",
+      "doc_hr_policies_c0001",
+      "doc_travel_expense_c0001"
+    ],
+    "retrieval_scores": [
+      0.032,
+      0.0304,
+      0.0303
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.032,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-04",
+    "query_text": "What is the corporate matching percentage for employee charitable donations?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_finance_procurement_c0000",
+      "doc_hr_policies_c0000",
+      "doc_finance_procurement_c0001"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.032,
+      0.0315
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-05",
+    "query_text": "How many employee stock options accelerate upon a corporate change of control or IPO?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0003",
+      "doc_finance_procurement_c0003",
+      "doc_engineering_ops_c0002"
+    ],
+    "retrieval_scores": [
+      0.0323,
+      0.0315,
+      0.0306
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0323,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-06",
+    "query_text": "What is the reimbursement cap for electric vehicle home charging station installation?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003",
+      "doc_hr_policies_c0000"
+    ],
+    "retrieval_scores": [
+      0.0325,
+      0.0309,
+      0.0302
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0325,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-07",
+    "query_text": "Can employees accept corporate supplier holiday gifts valued over $500?",
+    "query_archetype": "no_relevant_result",
+    "partition": "held_out_evaluation",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_hr_policies_c0000",
+      "doc_travel_expense_c0000",
+      "doc_finance_procurement_c0003"
+    ],
+    "retrieval_scores": [
+      0.0318,
+      0.0315,
+      0.0313
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0318,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  },
+  {
+    "query_id": "nomatch-08",
+    "query_text": "What are the SLA terms for AWS Direct Connect 100Gbps dedicated fiber cross-connects?",
+    "query_archetype": "no_relevant_result",
+    "partition": "calibration",
+    "retriever": "hybrid",
+    "model_metadata": {
+      "type": "hybrid_rrf",
+      "rrf_k": 60,
+      "bm25_weight": 1.0,
+      "dense_weight": 1.0
+    },
+    "benchmark_dataset_version": "1.1.0",
+    "ground_truth_chunk_ids": [],
+    "ranked_chunk_ids": [
+      "doc_engineering_ops_c0001",
+      "doc_finance_procurement_c0003",
+      "doc_finance_procurement_c0002"
+    ],
+    "retrieval_scores": [
+      0.0323,
+      0.0323,
+      0.031
+    ],
+    "per_query_metrics": {
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "reference_context_coverage": null
+    },
+    "acceptance_decision": {
+      "top_score": 0.0323,
+      "calibrated_threshold": 0.0328,
+      "accepted": false
+    }
+  }
+]

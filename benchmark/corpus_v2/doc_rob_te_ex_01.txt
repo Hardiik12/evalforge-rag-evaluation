@@ -1,0 +1,1 @@
+All direct SQL access to the primary database is strictly prohibited, except for automated disaster recovery replication agents.

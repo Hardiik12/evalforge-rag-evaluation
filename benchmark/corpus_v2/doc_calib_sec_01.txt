@@ -1,0 +1,1 @@
+Corporate VPN access requires multi-factor authentication using time-based one-time password applications.

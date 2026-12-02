@@ -1,0 +1,1 @@
+External contractors are strictly forbidden from SSH or direct shell access to any Kubernetes cluster under all circumstances.

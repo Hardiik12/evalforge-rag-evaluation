@@ -1,0 +1,1 @@
+All rotation events require automated audit log dispatch to the security operations center within 5 minutes.

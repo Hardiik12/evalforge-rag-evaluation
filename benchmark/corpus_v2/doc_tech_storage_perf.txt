@@ -1,0 +1,1 @@
+The hot storage tier delivers sub-millisecond retrieval latencies for object payloads under 100 megabytes.

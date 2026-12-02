@@ -1,0 +1,101 @@
+{
+  "name": "evalforge-rag-retrieval-benchmark",
+  "version": "1.0.0",
+  "description": "Standardized benchmark for evaluating lexical (BM25+), dense semantic, and hybrid (RRF) retrieval across exact, paraphrased, acronym, distractor, and negative query types.",
+  "metadata": {
+    "corpus_documents": 4,
+    "corpus_chunks": 15,
+    "chunk_size": 700,
+    "chunk_overlap": 100,
+    "query_categories": [
+      "exact_keyword",
+      "paraphrased_semantic",
+      "acronym_proper_noun",
+      "hard_negative_distractor",
+      "no_relevant_result"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "bench-kw-01",
+      "category": "exact_keyword",
+      "question": "What is the weekly stipend amount for primary on-call duty?",
+      "reference_context": "Primary on-call engineers receive a flat weekly compensation stipend of $750, plus overtime pay for active paging hours exceeding normal working hours.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0000"]
+    },
+    {
+      "case_id": "bench-kw-02",
+      "category": "exact_keyword",
+      "question": "How many days of paid sick leave are provided before requiring a medical certificate?",
+      "reference_context": "Employees are also allocated 10 days of paid sick leave per year. A formal medical certificate from a licensed physician is strictly mandatory for any consecutive sick leave absence exceeding three working days.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0000"]
+    },
+    {
+      "case_id": "bench-sem-01",
+      "category": "paraphrased_semantic",
+      "question": "taking emotional wellness time and accessing psychological counseling sessions",
+      "reference_context": "All full-time staff have access to the Employee Assistance Program (EAP) through Lyra Health, which includes 6 complimentary, confidential therapy and mental wellness coaching sessions per calendar year.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0002"]
+    },
+    {
+      "case_id": "bench-sem-02",
+      "category": "paraphrased_semantic",
+      "question": "safeguarding company laptops against unauthorized physical disk inspection while traveling",
+      "reference_context": "All company-issued macOS and Windows laptops must maintain active CrowdStrike Falcon endpoint detection and response (EDR) software. Full-disk encryption via FileVault (macOS) or BitLocker (Windows) must remain enabled at all times.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0002"]
+    },
+    {
+      "case_id": "bench-acronym-01",
+      "category": "acronym_proper_noun",
+      "question": "What are the requirements for FIDO2 WebAuthn hardware tokens in Okta SSO?",
+      "reference_context": "For cloud production access (AWS, GCP, Kubernetes clusters), employees must authenticate exclusively using WebAuthn-compliant FIDO2 physical hardware security keys (e.g., YubiKey 5 Series).",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0001"]
+    },
+    {
+      "case_id": "bench-acronym-02",
+      "category": "acronym_proper_noun",
+      "question": "What is the P1 SLA response time for the Incident Commander?",
+      "reference_context": "Severity 1 (Sev-1) denotes catastrophic outages or critical customer data impairment; the mandatory response Service Level Agreement (SLA) is 15 minutes, 24/7/365. All Sev-1 and critical Sev-2 incidents require the immediate designation of an Incident Commander (IC).",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0001"]
+    },
+    {
+      "case_id": "bench-hardneg-01",
+      "category": "hard_negative_distractor",
+      "question": "What approval is required to fly Business Class on long international flights?",
+      "reference_context": "For international itineraries exceeding 8 continuous hours of flight duration, travelers are authorized to book Premium Economy or Business Class with prior written sign-off from their department Vice President.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0001"]
+    },
+    {
+      "case_id": "bench-hardneg-02",
+      "category": "hard_negative_distractor",
+      "question": "When is the scheduled end-of-year deployment freeze window?",
+      "reference_context": "Additionally, a global production change freeze is enforced annually from December 15 through January 2. Emergency patches during freeze windows require formal architectural review and emergency authorization from the Change Advisory Board (CAB).",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0003"]
+    },
+    {
+      "case_id": "bench-nomatch-01",
+      "category": "no_relevant_result",
+      "question": "What is the reimbursement policy for bringing domestic pets to the corporate office?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "bench-nomatch-02",
+      "category": "no_relevant_result",
+      "question": "How many ISO 27001 physical datacenter inspections are conducted annually in Singapore?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    }
+  ]
+}
+

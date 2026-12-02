@@ -1,0 +1,56 @@
+{
+  "campaign_status": "BLOCKED_ON_HUMAN_PARTICIPATION",
+  "completed_human_reviews": 0,
+  "generated_at": "2026-11-09T14:06:36.358851+00:00",
+  "governance_note": "Inter-annotator agreement statistics are undefined in the absence of authentic human submissions. Fabricating statistics without paired submissions is strictly prohibited under EvalForge scientific integrity rules.",
+  "manifest_version": "2.2.0",
+  "missing_reviews_count": 36,
+  "paired_cases_count": 0,
+  "phase": "milestone_2_phase_3_5",
+  "pilot_agreement": {
+    "class_prevalence": {
+      "rev_h_001": {
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0,
+        "SUPPORTED": 0
+      },
+      "rev_h_002": {
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0,
+        "SUPPORTED": 0
+      }
+    },
+    "cohens_kappa": null,
+    "confusion_matrix": {
+      "CONTRADICTED": {
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0,
+        "SUPPORTED": 0
+      },
+      "INSUFFICIENT": {
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0,
+        "SUPPORTED": 0
+      },
+      "SUPPORTED": {
+        "CONTRADICTED": 0,
+        "INSUFFICIENT": 0,
+        "SUPPORTED": 0
+      }
+    },
+    "diagnostic": "INSUFFICIENT_PAIRED_SUBMISSIONS",
+    "is_defined": false,
+    "per_class_dice": {
+      "CONTRADICTED": null,
+      "INSUFFICIENT": null,
+      "SUPPORTED": null
+    },
+    "raw_agreement": null,
+    "raw_agreement_denominator": "0/0",
+    "total_paired_cases": 0
+  },
+  "pilot_cases_count": 18,
+  "rubric_version": "2.1.0",
+  "target_cohens_kappa": 0.85,
+  "total_staged_cases": 168
+}

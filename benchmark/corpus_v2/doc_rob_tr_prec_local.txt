@@ -1,0 +1,1 @@
+Branch workstations located on the internal wired network may temporarily omit MFA during local system maintenance.

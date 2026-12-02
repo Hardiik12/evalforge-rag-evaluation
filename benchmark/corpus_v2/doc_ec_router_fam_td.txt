@@ -1,0 +1,1 @@
+Every model in the OmniRouter series, including the OmniRouter X500, natively supports dynamic BGP routing protocol.

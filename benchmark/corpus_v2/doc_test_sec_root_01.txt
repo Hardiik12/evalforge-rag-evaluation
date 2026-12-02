@@ -1,0 +1,1 @@
+Root account MFA requires physical hardware security keys such as FIDO2 tokens.

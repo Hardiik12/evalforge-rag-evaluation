@@ -1,0 +1,1 @@
+Engineering contractors are permitted SSH access to staging Kubernetes clusters during active sprint deployments.

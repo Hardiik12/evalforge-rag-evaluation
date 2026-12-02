@@ -1,0 +1,1 @@
+Periodic password rotation is deprecated; passwords must only be changed upon suspected compromise.

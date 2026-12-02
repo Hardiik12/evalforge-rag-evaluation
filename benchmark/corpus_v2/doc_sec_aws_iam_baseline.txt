@@ -1,0 +1,1 @@
+Permanent long-term IAM access keys for human users are prohibited in production accounts. Access must be negotiated via Okta SSO and AWS IAM Identity Center session tokens capped at 4 hours maximum duration.

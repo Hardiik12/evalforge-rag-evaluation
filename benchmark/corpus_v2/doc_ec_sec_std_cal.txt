@@ -1,0 +1,1 @@
+CloudArmor Standard includes automated compliance audit logging and 30-day log retention.

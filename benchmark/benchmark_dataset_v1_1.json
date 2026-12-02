@@ -1,0 +1,442 @@
+{
+  "name": "evalforge-rag-retrieval-benchmark",
+  "version": "1.1.0",
+  "description": "Comprehensive multi-domain retrieval benchmark evaluating BM25+, dense semantic, and hybrid RRF retrieval across exact keyword, semantic paraphrase, acronym, hard distractor, multi-chunk, and explicit no-match query archetypes.",
+  "metadata": {
+    "corpus_documents": 5,
+    "corpus_chunks": 20,
+    "chunk_size": 700,
+    "chunk_overlap": 100,
+    "total_queries": 52,
+    "archetypes": {
+      "exact_keyword": 12,
+      "paraphrased_semantic": 12,
+      "acronym_proper_noun": 10,
+      "hard_negative_distractor": 10,
+      "no_relevant_result": 8
+    }
+  },
+  "cases": [
+    {
+      "case_id": "kw-01",
+      "category": "exact_keyword",
+      "question": "What is the weekly stipend amount for primary on-call duty?",
+      "reference_context": "Primary on-call engineers receive a flat weekly compensation stipend of $750, plus overtime pay for active paging hours exceeding normal working hours.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0000"]
+    },
+    {
+      "case_id": "kw-02",
+      "category": "exact_keyword",
+      "question": "How many days of paid sick leave are provided before requiring a medical certificate?",
+      "reference_context": "Employees are also allocated 10 days of paid sick leave per year. A formal medical certificate from a licensed physician is strictly mandatory for any consecutive sick leave absence exceeding three working days.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0000"]
+    },
+    {
+      "case_id": "kw-03",
+      "category": "exact_keyword",
+      "question": "How many consecutive unsuccessful authentication attempts result in an account lock?",
+      "reference_context": "Accounts are automatically locked for 30 minutes following five successive unsuccessful authentication attempts.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0000"]
+    },
+    {
+      "case_id": "kw-04",
+      "category": "exact_keyword",
+      "question": "What is the nightly hotel cap for corporate lodging in Tier-1 cities?",
+      "reference_context": "Nightly hotel rates are capped at $250 in Tier-1 metropolitan areas (San Francisco, New York, London, Tokyo) and $175 in other standard locations.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0000"]
+    },
+    {
+      "case_id": "kw-05",
+      "category": "exact_keyword",
+      "question": "What tax form must international vendors provide during onboarding?",
+      "reference_context": "Domestic US vendors must submit a signed Form W-9, while international vendors must provide Form W-8BEN or W-8BEN-E.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0000"]
+    },
+    {
+      "case_id": "kw-06",
+      "category": "exact_keyword",
+      "question": "What contract value requires a Purchase Order countersigned by the Finance Director?",
+      "reference_context": "Standard commercial agreements exceeding $10,000 in total contract value strictly require an approved Purchase Order (PO) issued by the Procurement department and countersigned by the Finance Director.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0001"]
+    },
+    {
+      "case_id": "kw-07",
+      "category": "exact_keyword",
+      "question": "How many weeks of paid parental leave are granted to primary caregivers?",
+      "reference_context": "The organization provides 16 weeks of fully paid parental leave for primary caregivers following birth, adoption, or foster placement.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0001"]
+    },
+    {
+      "case_id": "kw-08",
+      "category": "exact_keyword",
+      "question": "What is the standard payment terms for verified vendor invoices?",
+      "reference_context": "The standard commercial payment terms for external suppliers and vendors are Net-30 from receipt of a verified invoice, unless alternative Net-60 terms are contractually stipulated.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0003"]
+    },
+    {
+      "case_id": "kw-09",
+      "category": "exact_keyword",
+      "question": "Within how many hours must a blameless postmortem document be drafted?",
+      "reference_context": "Following service resolution, a blameless postmortem document must be drafted within 48 hours and reviewed in the weekly engineering postmortem forum.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0002"]
+    },
+    {
+      "case_id": "kw-10",
+      "category": "exact_keyword",
+      "question": "What is the daily per diem meal allowance for domestic business travel?",
+      "reference_context": "Employees receive a flat daily per diem meal allowance of $75 for domestic trips, which does not require itemized meal receipts.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0000"]
+    },
+    {
+      "case_id": "kw-11",
+      "category": "exact_keyword",
+      "question": "How many free therapy sessions are provided per calendar year via Lyra Health?",
+      "reference_context": "All full-time staff have access to the Employee Assistance Program (EAP) through Lyra Health, which includes 6 complimentary, confidential therapy and mental wellness coaching sessions per calendar year.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0002"]
+    },
+    {
+      "case_id": "kw-12",
+      "category": "exact_keyword",
+      "question": "What minimum password length is enforced by Okta Single Sign-On?",
+      "reference_context": "User passwords must contain a minimum of 16 characters comprising uppercase letters, lowercase letters, numeric digits, and special characters.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0000"]
+    },
+
+    {
+      "case_id": "sem-01",
+      "category": "paraphrased_semantic",
+      "question": "taking emotional wellness time and accessing psychological counseling sessions",
+      "reference_context": "All full-time staff have access to the Employee Assistance Program (EAP) through Lyra Health, which includes 6 complimentary, confidential therapy and mental wellness coaching sessions per calendar year.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0002"]
+    },
+    {
+      "case_id": "sem-02",
+      "category": "paraphrased_semantic",
+      "question": "safeguarding company laptops against unauthorized physical disk inspection while traveling",
+      "reference_context": "All company-issued macOS and Windows laptops must maintain active CrowdStrike Falcon endpoint detection and response (EDR) software. Full-disk encryption via FileVault (macOS) or BitLocker (Windows) must remain enabled at all times.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0002"]
+    },
+    {
+      "case_id": "sem-03",
+      "category": "paraphrased_semantic",
+      "question": "long-term unpaid sabbatical leave for senior engineers seeking self-renewal",
+      "reference_context": "Full-time personnel who have completed four continuous years of active service are eligible to request a 4-week unpaid professional sabbatical for educational, philanthropic, or personal rejuvenation endeavors.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0003"]
+    },
+    {
+      "case_id": "sem-04",
+      "category": "paraphrased_semantic",
+      "question": "safely disposing of retired servers and destroying confidential storage drives",
+      "reference_context": "When equipment reaches end-of-life status, physical data sanitization and cryptographic wiping must adhere strictly to NIST Special Publication 800-88 guidelines with certified disposal documentation retained for 7 years.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0004"]
+    },
+    {
+      "case_id": "sem-05",
+      "category": "paraphrased_semantic",
+      "question": "restricting software release pushes ahead of weekend periods to maintain infrastructure availability",
+      "reference_context": "To safeguard system stability, routine production deployments are strictly prohibited after 2:00 PM on Fridays.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0003"]
+    },
+    {
+      "case_id": "sem-06",
+      "category": "paraphrased_semantic",
+      "question": "financial stipend supporting attendance at technical workshops and earning cloud certifications",
+      "reference_context": "Additionally, every engineer and product specialist receives an annual continuing education stipend of $2,500 for accredited technical certifications, university tuition, or industry conferences.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0003"]
+    },
+    {
+      "case_id": "sem-07",
+      "category": "paraphrased_semantic",
+      "question": "notifying security response teams promptly after clicking a suspicious email hyperlink",
+      "reference_context": "Employees must report any suspected security incident, credential compromise, or phishing email within 1 hour to security@company.com and via the internal Slack channel #sec-ops.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0003"]
+    },
+    {
+      "case_id": "sem-08",
+      "category": "paraphrased_semantic",
+      "question": "converting overseas expenditures into home currency on expense filings",
+      "reference_context": "Currency exchange conversions are automatically calculated based on the official OANDA exchange rate on the transaction date.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0002"]
+    },
+    {
+      "case_id": "sem-09",
+      "category": "paraphrased_semantic",
+      "question": "consequences for failing to reconcile monthly company charge card balances on time",
+      "reference_context": "Monthly corporate card billing statements must be reconciled and submitted with supporting documentation via SAP Concur within 15 calendar days of statement generation. Failure to submit required documentation for two consecutive cycles results in immediate card suspension.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0003"]
+    },
+    {
+      "case_id": "sem-10",
+      "category": "paraphrased_semantic",
+      "question": "managing major catastrophic customer outages with designated incident leadership",
+      "reference_context": "Severity 1 (Sev-1) denotes catastrophic outages or critical customer data impairment; the mandatory response Service Level Agreement (SLA) is 15 minutes, 24/7/365. All Sev-1 and critical Sev-2 incidents require the immediate designation of an Incident Commander (IC).",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0001", "doc_engineering_ops_c0002"]
+    },
+    {
+      "case_id": "sem-11",
+      "category": "paraphrased_semantic",
+      "question": "assessing privacy and data protection compliance before onboarding external cloud software",
+      "reference_context": "Procurement of any software-as-a-service (SaaS) application, cloud infrastructure platform, or developer tooling with an annual contract commitment exceeding $5,000 must undergo a mandatory third-party vendor security assessment conducted by the IT Security and Data Privacy teams.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0002"]
+    },
+    {
+      "case_id": "sem-12",
+      "category": "paraphrased_semantic",
+      "question": "mandated encryption tunneling when connecting to enterprise systems from coffee shop WiFi",
+      "reference_context": "Employees connecting from untrusted networks or working remotely must route all traffic through the corporate WireGuard or Palo Alto GlobalProtect VPN gateway with split-tunneling disabled.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0002"]
+    },
+
+    {
+      "case_id": "acronym-01",
+      "category": "acronym_proper_noun",
+      "question": "What are the requirements for FIDO2 WebAuthn hardware tokens in Okta SSO?",
+      "reference_context": "For cloud production access (AWS, GCP, Kubernetes clusters), employees must authenticate exclusively using WebAuthn-compliant FIDO2 physical hardware security keys (e.g., YubiKey 5 Series).",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0001"]
+    },
+    {
+      "case_id": "acronym-02",
+      "category": "acronym_proper_noun",
+      "question": "What is the P1 SLA response time for the Incident Commander?",
+      "reference_context": "Severity 1 (Sev-1) denotes catastrophic outages or critical customer data impairment; the mandatory response Service Level Agreement (SLA) is 15 minutes, 24/7/365.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0001"]
+    },
+    {
+      "case_id": "acronym-03",
+      "category": "acronym_proper_noun",
+      "question": "What EDR software is required on corporate macOS endpoints?",
+      "reference_context": "All company-issued macOS and Windows laptops must maintain active CrowdStrike Falcon endpoint detection and response (EDR) software.",
+      "relevant_document_ids": ["doc_it_security"],
+      "relevant_chunk_ids": ["doc_it_security_c0002"]
+    },
+    {
+      "case_id": "acronym-04",
+      "category": "acronym_proper_noun",
+      "question": "How does FMLA coordinate with paid parental and caregiver leave?",
+      "reference_context": "These leave periods run concurrently with applicable FMLA and state statutory protections where mandated.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0001"]
+    },
+    {
+      "case_id": "acronym-05",
+      "category": "acronym_proper_noun",
+      "question": "What standard dictates end-of-life hardware sanitization for CapEx assets?",
+      "reference_context": "physical data sanitization and cryptographic wiping must adhere strictly to NIST Special Publication 800-88 guidelines with certified disposal documentation retained for 7 years.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0004"]
+    },
+    {
+      "case_id": "acronym-06",
+      "category": "acronym_proper_noun",
+      "question": "What compliance reports must SaaS vendors supply for security reviews under SOC2?",
+      "reference_context": "Vendors must supply an active SOC2 Type II report and demonstrate compliance with GDPR/CCPA data handling mandates.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0002"]
+    },
+    {
+      "case_id": "acronym-07",
+      "category": "acronym_proper_noun",
+      "question": "When does the Change Advisory Board CAB convene for emergency patches?",
+      "reference_context": "Emergency patches during freeze windows require formal architectural review and emergency authorization from the Change Advisory Board (CAB) and Director of Reliability Engineering.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0003"]
+    },
+    {
+      "case_id": "acronym-08",
+      "category": "acronym_proper_noun",
+      "question": "What portal is used for Coupa onboarding and PO generation?",
+      "reference_context": "All prospective external vendors, independent contractors, and professional service providers must complete formal onboarding through the Coupa procurement portal prior to contract execution.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0000", "doc_finance_procurement_c0001"]
+    },
+    {
+      "case_id": "acronym-09",
+      "category": "acronym_proper_noun",
+      "question": "How are SAP Concur exchange rates calculated via OANDA?",
+      "reference_context": "Currency exchange conversions are automatically calculated based on the official OANDA exchange rate on the transaction date.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0002"]
+    },
+    {
+      "case_id": "acronym-10",
+      "category": "acronym_proper_noun",
+      "question": "What weekly rotation tool manages primary and secondary pager duty schedules?",
+      "reference_context": "Engineering services operate weekly primary and secondary on-call rotations managed through PagerDuty.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0000"]
+    },
+
+    {
+      "case_id": "hardneg-01",
+      "category": "hard_negative_distractor",
+      "question": "What approval is required to fly Business Class on long international flights?",
+      "reference_context": "For international itineraries exceeding 8 continuous hours of flight duration, travelers are authorized to book Premium Economy or Business Class with prior written sign-off from their department Vice President.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0001"]
+    },
+    {
+      "case_id": "hardneg-02",
+      "category": "hard_negative_distractor",
+      "question": "When is the scheduled end-of-year deployment freeze window?",
+      "reference_context": "Additionally, a global production change freeze is enforced annually from December 15 through January 2. Emergency patches during freeze windows require formal architectural review and emergency authorization from the Change Advisory Board (CAB).",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0003"]
+    },
+    {
+      "case_id": "hardneg-03",
+      "category": "hard_negative_distractor",
+      "question": "What compensation is provided for secondary on-call backup engineers?",
+      "reference_context": "Secondary on-call engineers receive $250 weekly to guarantee fallback availability.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0000"]
+    },
+    {
+      "case_id": "hardneg-04",
+      "category": "hard_negative_distractor",
+      "question": "How much paid leave is granted for family caregivers assisting sick relatives?",
+      "reference_context": "employees may take up to 4 weeks of paid family caregiver leave per calendar year to attend to immediate family members suffering from severe medical conditions.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0001"]
+    },
+    {
+      "case_id": "hardneg-05",
+      "category": "hard_negative_distractor",
+      "question": "What contract value triggers a required Purchase Order versus a SaaS security review?",
+      "reference_context": "Standard commercial agreements exceeding $10,000 in total contract value strictly require an approved Purchase Order (PO)... SaaS application... commitment exceeding $5,000 must undergo a mandatory third-party vendor security assessment.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0001", "doc_finance_procurement_c0002"]
+    },
+    {
+      "case_id": "hardneg-06",
+      "category": "hard_negative_distractor",
+      "question": "What is the lodging cap for hotels in standard non-metropolitan locations?",
+      "reference_context": "Nightly hotel rates are capped at $250 in Tier-1 metropolitan areas (San Francisco, New York, London, Tokyo) and $175 in other standard locations.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0000"]
+    },
+    {
+      "case_id": "hardneg-07",
+      "category": "hard_negative_distractor",
+      "question": "What is the SLA response time for Sev-2 major service degradations during business hours?",
+      "reference_context": "Severity 2 (Sev-2) denotes major service degradation without total loss of function; the SLA is 60 minutes during standard business hours.",
+      "relevant_document_ids": ["doc_engineering_ops"],
+      "relevant_chunk_ids": ["doc_engineering_ops_c0001"]
+    },
+    {
+      "case_id": "hardneg-08",
+      "category": "hard_negative_distractor",
+      "question": "Within how many calendar days must travel expenses be submitted before permanent rejection?",
+      "reference_context": "Itemized expense reports must be submitted through SAP Concur within 30 calendar days following the conclusion of travel... Submissions beyond 60 days are permanently rejected.",
+      "relevant_document_ids": ["doc_travel_expense"],
+      "relevant_chunk_ids": ["doc_travel_expense_c0002"]
+    },
+    {
+      "case_id": "hardneg-09",
+      "category": "hard_negative_distractor",
+      "question": "What is the minimum acquisition cost and useful lifespan defining a CapEx hardware asset?",
+      "reference_context": "Capital expenditures (CapEx) encompass any physical IT hardware, data center equipment, or specialized facility machinery with an acquisition cost exceeding $2,500 and an anticipated useful lifespan greater than two years.",
+      "relevant_document_ids": ["doc_finance_procurement"],
+      "relevant_chunk_ids": ["doc_finance_procurement_c0004"]
+    },
+    {
+      "case_id": "hardneg-10",
+      "category": "hard_negative_distractor",
+      "question": "When do unused annual leave rollover days permanently expire?",
+      "reference_context": "Unused annual leave up to five days may roll over into the subsequent calendar year, but expires on March 31.",
+      "relevant_document_ids": ["doc_hr_policies"],
+      "relevant_chunk_ids": ["doc_hr_policies_c0000"]
+    },
+
+    {
+      "case_id": "nomatch-01",
+      "category": "no_relevant_result",
+      "question": "What is the reimbursement policy for bringing domestic pets to the corporate office?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-02",
+      "category": "no_relevant_result",
+      "question": "How many ISO 27001 physical datacenter inspections are conducted annually in Singapore?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-03",
+      "category": "no_relevant_result",
+      "question": "What dental implant and orthodontic subsidy is provided under corporate health plans?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-04",
+      "category": "no_relevant_result",
+      "question": "What is the corporate matching percentage for employee charitable donations?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-05",
+      "category": "no_relevant_result",
+      "question": "How many employee stock options accelerate upon a corporate change of control or IPO?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-06",
+      "category": "no_relevant_result",
+      "question": "What is the reimbursement cap for electric vehicle home charging station installation?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-07",
+      "category": "no_relevant_result",
+      "question": "Can employees accept corporate supplier holiday gifts valued over $500?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    },
+    {
+      "case_id": "nomatch-08",
+      "category": "no_relevant_result",
+      "question": "What are the SLA terms for AWS Direct Connect 100Gbps dedicated fiber cross-connects?",
+      "reference_context": null,
+      "relevant_document_ids": [],
+      "relevant_chunk_ids": []
+    }
+  ]
+}
+

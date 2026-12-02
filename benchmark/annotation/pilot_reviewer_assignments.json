@@ -1,0 +1,460 @@
+{
+  "manifest_version": "2.1.0",
+  "campaign_id": "evalforge-m2-phase34-pilot",
+  "total_reviewers": 3,
+  "total_assignments": 36,
+  "reviewers": [
+    {
+      "reviewer_id": "rev_h_001",
+      "full_name": "Dr. Alice Vance",
+      "pseudonym": "reviewer_alpha",
+      "affiliation": "BioHealth Research Institute",
+      "role": "annotator",
+      "verification_method": "MANUAL_CREDENTIAL_CHECK",
+      "coi_declaration": {
+        "has_financial_interest": false,
+        "has_authored_evalforge_model": false,
+        "has_prior_knowledge_of_legacy_labels": false,
+        "declared_at": "2026-11-08T11:43:51.916964+00:00",
+        "status": "CLEARED",
+        "notes": ""
+      },
+      "is_active": true,
+      "registered_at": "2026-11-08T11:43:51.917468+00:00"
+    },
+    {
+      "reviewer_id": "rev_h_002",
+      "full_name": "Dr. Bob Sterling",
+      "pseudonym": "reviewer_beta",
+      "affiliation": "CloudSec Governance Labs",
+      "role": "annotator",
+      "verification_method": "MANUAL_CREDENTIAL_CHECK",
+      "coi_declaration": {
+        "has_financial_interest": false,
+        "has_authored_evalforge_model": false,
+        "has_prior_knowledge_of_legacy_labels": false,
+        "declared_at": "2026-11-08T11:43:51.917476+00:00",
+        "status": "CLEARED",
+        "notes": ""
+      },
+      "is_active": true,
+      "registered_at": "2026-11-08T11:43:51.917481+00:00"
+    },
+    {
+      "reviewer_id": "rev_h_003_adj",
+      "full_name": "Prof. Clara Higgins",
+      "pseudonym": "adjudicator_prime",
+      "affiliation": "Institute for Software Verification",
+      "role": "adjudicator",
+      "verification_method": "MANUAL_CREDENTIAL_CHECK",
+      "coi_declaration": {
+        "has_financial_interest": false,
+        "has_authored_evalforge_model": false,
+        "has_prior_knowledge_of_legacy_labels": false,
+        "declared_at": "2026-11-08T11:43:51.917485+00:00",
+        "status": "CLEARED",
+        "notes": ""
+      },
+      "is_active": true,
+      "registered_at": "2026-11-08T11:43:51.917490+00:00"
+    }
+  ],
+  "assignments": [
+    {
+      "assignment_id": "asgn_task_ef2-hr-001_r1",
+      "task_id": "task_ef2-hr-001_r1",
+      "example_id": "ef2-hr-001",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917504+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-hr-001_r2",
+      "task_id": "task_ef2-hr-001_r2",
+      "example_id": "ef2-hr-001",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917511+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-hr-002_r1",
+      "task_id": "task_ef2-hr-002_r1",
+      "example_id": "ef2-hr-002",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917516+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-hr-002_r2",
+      "task_id": "task_ef2-hr-002_r2",
+      "example_id": "ef2-hr-002",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917524+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-hr-004_r1",
+      "task_id": "task_ef2-hr-004_r1",
+      "example_id": "ef2-hr-004",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917529+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-hr-004_r2",
+      "task_id": "task_ef2-hr-004_r2",
+      "example_id": "ef2-hr-004",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917537+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-fin-002_r1",
+      "task_id": "task_ef2-fin-002_r1",
+      "example_id": "ef2-fin-002",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917542+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-fin-002_r2",
+      "task_id": "task_ef2-fin-002_r2",
+      "example_id": "ef2-fin-002",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917550+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-fin-007_r1",
+      "task_id": "task_ef2-fin-007_r1",
+      "example_id": "ef2-fin-007",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917558+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-fin-007_r2",
+      "task_id": "task_ef2-fin-007_r2",
+      "example_id": "ef2-fin-007",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917566+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-002_r1",
+      "task_id": "task_ef2-sec-002_r1",
+      "example_id": "ef2-sec-002",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917574+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-002_r2",
+      "task_id": "task_ef2-sec-002_r2",
+      "example_id": "ef2-sec-002",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917579+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-003_r1",
+      "task_id": "task_ef2-sec-003_r1",
+      "example_id": "ef2-sec-003",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917584+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-003_r2",
+      "task_id": "task_ef2-sec-003_r2",
+      "example_id": "ef2-sec-003",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917589+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-008_r1",
+      "task_id": "task_ef2-sec-008_r1",
+      "example_id": "ef2-sec-008",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917596+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-sec-008_r2",
+      "task_id": "task_ef2-sec-008_r2",
+      "example_id": "ef2-sec-008",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917601+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-prod-001_r1",
+      "task_id": "task_ef2-prod-001_r1",
+      "example_id": "ef2-prod-001",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917608+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-prod-001_r2",
+      "task_id": "task_ef2-prod-001_r2",
+      "example_id": "ef2-prod-001",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917613+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-prod-005_r1",
+      "task_id": "task_ef2-prod-005_r1",
+      "example_id": "ef2-prod-005",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917618+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ef2-prod-005_r2",
+      "task_id": "task_ef2-prod-005_r2",
+      "example_id": "ef2-prod-005",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917623+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_td_002_r1",
+      "task_id": "task_ec_td_002_r1",
+      "example_id": "ec_td_002",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917627+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_td_002_r2",
+      "task_id": "task_ec_td_002_r2",
+      "example_id": "ec_td_002",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917632+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_cal_007_r1",
+      "task_id": "task_ec_cal_007_r1",
+      "example_id": "ec_cal_007",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917637+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_cal_007_r2",
+      "task_id": "task_ec_cal_007_r2",
+      "example_id": "ec_cal_007",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917642+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_test_009_r1",
+      "task_id": "task_ec_test_009_r1",
+      "example_id": "ec_test_009",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917651+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_ec_test_009_r2",
+      "task_id": "task_ec_test_009_r2",
+      "example_id": "ec_test_009",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917658+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_me-010_r1",
+      "task_id": "task_me-010_r1",
+      "example_id": "me-010",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917663+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_me-010_r2",
+      "task_id": "task_me-010_r2",
+      "example_id": "me-010",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917668+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_me-033_r1",
+      "task_id": "task_me-033_r1",
+      "example_id": "me-033",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917677+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_me-033_r2",
+      "task_id": "task_me-033_r2",
+      "example_id": "me-033",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917682+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-train-011_r1",
+      "task_id": "task_rob-train-011_r1",
+      "example_id": "rob-train-011",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917687+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-train-011_r2",
+      "task_id": "task_rob-train-011_r2",
+      "example_id": "rob-train-011",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917694+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-calib-011_r1",
+      "task_id": "task_rob-calib-011_r1",
+      "example_id": "rob-calib-011",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917699+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-calib-011_r2",
+      "task_id": "task_rob-calib-011_r2",
+      "example_id": "rob-calib-011",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917704+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-calib-013_r1",
+      "task_id": "task_rob-calib-013_r1",
+      "example_id": "rob-calib-013",
+      "rater_slot": "rater_1",
+      "assigned_reviewer_id": "rev_h_001",
+      "assigned_at": "2026-11-08T11:43:51.917709+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    },
+    {
+      "assignment_id": "asgn_task_rob-calib-013_r2",
+      "task_id": "task_rob-calib-013_r2",
+      "example_id": "rob-calib-013",
+      "rater_slot": "rater_2",
+      "assigned_reviewer_id": "rev_h_002",
+      "assigned_at": "2026-11-08T11:43:51.917714+00:00",
+      "status": "ASSIGNED",
+      "completed_at": null,
+      "submission_id": null
+    }
+  ]
+}

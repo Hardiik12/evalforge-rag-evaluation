@@ -1,0 +1,1 @@
+The storage array enclosure occupies a compact 2U rack-mounted physical chassis.

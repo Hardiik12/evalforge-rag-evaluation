@@ -1,0 +1,1 @@
+To prevent memory exhaustion, session cache allocation is capped strictly at 4 gigabytes.

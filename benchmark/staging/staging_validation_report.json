@@ -1,0 +1,20 @@
+{
+  "validation_timestamp": "2026-11-08T09:11:31.180415+00:00",
+  "total_staged_cases": 168,
+  "total_evidence_excerpts": 206,
+  "total_rejected_records": 79,
+  "is_valid": true,
+  "checks": {
+    "staged_count_is_168": true,
+    "rejected_count_is_79": true,
+    "manifest_count_is_206": true,
+    "no_rejected_records_in_staging": true,
+    "corpus_files_exist": true,
+    "sha256_reproducible": true,
+    "candidate_answer_offsets_valid": true,
+    "all_referenced_chunks_in_manifest": true,
+    "no_fabricated_provenance": true,
+    "duplicate_content_groups_accounted": true
+  },
+  "errors": []
+}

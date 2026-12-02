@@ -1,0 +1,1 @@
+Production Kubernetes nodes utilize dedicated hardware security modules for etcd encryption at rest.

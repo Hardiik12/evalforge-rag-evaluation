@@ -1,0 +1,1 @@
+Data in transit across cluster VPC peering connections is encrypted with customer-managed AWS KMS keys rotated annually.

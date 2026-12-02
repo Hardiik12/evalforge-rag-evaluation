@@ -1,0 +1,1 @@
+A maximum of twenty-four NVMe SSDs can be accommodated within the dual-rack-unit enclosure.

@@ -1,0 +1,1 @@
+Snapshot backups execute every 6 hours across all primary databases.

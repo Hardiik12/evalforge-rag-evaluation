@@ -1,0 +1,1 @@
+Compressed archives are asynchronously replicated to encrypted object storage buckets in the secondary region.

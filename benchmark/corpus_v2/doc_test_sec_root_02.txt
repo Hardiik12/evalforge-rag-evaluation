@@ -1,0 +1,1 @@
+Root access credentials must be stored in a dual-custody physical fireproof vault.

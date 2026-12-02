@@ -1,0 +1,14 @@
+Information Technology Security and Cryptographic Compliance Architecture
+
+[Section 1: Authentication, Password Complexity, and Okta Single Sign-On]
+Corporate systems enforce federated identity management via Okta Single Sign-On (SSO). User passwords must contain a minimum of 16 characters comprising uppercase letters, lowercase letters, numeric digits, and special characters. Passwords expire every 90 calendar days. Passwords cannot match any of the previous 12 historical passwords. Accounts are automatically locked for 30 minutes following five successive unsuccessful authentication attempts.
+
+[Section 2: Multi-Factor Authentication and FIDO2 Hardware Security Keys]
+Multi-Factor Authentication (MFA) is strictly mandatory for all endpoints, internal tools, and production environments. For cloud production access (AWS, GCP, Kubernetes clusters), employees must authenticate exclusively using WebAuthn-compliant FIDO2 physical hardware security keys (e.g., YubiKey 5 Series). SMS-based verification and time-based one-time password (TOTP) authenticator applications are strictly prohibited for production infrastructure access.
+
+[Section 3: Remote Work Device Protection, Disk Encryption, and GlobalProtect VPN]
+All company-issued macOS and Windows laptops must maintain active CrowdStrike Falcon endpoint detection and response (EDR) software. Full-disk encryption via FileVault (macOS) or BitLocker (Windows) must remain enabled at all times. Employees connecting from untrusted networks or working remotely must route all traffic through the corporate WireGuard or Palo Alto GlobalProtect VPN gateway with split-tunneling disabled.
+
+[Section 4: Incident Notification, Security Breaches, and SOC2 Compliance]
+Employees must report any suspected security incident, credential compromise, or phishing email within 1 hour to security@company.com and via the internal Slack channel #sec-ops. The organization undergoes annual SOC2 Type II compliance audits covering the Security, Availability, and Confidentiality trust service criteria. Automated data loss prevention (DLP) filters inspect all outbound file transmissions to non-approved external domains.
+

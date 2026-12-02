@@ -1,0 +1,1 @@
+All hot storage tier buckets enforce mandatory server-side encryption using AES-256 keys managed in the central HSM.

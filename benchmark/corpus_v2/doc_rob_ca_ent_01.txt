@@ -1,0 +1,1 @@
+PostgreSQL hot standby replicas reject all SQL write transactions and process read-only queries.

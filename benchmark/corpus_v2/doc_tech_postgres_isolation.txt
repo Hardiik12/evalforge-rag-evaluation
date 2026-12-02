@@ -1,0 +1,1 @@
+PostgreSQL implements multi-version concurrency control (MVCC). In Read Committed mode, each query sees a snapshot taken at query start. In Repeatable Read mode, the snapshot is frozen at transaction start, preventing non-repeatable reads and phantom reads.

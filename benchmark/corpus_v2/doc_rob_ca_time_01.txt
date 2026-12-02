@@ -1,0 +1,1 @@
+As of Q1 2026, TLS 1.3 is universally required across all public endpoints. The legacy TLS 1.2 protocol was decommissioned and is strictly prohibited.

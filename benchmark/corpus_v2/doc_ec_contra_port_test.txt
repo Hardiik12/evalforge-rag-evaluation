@@ -1,0 +1,1 @@
+The management web portal strictly binds to port 9443 (HTTPS) only; port 8080 is not listened on and is blocked.

@@ -1,0 +1,1 @@
+PostgreSQL write-ahead logs (WAL) use a fixed default segment size of 16 megabytes.

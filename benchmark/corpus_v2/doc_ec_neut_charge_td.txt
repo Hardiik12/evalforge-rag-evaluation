@@ -1,0 +1,1 @@
+The device contains a 5000 mAh lithium-polymer battery and supports standard USB-PD charging protocols.

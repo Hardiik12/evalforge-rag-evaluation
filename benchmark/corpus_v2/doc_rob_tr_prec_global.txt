@@ -1,0 +1,1 @@
+This Global Master Policy strictly supersedes all regional procedures: Multi-factor authentication is mandatory on all network endpoints without exception.

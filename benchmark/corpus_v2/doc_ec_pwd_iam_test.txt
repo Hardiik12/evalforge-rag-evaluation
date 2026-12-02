@@ -1,0 +1,1 @@
+Database passwords must be rotated every 60 days across all production accounts.

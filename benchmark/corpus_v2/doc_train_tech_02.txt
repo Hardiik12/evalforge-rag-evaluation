@@ -1,0 +1,1 @@
+Background workers compress completed WAL segments into zstandard archives every 15 minutes.

@@ -1,0 +1,1 @@
+Direct SSH access (TCP port 22) from the public internet (0.0.0.0/0) is blocked by default at the AWS Network Firewall level. All interactive host management requires AWS Systems Manager Session Manager.

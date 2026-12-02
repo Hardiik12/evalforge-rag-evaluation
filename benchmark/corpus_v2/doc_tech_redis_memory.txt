@@ -1,0 +1,1 @@
+When maxmemory is reached under volatile-lru, Redis evicts keys with an explicit expiration (TTL) set, using an approximated least-recently-used algorithm.

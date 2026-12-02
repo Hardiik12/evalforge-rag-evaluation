@@ -1,0 +1,8 @@
+{
+  "manifest_version": "2.1.0",
+  "campaign_id": "evalforge-m2-phase33-dual-blind-campaign",
+  "total_entries": 0,
+  "active_submissions_count": 0,
+  "entries": [],
+  "governance_note": "Append-only audit log tracking all submission intake operations and revision histories."
+}

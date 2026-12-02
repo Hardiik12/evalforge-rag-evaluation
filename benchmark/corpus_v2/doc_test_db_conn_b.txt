@@ -1,0 +1,1 @@
+Under high-concurrency mode, maximum database connections are restricted to 50 connections.

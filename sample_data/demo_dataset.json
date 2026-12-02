@@ -1,0 +1,18 @@
+{
+  "name": "demo-policy-evaluation",
+  "description": "Small example dataset; replace with labelled cases before drawing conclusions.",
+  "cases": [
+    {
+      "case_id": "leave-001",
+      "question": "How many annual leave days do employees receive?",
+      "reference_context": "Employees receive 18 days of annual leave per calendar year.",
+      "relevant_document_ids": []
+    },
+    {
+      "case_id": "remote-001",
+      "question": "What is the remote work policy?",
+      "reference_context": "Employees may work remotely up to two days per week with manager approval.",
+      "relevant_document_ids": []
+    }
+  ]
+}

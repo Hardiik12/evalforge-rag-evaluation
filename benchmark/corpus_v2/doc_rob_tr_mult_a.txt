@@ -1,0 +1,1 @@
+The new intermediate bytecode optimizer was deployed to production in September 2025.

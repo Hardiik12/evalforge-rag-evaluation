@@ -1,0 +1,793 @@
+{
+  "manifest_version": "2.1.0",
+  "pilot_id": "evalforge-m2-phase33-pilot",
+  "description": "18-case pilot cohort covering all 12 Challenge Categories and 6 domains.",
+  "total_cases": 18,
+  "total_tasks": 36,
+  "categories_covered": [
+    "CAT-01",
+    "CAT-02",
+    "CAT-03",
+    "CAT-04",
+    "CAT-05",
+    "CAT-06",
+    "CAT-07",
+    "CAT-08",
+    "CAT-09",
+    "CAT-10",
+    "CAT-11",
+    "CAT-12"
+  ],
+  "domains_covered": [
+    "finance_expense",
+    "healthcare_info",
+    "hr_policy",
+    "infosec_cloud",
+    "product_specs",
+    "technical_docs"
+  ],
+  "verdict_balance": {
+    "SUPPORTED": 6,
+    "CONTRADICTED": 6,
+    "INSUFFICIENT": 6
+  },
+  "multi_chunk_cases_count": 7,
+  "case_ids": [
+    "ec_cal_007",
+    "ec_td_002",
+    "ec_test_009",
+    "ef2-fin-002",
+    "ef2-fin-007",
+    "ef2-hr-001",
+    "ef2-hr-002",
+    "ef2-hr-004",
+    "ef2-prod-001",
+    "ef2-prod-005",
+    "ef2-sec-002",
+    "ef2-sec-003",
+    "ef2-sec-008",
+    "me-010",
+    "me-033",
+    "rob-calib-011",
+    "rob-calib-013",
+    "rob-train-011"
+  ],
+  "task_ids": [
+    "task_ef2-hr-001_r1",
+    "task_ef2-hr-001_r2",
+    "task_ef2-hr-002_r1",
+    "task_ef2-hr-002_r2",
+    "task_ef2-hr-004_r1",
+    "task_ef2-hr-004_r2",
+    "task_ef2-fin-002_r1",
+    "task_ef2-fin-002_r2",
+    "task_ef2-fin-007_r1",
+    "task_ef2-fin-007_r2",
+    "task_ef2-sec-002_r1",
+    "task_ef2-sec-002_r2",
+    "task_ef2-sec-003_r1",
+    "task_ef2-sec-003_r2",
+    "task_ef2-sec-008_r1",
+    "task_ef2-sec-008_r2",
+    "task_ef2-prod-001_r1",
+    "task_ef2-prod-001_r2",
+    "task_ef2-prod-005_r1",
+    "task_ef2-prod-005_r2",
+    "task_ec_td_002_r1",
+    "task_ec_td_002_r2",
+    "task_ec_cal_007_r1",
+    "task_ec_cal_007_r2",
+    "task_ec_test_009_r1",
+    "task_ec_test_009_r2",
+    "task_me-010_r1",
+    "task_me-010_r2",
+    "task_me-033_r1",
+    "task_me-033_r2",
+    "task_rob-train-011_r1",
+    "task_rob-train-011_r2",
+    "task_rob-calib-011_r1",
+    "task_rob-calib-011_r2",
+    "task_rob-calib-013_r1",
+    "task_rob-calib-013_r2"
+  ],
+  "tasks": [
+    {
+      "task_id": "task_ef2-hr-001_r1",
+      "example_id": "ef2-hr-001",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-hr-001",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-001_claim_0001",
+      "claim_text": "Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption.",
+      "query": "What does official documentation specify regarding: Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption?",
+      "candidate_answer": "Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption.",
+      "evidence_chunk_ids": [
+        "doc_hr_leave_2026_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-hr-001_r2",
+      "example_id": "ef2-hr-001",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-hr-001",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-001_claim_0001",
+      "claim_text": "Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption.",
+      "query": "What does official documentation specify regarding: Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption?",
+      "candidate_answer": "Primary caregivers are entitled to 16 weeks of paid parental leave upon birth or adoption.",
+      "evidence_chunk_ids": [
+        "doc_hr_leave_2026_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-hr-002_r1",
+      "example_id": "ef2-hr-002",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-hr-002",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-002_claim_0001",
+      "claim_text": "Secondary caregivers are entitled to 8 weeks of paid parental leave.",
+      "query": "What does official documentation specify regarding: Secondary caregivers are entitled to 8 weeks of paid parental leave?",
+      "candidate_answer": "Secondary caregivers are entitled to 8 weeks of paid parental leave.",
+      "evidence_chunk_ids": [
+        "doc_hr_leave_2026_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-hr-002_r2",
+      "example_id": "ef2-hr-002",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-hr-002",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-002_claim_0001",
+      "claim_text": "Secondary caregivers are entitled to 8 weeks of paid parental leave.",
+      "query": "What does official documentation specify regarding: Secondary caregivers are entitled to 8 weeks of paid parental leave?",
+      "candidate_answer": "Secondary caregivers are entitled to 8 weeks of paid parental leave.",
+      "evidence_chunk_ids": [
+        "doc_hr_leave_2026_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-hr-004_r1",
+      "example_id": "ef2-hr-004",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-hr-004",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-004_claim_0001",
+      "claim_text": "Engineering staff are authorized to work remotely 3 days each week.",
+      "query": "What does official documentation specify regarding: Engineering staff are authorized to work remotely 3 days each week?",
+      "candidate_answer": "Engineering staff are authorized to work remotely 3 days each week.",
+      "evidence_chunk_ids": [
+        "doc_hr_remote_guideline_c0000",
+        "doc_hr_exec_memo_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-hr-004_r2",
+      "example_id": "ef2-hr-004",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-hr-004",
+      "domain": "hr_policy",
+      "claim_id": "ef2-hr-004_claim_0001",
+      "claim_text": "Engineering staff are authorized to work remotely 3 days each week.",
+      "query": "What does official documentation specify regarding: Engineering staff are authorized to work remotely 3 days each week?",
+      "candidate_answer": "Engineering staff are authorized to work remotely 3 days each week.",
+      "evidence_chunk_ids": [
+        "doc_hr_remote_guideline_c0000",
+        "doc_hr_exec_memo_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-fin-002_r1",
+      "example_id": "ef2-fin-002",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-fin-002",
+      "domain": "finance_expense",
+      "claim_id": "ef2-fin-002_claim_0001",
+      "claim_text": "International travel per diem is $200 per day across all international locations.",
+      "query": "What does official documentation specify regarding: International travel per diem is $200 per day across all international locations?",
+      "candidate_answer": "International travel per diem is $200 per day across all international locations.",
+      "evidence_chunk_ids": [
+        "doc_fin_travel_allowances_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-fin-002_r2",
+      "example_id": "ef2-fin-002",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-fin-002",
+      "domain": "finance_expense",
+      "claim_id": "ef2-fin-002_claim_0001",
+      "claim_text": "International travel per diem is $200 per day across all international locations.",
+      "query": "What does official documentation specify regarding: International travel per diem is $200 per day across all international locations?",
+      "candidate_answer": "International travel per diem is $200 per day across all international locations.",
+      "evidence_chunk_ids": [
+        "doc_fin_travel_allowances_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-fin-007_r1",
+      "example_id": "ef2-fin-007",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-fin-007",
+      "domain": "finance_expense",
+      "claim_id": "ef2-fin-007_claim_0001",
+      "claim_text": "Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000.",
+      "query": "What does official documentation specify regarding: Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000?",
+      "candidate_answer": "Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000.",
+      "evidence_chunk_ids": [
+        "doc_fin_signoff_matrix_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-fin-007_r2",
+      "example_id": "ef2-fin-007",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-fin-007",
+      "domain": "finance_expense",
+      "claim_id": "ef2-fin-007_claim_0001",
+      "claim_text": "Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000.",
+      "query": "What does official documentation specify regarding: Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000?",
+      "candidate_answer": "Vice Presidents must hold an MBA degree to authorize purchase orders above $100,000.",
+      "evidence_chunk_ids": [
+        "doc_fin_signoff_matrix_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-002_r1",
+      "example_id": "ef2-sec-002",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-sec-002",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-002_claim_0001",
+      "claim_text": "Employees must rotate their login passwords every 90 days.",
+      "query": "What does official documentation specify regarding: Employees must rotate their login passwords every 90 days?",
+      "candidate_answer": "Employees must rotate their login passwords every 90 days.",
+      "evidence_chunk_ids": [
+        "doc_sec_password_standard_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-002_r2",
+      "example_id": "ef2-sec-002",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-sec-002",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-002_claim_0001",
+      "claim_text": "Employees must rotate their login passwords every 90 days.",
+      "query": "What does official documentation specify regarding: Employees must rotate their login passwords every 90 days?",
+      "candidate_answer": "Employees must rotate their login passwords every 90 days.",
+      "evidence_chunk_ids": [
+        "doc_sec_password_standard_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-003_r1",
+      "example_id": "ef2-sec-003",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-sec-003",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-003_claim_0001",
+      "claim_text": "Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors.",
+      "query": "What does official documentation specify regarding: Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors?",
+      "candidate_answer": "Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors.",
+      "evidence_chunk_ids": [
+        "doc_sec_password_standard_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-003_r2",
+      "example_id": "ef2-sec-003",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-sec-003",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-003_claim_0001",
+      "claim_text": "Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors.",
+      "query": "What does official documentation specify regarding: Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors?",
+      "candidate_answer": "Hardware security keys with FIDO2 WebAuthn support are mandatory for contractors.",
+      "evidence_chunk_ids": [
+        "doc_sec_password_standard_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-008_r1",
+      "example_id": "ef2-sec-008",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-sec-008",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-008_claim_0001",
+      "claim_text": "Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys.",
+      "query": "What does official documentation specify regarding: Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys?",
+      "candidate_answer": "Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys.",
+      "evidence_chunk_ids": [
+        "doc_sec_tls_config_c0000",
+        "doc_sec_kms_policy_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-sec-008_r2",
+      "example_id": "ef2-sec-008",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-sec-008",
+      "domain": "infosec_cloud",
+      "claim_id": "ef2-sec-008_claim_0001",
+      "claim_text": "Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys.",
+      "query": "What does official documentation specify regarding: Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys?",
+      "candidate_answer": "Client endpoints enforce TLS 1.3, while inter-VPC transit is encrypted using annually rotated KMS keys.",
+      "evidence_chunk_ids": [
+        "doc_sec_tls_config_c0000",
+        "doc_sec_kms_policy_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-prod-001_r1",
+      "example_id": "ef2-prod-001",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-prod-001",
+      "domain": "product_specs",
+      "claim_id": "ef2-prod-001_claim_0001",
+      "claim_text": "The tablet display supports an adaptive refresh rate up to 120Hz.",
+      "query": "What does official documentation specify regarding: The tablet display supports an adaptive refresh rate up to 120Hz?",
+      "candidate_answer": "The tablet display supports an adaptive refresh rate up to 120Hz.",
+      "evidence_chunk_ids": [
+        "doc_prod_display_spec_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-prod-001_r2",
+      "example_id": "ef2-prod-001",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-prod-001",
+      "domain": "product_specs",
+      "claim_id": "ef2-prod-001_claim_0001",
+      "claim_text": "The tablet display supports an adaptive refresh rate up to 120Hz.",
+      "query": "What does official documentation specify regarding: The tablet display supports an adaptive refresh rate up to 120Hz?",
+      "candidate_answer": "The tablet display supports an adaptive refresh rate up to 120Hz.",
+      "evidence_chunk_ids": [
+        "doc_prod_display_spec_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-prod-005_r1",
+      "example_id": "ef2-prod-005",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ef2-prod-005",
+      "domain": "product_specs",
+      "claim_id": "ef2-prod-005_claim_0001",
+      "claim_text": "Wireless charging supports 50W MagSafe wireless speed.",
+      "query": "What does official documentation specify regarding: Wireless charging supports 50W MagSafe wireless speed?",
+      "candidate_answer": "Wireless charging supports 50W MagSafe wireless speed.",
+      "evidence_chunk_ids": [
+        "doc_prod_battery_charging_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ef2-prod-005_r2",
+      "example_id": "ef2-prod-005",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ef2-prod-005",
+      "domain": "product_specs",
+      "claim_id": "ef2-prod-005_claim_0001",
+      "claim_text": "Wireless charging supports 50W MagSafe wireless speed.",
+      "query": "What does official documentation specify regarding: Wireless charging supports 50W MagSafe wireless speed?",
+      "candidate_answer": "Wireless charging supports 50W MagSafe wireless speed.",
+      "evidence_chunk_ids": [
+        "doc_prod_battery_charging_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_td_002_r1",
+      "example_id": "ec_td_002",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ec_td_002",
+      "domain": "healthcare_info",
+      "claim_id": "ec_td_002_claim_0001",
+      "claim_text": "HealthGuard Platinum covers elective cosmetic dermatology procedures.",
+      "query": "What does official documentation specify regarding: HealthGuard Platinum covers elective cosmetic dermatology procedures?",
+      "candidate_answer": "HealthGuard Platinum covers elective cosmetic dermatology procedures.",
+      "evidence_chunk_ids": [
+        "doc_ec_health_silver_td_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_td_002_r2",
+      "example_id": "ec_td_002",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ec_td_002",
+      "domain": "healthcare_info",
+      "claim_id": "ec_td_002_claim_0001",
+      "claim_text": "HealthGuard Platinum covers elective cosmetic dermatology procedures.",
+      "query": "What does official documentation specify regarding: HealthGuard Platinum covers elective cosmetic dermatology procedures?",
+      "candidate_answer": "HealthGuard Platinum covers elective cosmetic dermatology procedures.",
+      "evidence_chunk_ids": [
+        "doc_ec_health_silver_td_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_cal_007_r1",
+      "example_id": "ec_cal_007",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ec_cal_007",
+      "domain": "technical_docs",
+      "claim_id": "ec_cal_007_claim_0001",
+      "claim_text": "Snapshot backups execute every 6 hours across all primary databases.",
+      "query": "What does official documentation specify regarding: Snapshot backups execute every 6 hours across all primary databases?",
+      "candidate_answer": "Snapshot backups execute every 6 hours across all primary databases.",
+      "evidence_chunk_ids": [
+        "doc_ec_backup_2025_cal_c0000",
+        "doc_ec_backup_2023_cal_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_cal_007_r2",
+      "example_id": "ec_cal_007",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ec_cal_007",
+      "domain": "technical_docs",
+      "claim_id": "ec_cal_007_claim_0001",
+      "claim_text": "Snapshot backups execute every 6 hours across all primary databases.",
+      "query": "What does official documentation specify regarding: Snapshot backups execute every 6 hours across all primary databases?",
+      "candidate_answer": "Snapshot backups execute every 6 hours across all primary databases.",
+      "evidence_chunk_ids": [
+        "doc_ec_backup_2025_cal_c0000",
+        "doc_ec_backup_2023_cal_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_test_009_r1",
+      "example_id": "ec_test_009",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_ec_test_009",
+      "domain": "technical_docs",
+      "claim_id": "ec_test_009_claim_0001",
+      "claim_text": "A production cluster requires at least 3 master nodes to maintain Raft consensus.",
+      "query": "What does official documentation specify regarding: A production cluster requires at least 3 master nodes to maintain Raft consensus?",
+      "candidate_answer": "A production cluster requires at least 3 master nodes to maintain Raft consensus.",
+      "evidence_chunk_ids": [
+        "doc_ec_comp_node_test_c0000",
+        "doc_ec_comp_quorum_test_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_ec_test_009_r2",
+      "example_id": "ec_test_009",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_ec_test_009",
+      "domain": "technical_docs",
+      "claim_id": "ec_test_009_claim_0001",
+      "claim_text": "A production cluster requires at least 3 master nodes to maintain Raft consensus.",
+      "query": "What does official documentation specify regarding: A production cluster requires at least 3 master nodes to maintain Raft consensus?",
+      "candidate_answer": "A production cluster requires at least 3 master nodes to maintain Raft consensus.",
+      "evidence_chunk_ids": [
+        "doc_ec_comp_node_test_c0000",
+        "doc_ec_comp_quorum_test_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_me-010_r1",
+      "example_id": "me-010",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_me-010",
+      "domain": "product_specs",
+      "claim_id": "me-010_claim_0001",
+      "claim_text": "The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty.",
+      "query": "What does official documentation specify regarding: The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty?",
+      "candidate_answer": "The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty.",
+      "evidence_chunk_ids": [
+        "doc_train_cam_ip_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_me-010_r2",
+      "example_id": "me-010",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_me-010",
+      "domain": "product_specs",
+      "claim_id": "me-010_claim_0001",
+      "claim_text": "The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty.",
+      "query": "What does official documentation specify regarding: The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty?",
+      "candidate_answer": "The outdoor surveillance camera has an IP67 weatherproof rating and includes a 10-year replacement warranty.",
+      "evidence_chunk_ids": [
+        "doc_train_cam_ip_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_me-033_r1",
+      "example_id": "me-033",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_me-033",
+      "domain": "healthcare_info",
+      "claim_id": "me-033_claim_0001",
+      "claim_text": "Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration.",
+      "query": "What does official documentation specify regarding: Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration?",
+      "candidate_answer": "Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration.",
+      "evidence_chunk_ids": [
+        "doc_test_med_ors_a_c0000",
+        "doc_test_med_ors_b_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_me-033_r2",
+      "example_id": "me-033",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_me-033",
+      "domain": "healthcare_info",
+      "claim_id": "me-033_claim_0001",
+      "claim_text": "Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration.",
+      "query": "What does official documentation specify regarding: Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration?",
+      "candidate_answer": "Oral rehydration therapy includes sodium and glucose, and hypertonic energy drinks are recommended for infants with severe dehydration.",
+      "evidence_chunk_ids": [
+        "doc_test_med_ors_a_c0000",
+        "doc_test_med_ors_b_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-train-011_r1",
+      "example_id": "rob-train-011",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_rob-train-011",
+      "domain": "healthcare_info",
+      "claim_id": "rob-train-011_claim_0001",
+      "claim_text": "Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius.",
+      "query": "What does official documentation specify regarding: Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius?",
+      "candidate_answer": "Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius.",
+      "evidence_chunk_ids": [
+        "doc_rob_tr_trunc_preamble_c0000",
+        "doc_rob_tr_trunc_payload_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-train-011_r2",
+      "example_id": "rob-train-011",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_rob-train-011",
+      "domain": "healthcare_info",
+      "claim_id": "rob-train-011_claim_0001",
+      "claim_text": "Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius.",
+      "query": "What does official documentation specify regarding: Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius?",
+      "candidate_answer": "Reconstituted penicillin suspensions must be refrigerated between 2 and 8 degrees Celsius.",
+      "evidence_chunk_ids": [
+        "doc_rob_tr_trunc_preamble_c0000",
+        "doc_rob_tr_trunc_payload_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-calib-011_r1",
+      "example_id": "rob-calib-011",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_rob-calib-011",
+      "domain": "finance_expense",
+      "claim_id": "rob-calib-011_claim_0001",
+      "claim_text": "Outbound wire transfers over $50,000 require authorization from two executive officers.",
+      "query": "What does official documentation specify regarding: Outbound wire transfers over $50,000 require authorization from two executive officers?",
+      "candidate_answer": "Outbound wire transfers over $50,000 require authorization from two executive officers.",
+      "evidence_chunk_ids": [
+        "doc_rob_ca_trunc_preamble_c0000",
+        "doc_rob_ca_trunc_payload_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-calib-011_r2",
+      "example_id": "rob-calib-011",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_rob-calib-011",
+      "domain": "finance_expense",
+      "claim_id": "rob-calib-011_claim_0001",
+      "claim_text": "Outbound wire transfers over $50,000 require authorization from two executive officers.",
+      "query": "What does official documentation specify regarding: Outbound wire transfers over $50,000 require authorization from two executive officers?",
+      "candidate_answer": "Outbound wire transfers over $50,000 require authorization from two executive officers.",
+      "evidence_chunk_ids": [
+        "doc_rob_ca_trunc_preamble_c0000",
+        "doc_rob_ca_trunc_payload_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-calib-013_r1",
+      "example_id": "rob-calib-013",
+      "rater_slot": "rater_1",
+      "packet_id": "pkt_rob-calib-013",
+      "domain": "technical_docs",
+      "claim_id": "rob-calib-013_claim_0001",
+      "claim_text": "System health monitor queries are restricted to a maximum of 10 concurrent threads.",
+      "query": "What does official documentation specify regarding: System health monitor queries are restricted to a maximum of 10 concurrent threads?",
+      "candidate_answer": "System health monitor queries are restricted to a maximum of 10 concurrent threads.",
+      "evidence_chunk_ids": [
+        "doc_rob_ca_ex_01_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    },
+    {
+      "task_id": "task_rob-calib-013_r2",
+      "example_id": "rob-calib-013",
+      "rater_slot": "rater_2",
+      "packet_id": "pkt_rob-calib-013",
+      "domain": "technical_docs",
+      "claim_id": "rob-calib-013_claim_0001",
+      "claim_text": "System health monitor queries are restricted to a maximum of 10 concurrent threads.",
+      "query": "What does official documentation specify regarding: System health monitor queries are restricted to a maximum of 10 concurrent threads?",
+      "candidate_answer": "System health monitor queries are restricted to a maximum of 10 concurrent threads.",
+      "evidence_chunk_ids": [
+        "doc_rob_ca_ex_01_c0000"
+      ],
+      "is_pilot": true,
+      "status": "PENDING_ASSIGNMENT",
+      "assigned_annotator_id": null,
+      "submission_id": null,
+      "rubric_version": "2.1.0"
+    }
+  ]
+}

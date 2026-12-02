@@ -1,0 +1,10 @@
+{
+  "schema_version": "2.1.0",
+  "phase": "milestone_2_phase_3_3",
+  "status": "AWAITING_COMPLETED_ANNOTATIONS",
+  "total_adjudications": 0,
+  "pending_adjudications_count": 0,
+  "target_cohens_kappa": 0.85,
+  "adjudication_records": {},
+  "audit_note": "Human adjudication will be triggered once independent dual-blind annotations are submitted and inter-annotator disagreements are identified."
+}

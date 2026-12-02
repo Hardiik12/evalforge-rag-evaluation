@@ -1,0 +1,4177 @@
+{
+  "manifest_version": "2.0.0",
+  "description": "EvalForge Milestone 2 Phase 3.1 Externalized Evidence Corpus Manifest",
+  "total_documents": 206,
+  "total_unique_text_hashes": 203,
+  "duplicate_content_groups": {
+    "dup_group_302146ff469c": [
+      "doc_train_prod_01",
+      "doc_train_prod_01_dup"
+    ],
+    "dup_group_38234f14fd11": [
+      "doc_calib_kafka_01",
+      "doc_calib_kafka_01_dup"
+    ],
+    "dup_group_fe581c323db1": [
+      "doc_test_med_egfr_01",
+      "doc_test_med_egfr_01_dup"
+    ]
+  },
+  "documents": {
+    "doc_calib_fin_01": {
+      "document_id": "doc_calib_fin_01",
+      "chunk_id": "doc_calib_fin_01_c0000",
+      "source_record_id": "me-012",
+      "source_record_ids": [
+        "me-012"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "a5f8994911f7ba80f65702aa74e79e03732d8458cd31eee80dd75cbb04967e7c",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Standard Mileage Rates"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_fin_alc": {
+      "document_id": "doc_calib_fin_alc",
+      "chunk_id": "doc_calib_fin_alc_c0000",
+      "source_record_id": "me-022",
+      "source_record_ids": [
+        "me-022"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ae93a1fee3c47845a5beb388884a247dd290a95092e09b10dbc0a6f48dc2d906",
+      "byte_length": 74,
+      "character_length": 74,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Non-Reimbursable Disallowances"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_fin_rec": {
+      "document_id": "doc_calib_fin_rec",
+      "chunk_id": "doc_calib_fin_rec_c0000",
+      "source_record_id": "me-022",
+      "source_record_ids": [
+        "me-022"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "cb8d848e9f425930e8a98b566395f3750fc450e480bcc1faf85e819cb2bb083d",
+      "byte_length": 73,
+      "character_length": 73,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Receipt Retention Requirements"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_gym": {
+      "document_id": "doc_calib_gym",
+      "chunk_id": "doc_calib_gym_c0000",
+      "source_record_id": "me-020",
+      "source_record_ids": [
+        "me-020"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "f53e0964e8c57a270d62120a1507acd6daf9941a4c7b84a0be6127a2831ddbb3",
+      "byte_length": 71,
+      "character_length": 71,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Fitness Center Facility Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_hr_01": {
+      "document_id": "doc_calib_hr_01",
+      "chunk_id": "doc_calib_hr_01_c0000",
+      "source_record_id": "me-013",
+      "source_record_ids": [
+        "me-013"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ebbecd24f9483efc895bf75e20e46d6c7b853b00f0a1b7d6d7ba9c9f79a99bef",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Standard Workweek Definition"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_hr_leave": {
+      "document_id": "doc_calib_hr_leave",
+      "chunk_id": "doc_calib_hr_leave_c0000",
+      "source_record_id": "me-020",
+      "source_record_ids": [
+        "me-020"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "0b680984b78ebd8771f8b04743ccc2ac7bfd7e9296eb4898fae3a06820418920",
+      "byte_length": 98,
+      "character_length": 98,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Parental Leave Advance Notice"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_kafka_01": {
+      "document_id": "doc_calib_kafka_01",
+      "chunk_id": "doc_calib_kafka_01_c0000",
+      "source_record_id": "me-017",
+      "source_record_ids": [
+        "me-017"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "38234f14fd11254de261d3ca29cf4e61bee2fb6a636b054d03e90c552b920343",
+      "byte_length": 96,
+      "character_length": 96,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Kafka Metrics Guide"
+      },
+      "duplicate_content_group": "dup_group_38234f14fd11"
+    },
+    "doc_calib_kafka_01_dup": {
+      "document_id": "doc_calib_kafka_01_dup",
+      "chunk_id": "doc_calib_kafka_01_dup_c0000",
+      "source_record_id": "me-017",
+      "source_record_ids": [
+        "me-017"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "38234f14fd11254de261d3ca29cf4e61bee2fb6a636b054d03e90c552b920343",
+      "byte_length": 96,
+      "character_length": 96,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Kafka Metrics Guide Mirror"
+      },
+      "duplicate_content_group": "dup_group_38234f14fd11"
+    },
+    "doc_calib_med_01": {
+      "document_id": "doc_calib_med_01",
+      "chunk_id": "doc_calib_med_01_c0000",
+      "source_record_id": "me-015",
+      "source_record_ids": [
+        "me-015"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "adcda9af76c71898a1353acf70ef01af57ae279f9cb531371a34d9a1dbeb3aef",
+      "byte_length": 105,
+      "character_length": 105,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Glycemic Monitoring Interval"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_med_02": {
+      "document_id": "doc_calib_med_02",
+      "chunk_id": "doc_calib_med_02_c0000",
+      "source_record_id": "me-015",
+      "source_record_ids": [
+        "me-015"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "205d2f86dc1549aee46af0851e24723a2807cc444535cd267fd396259ff2ab8b",
+      "byte_length": 111,
+      "character_length": 111,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical HbA1c Target Thresholds"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_med_ibup_a": {
+      "document_id": "doc_calib_med_ibup_a",
+      "chunk_id": "doc_calib_med_ibup_a_c0000",
+      "source_record_id": "me-019",
+      "source_record_ids": [
+        "me-019"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "3f03789139ddc46d0ccb38299ae606a09d1782962589694f9d309b3baea7e317",
+      "byte_length": 110,
+      "character_length": 110,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical Analgesic Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_med_ibup_b": {
+      "document_id": "doc_calib_med_ibup_b",
+      "chunk_id": "doc_calib_med_ibup_b_c0000",
+      "source_record_id": "me-019",
+      "source_record_ids": [
+        "me-019"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "05d42975b4a3b4b6dcecfeea1b69d12f4865777e7e5f3a8f279bdc3bfcb59c32",
+      "byte_length": 97,
+      "character_length": 97,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Over-The-Counter Safety Monograph"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_parking": {
+      "document_id": "doc_calib_parking",
+      "chunk_id": "doc_calib_parking_c0000",
+      "source_record_id": "me-020",
+      "source_record_ids": [
+        "me-020"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "2383e704ea2dc74776bb60256037f73f4528e2778903eed3c72dd4c0ce0e9994",
+      "byte_length": 92,
+      "character_length": 92,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Parking Garage Access Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_prod_01": {
+      "document_id": "doc_calib_prod_01",
+      "chunk_id": "doc_calib_prod_01_c0000",
+      "source_record_id": "me-016",
+      "source_record_ids": [
+        "me-016"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ae361bff85611337791028332a0775d16effaa01476cec4593261084e6e47586",
+      "byte_length": 79,
+      "character_length": 79,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Laptop Physical Specifications"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_prod_02": {
+      "document_id": "doc_calib_prod_02",
+      "chunk_id": "doc_calib_prod_02_c0000",
+      "source_record_id": "me-016",
+      "source_record_ids": [
+        "me-016"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "19485eb0d1417f377ebd1aceea16e7399892fbcaebc32f75f1a26ca7abc34954",
+      "byte_length": 102,
+      "character_length": 102,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Battery Capacity and Endurance"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_prod_03": {
+      "document_id": "doc_calib_prod_03",
+      "chunk_id": "doc_calib_prod_03_c0000",
+      "source_record_id": "me-016",
+      "source_record_ids": [
+        "me-016"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "2b1c78075b189459cb3f86efd1e63531aeccc984321ec93c2ea991b7c6f72ccb",
+      "byte_length": 90,
+      "character_length": 90,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Display Panel Specification"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_redis_slots": {
+      "document_id": "doc_calib_redis_slots",
+      "chunk_id": "doc_calib_redis_slots_c0000",
+      "source_record_id": "me-021",
+      "source_record_ids": [
+        "me-021"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "5858c70da999c2b2771a85b88ad2db00c4a1e912fff42ab2db5eea23de91a94a",
+      "byte_length": 85,
+      "character_length": 85,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Redis Cluster Hash Sharding"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_sec_01": {
+      "document_id": "doc_calib_sec_01",
+      "chunk_id": "doc_calib_sec_01_c0000",
+      "source_record_id": "me-014",
+      "source_record_ids": [
+        "me-014"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "a33fa1102b944bcf4a98cd34f0938d3f94f9ab984e619d32efd95bb4a1ef806f",
+      "byte_length": 106,
+      "character_length": 106,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "VPN Authentication Standards"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_sec_timeout_a": {
+      "document_id": "doc_calib_sec_timeout_a",
+      "chunk_id": "doc_calib_sec_timeout_a_c0000",
+      "source_record_id": "me-018",
+      "source_record_ids": [
+        "me-018"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "73bb6c8b5b2ed7ce28e1fb13b2e262a7be83ab640fe7b5efb078197cdea40999",
+      "byte_length": 98,
+      "character_length": 98,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Admin Console Timeout Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_calib_sec_timeout_b": {
+      "document_id": "doc_calib_sec_timeout_b",
+      "chunk_id": "doc_calib_sec_timeout_b_c0000",
+      "source_record_id": "me-018",
+      "source_record_ids": [
+        "me-018"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "fadb251248838afa6e3d02a32dad16258fab0911567655028040d00e38309033",
+      "byte_length": 92,
+      "character_length": 92,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Privileged Account Access Controls"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_backup_2023_cal": {
+      "document_id": "doc_ec_backup_2023_cal",
+      "chunk_id": "doc_ec_backup_2023_cal_c0000",
+      "source_record_id": "ec_cal_007",
+      "source_record_ids": [
+        "ec_cal_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5de87eeeae04c58f2ce9c57ef602d3ae821f9f807069ba47cdf0662bb22ef6ef",
+      "byte_length": 72,
+      "character_length": 72,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Database Ops Schedule 2023"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_backup_2025_cal": {
+      "document_id": "doc_ec_backup_2025_cal",
+      "chunk_id": "doc_ec_backup_2025_cal_c0000",
+      "source_record_id": "ec_cal_007",
+      "source_record_ids": [
+        "ec_cal_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "8df1d9d8dd811efc462c87fc5e1d5cd821b45e502e1ca02b86660a2572d2a84c",
+      "byte_length": 68,
+      "character_length": 68,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Database Ops Schedule 2025"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_bonus_2024_td": {
+      "document_id": "doc_ec_bonus_2024_td",
+      "chunk_id": "doc_ec_bonus_2024_td_c0000",
+      "source_record_id": "ec_td_007",
+      "source_record_ids": [
+        "ec_td_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "6fe6af441132128050cb7c7fe2e8b6462cb53aef748af475af73a7ca95c21097",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Compensation Memo 2024"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_bonus_2026_td": {
+      "document_id": "doc_ec_bonus_2026_td",
+      "chunk_id": "doc_ec_bonus_2026_td_c0000",
+      "source_record_id": "ec_td_007",
+      "source_record_ids": [
+        "ec_td_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "db0ced1b72e9c5c2e34946fc3a6495f3900bffc10ca73dbc587e2a3590188ac3",
+      "byte_length": 76,
+      "character_length": 76,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Compensation Memo 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_card_gold_test": {
+      "document_id": "doc_ec_card_gold_test",
+      "chunk_id": "doc_ec_card_gold_test_c0000",
+      "source_record_id": "ec_test_002",
+      "source_record_ids": [
+        "ec_test_002"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "8e68321f5ef8d01200116d19003180214cc620bc9d427374c314fb663b48d2c3",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "ApexCard Gold Member Terms"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_base_td": {
+      "document_id": "doc_ec_comp_base_td",
+      "chunk_id": "doc_ec_comp_base_td_c0000",
+      "source_record_id": "ec_td_009",
+      "source_record_ids": [
+        "ec_td_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5136e796431f8b186c8278072830894df709b38d32cd0d82e5d405abb96dd79f",
+      "byte_length": 83,
+      "character_length": 83,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Base Employee Benefits"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_flight_cal": {
+      "document_id": "doc_ec_comp_flight_cal",
+      "chunk_id": "doc_ec_comp_flight_cal_c0000",
+      "source_record_id": "ec_cal_009",
+      "source_record_ids": [
+        "ec_cal_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "ed3877a47c7b44c35f5d9a88b1efd3b89fbaaae8c608c4770e1c981004f0a049",
+      "byte_length": 108,
+      "character_length": 108,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Air Travel Booking Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_hotel_cal": {
+      "document_id": "doc_ec_comp_hotel_cal",
+      "chunk_id": "doc_ec_comp_hotel_cal_c0000",
+      "source_record_id": "ec_cal_009",
+      "source_record_ids": [
+        "ec_cal_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "0a5a92c76e1be5b0dc8738e49fbf87bb18f6884a06992ca4784e9834dc436bb5",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Lodging and Accommodation Standards"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_node_test": {
+      "document_id": "doc_ec_comp_node_test",
+      "chunk_id": "doc_ec_comp_node_test_c0000",
+      "source_record_id": "ec_test_009",
+      "source_record_ids": [
+        "ec_test_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "866f852827807185cbf639f18c8183023ec223628703d40ecdffa15cad84f069",
+      "byte_length": 102,
+      "character_length": 102,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cluster Node Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_quorum_test": {
+      "document_id": "doc_ec_comp_quorum_test",
+      "chunk_id": "doc_ec_comp_quorum_test_c0000",
+      "source_record_id": "ec_test_009",
+      "source_record_ids": [
+        "ec_test_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "84991e65e3e749f129a23b9ba8ea73fbae5ce54b9d12dc10a65772cedca07958",
+      "byte_length": 103,
+      "character_length": 103,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Consensus Engine Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_comp_senior_td": {
+      "document_id": "doc_ec_comp_senior_td",
+      "chunk_id": "doc_ec_comp_senior_td_c0000",
+      "source_record_id": "ec_td_009",
+      "source_record_ids": [
+        "ec_td_009"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "927358548c02429b7b61e24101d5adce09f414406b91ee22083d6863de1a5f60",
+      "byte_length": 94,
+      "character_length": 94,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Seniority Compensation Addendum"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_contra_alc_cal": {
+      "document_id": "doc_ec_contra_alc_cal",
+      "chunk_id": "doc_ec_contra_alc_cal_c0000",
+      "source_record_id": "ec_cal_011",
+      "source_record_ids": [
+        "ec_cal_011"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "a7d0aad575508009e47983bff44a44ae8f8323d568c95ded9413ff61e7d53553",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Expense Disallowed Items"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_contra_ip_td": {
+      "document_id": "doc_ec_contra_ip_td",
+      "chunk_id": "doc_ec_contra_ip_td_c0000",
+      "source_record_id": "ec_td_011",
+      "source_record_ids": [
+        "ec_td_011"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "8913e02a380db9a7e2be7380c478074244a1938c1df8c68c1e209d6b79e05701",
+      "byte_length": 119,
+      "character_length": 119,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Device Durability and Ingress Rating"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_contra_port_test": {
+      "document_id": "doc_ec_contra_port_test",
+      "chunk_id": "doc_ec_contra_port_test_c0000",
+      "source_record_id": "ec_test_011",
+      "source_record_ids": [
+        "ec_test_011"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "fc72aa36e138c7b717fd7c152896684b7f1375401679f7a84fa0805a65579d39",
+      "byte_length": 112,
+      "character_length": 112,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Default Network Port Configuration"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_db_fam_cal": {
+      "document_id": "doc_ec_db_fam_cal",
+      "chunk_id": "doc_ec_db_fam_cal_c0000",
+      "source_record_id": "ec_cal_004",
+      "source_record_ids": [
+        "ec_cal_004"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "8719c9e1cf503c49f787d464b7cdda61fa1e59f43956e65bce0e1863d78ed8ec",
+      "byte_length": 129,
+      "character_length": 129,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "DataStore Architecture Whitepaper"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_db_overview_td": {
+      "document_id": "doc_ec_db_overview_td",
+      "chunk_id": "doc_ec_db_overview_td_c0000",
+      "source_record_id": "ec_td_003",
+      "source_record_ids": [
+        "ec_td_003"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "bb09af1e8e4342a25481d6f5e1299dd928156e96b85377a2842286fe11c98749",
+      "byte_length": 102,
+      "character_length": 102,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Relational Engine Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_cook_test": {
+      "document_id": "doc_ec_dist_cook_test",
+      "chunk_id": "doc_ec_dist_cook_test_c0000",
+      "source_record_id": "ec_test_010",
+      "source_record_ids": [
+        "ec_test_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "9635840d9aa711c09aa2a6e648b106fa7db68e4fceceb977e1b68a7f68d3b370",
+      "byte_length": 102,
+      "character_length": 102,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cafeteria Cold Food Handling Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_exp_td": {
+      "document_id": "doc_ec_dist_exp_td",
+      "chunk_id": "doc_ec_dist_exp_td_c0000",
+      "source_record_id": "ec_td_010",
+      "source_record_ids": [
+        "ec_td_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "ca215fdc6405b488ca9e10a99ac25bada77d8114a54e4d19b4995d28b1341945",
+      "byte_length": 90,
+      "character_length": 90,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Expense Submission Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_gym_cal": {
+      "document_id": "doc_ec_dist_gym_cal",
+      "chunk_id": "doc_ec_dist_gym_cal_c0000",
+      "source_record_id": "ec_cal_010",
+      "source_record_ids": [
+        "ec_cal_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "88ed8ac7b39032b9ea8f9813239277fec17b01c6b6b7566430dade588403c017",
+      "byte_length": 109,
+      "character_length": 109,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Gym Facility Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_key_cal": {
+      "document_id": "doc_ec_dist_key_cal",
+      "chunk_id": "doc_ec_dist_key_cal_c0000",
+      "source_record_id": "ec_cal_010",
+      "source_record_ids": [
+        "ec_cal_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "1368a28d3f536bf65164976ddaa9477a42e10a89f36e5784d4b34bf31de51938",
+      "byte_length": 85,
+      "character_length": 85,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Developer Credential Lifecycle"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_med_test": {
+      "document_id": "doc_ec_dist_med_test",
+      "chunk_id": "doc_ec_dist_med_test_c0000",
+      "source_record_id": "ec_test_010",
+      "source_record_ids": [
+        "ec_test_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "0a020f1c24a6ab6bc011efe73db380726caea2401d23a8343ac272e1aeb8300d",
+      "byte_length": 95,
+      "character_length": 95,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Pharmacy Storage Protocols"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_dist_wh_td": {
+      "document_id": "doc_ec_dist_wh_td",
+      "chunk_id": "doc_ec_dist_wh_td_c0000",
+      "source_record_id": "ec_td_010",
+      "source_record_ids": [
+        "ec_td_010"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "2af8fc158c9f5207e38ebbaa8c75f7a2a2d049bff0f63983dbbb1188d3138846",
+      "byte_length": 86,
+      "character_length": 86,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Warehouse Logistics Safety Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_health_silver_td": {
+      "document_id": "doc_ec_health_silver_td",
+      "chunk_id": "doc_ec_health_silver_td_c0000",
+      "source_record_id": "ec_td_002",
+      "source_record_ids": [
+        "ec_td_002"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "687462857eae6b7aa295561d8afe3d38566c42a13cb1aeedff68dc63c9e19f31",
+      "byte_length": 104,
+      "character_length": 104,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "HealthGuard Silver Benefits Schedule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_meal_fin_cal": {
+      "document_id": "doc_ec_meal_fin_cal",
+      "chunk_id": "doc_ec_meal_fin_cal_c0000",
+      "source_record_id": "ec_cal_005",
+      "source_record_ids": [
+        "ec_cal_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "ca99e18ddd018e362d5d8271bc328423fc80620e755aa81c478e270adac08b4b",
+      "byte_length": 79,
+      "character_length": 79,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Finance Expense Manual"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_meal_travel_cal": {
+      "document_id": "doc_ec_meal_travel_cal",
+      "chunk_id": "doc_ec_meal_travel_cal_c0000",
+      "source_record_id": "ec_cal_005",
+      "source_record_ids": [
+        "ec_cal_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "9eda69214faeb1a6c70d7dd79632048cfb89c318aace1e5bbbbfaef7f5ae6a3c",
+      "byte_length": 67,
+      "character_length": 67,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Travel Handbook"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_mfa_guide_cal": {
+      "document_id": "doc_ec_mfa_guide_cal",
+      "chunk_id": "doc_ec_mfa_guide_cal_c0000",
+      "source_record_id": "ec_cal_003",
+      "source_record_ids": [
+        "ec_cal_003"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "832bd80526a2fa42f651bdda4a3c134879bedf533b213060ad711ac2204169cc",
+      "byte_length": 108,
+      "character_length": 108,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Identity Access Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_mileage_v1_cal": {
+      "document_id": "doc_ec_mileage_v1_cal",
+      "chunk_id": "doc_ec_mileage_v1_cal_c0000",
+      "source_record_id": "ec_cal_006",
+      "source_record_ids": [
+        "ec_cal_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "bcb668256adc04b5b50742995bd9b0736d33549509b4d41e83e0737980953c3c",
+      "byte_length": 67,
+      "character_length": 67,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Travel Expense Policy v1.0"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_mileage_v2_cal": {
+      "document_id": "doc_ec_mileage_v2_cal",
+      "chunk_id": "doc_ec_mileage_v2_cal_c0000",
+      "source_record_id": "ec_cal_006",
+      "source_record_ids": [
+        "ec_cal_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "c81f1c30a6d0b38acc9b143e7c2b179ab5baeeb10d0b7c2e61117d037bd9027e",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Travel Expense Policy v2.0"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_neut_charge_td": {
+      "document_id": "doc_ec_neut_charge_td",
+      "chunk_id": "doc_ec_neut_charge_td_c0000",
+      "source_record_id": "ec_td_012",
+      "source_record_ids": [
+        "ec_td_012"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5b7dc320b6675155b34163ff0917763d18fcf8211d2c72d2f73da8c85fb924ea",
+      "byte_length": 103,
+      "character_length": 103,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Battery Charging Information"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_neut_gym_cal": {
+      "document_id": "doc_ec_neut_gym_cal",
+      "chunk_id": "doc_ec_neut_gym_cal_c0000",
+      "source_record_id": "ec_cal_012",
+      "source_record_ids": [
+        "ec_cal_012"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "f3d6304687b074dbdc1ac22659bb048219509a566f5028324274d7b630193d39",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Wellness and Fitness Perks"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_neut_iso_test": {
+      "document_id": "doc_ec_neut_iso_test",
+      "chunk_id": "doc_ec_neut_iso_test_c0000",
+      "source_record_id": "ec_test_012",
+      "source_record_ids": [
+        "ec_test_012"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "0bdcee51f062e054f30cc2c0ee2c4b74ef9514b18e073ef64e33bc362117d469",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Compliance Certifications Overview"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_or500_alias_test": {
+      "document_id": "doc_ec_or500_alias_test",
+      "chunk_id": "doc_ec_or500_alias_test_c0000",
+      "source_record_id": "ec_test_003",
+      "source_record_ids": [
+        "ec_test_003"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "fa84db71fc52925156dcb445b085e879bf4f423df294191955bd5a232e202fb4",
+      "byte_length": 96,
+      "character_length": 96,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Networking Hardware Catalog"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_pto_2023_td": {
+      "document_id": "doc_ec_pto_2023_td",
+      "chunk_id": "doc_ec_pto_2023_td_c0000",
+      "source_record_id": "ec_td_006",
+      "source_record_ids": [
+        "ec_td_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5c0e353bc5f2e2b5318be2290d6dd965ca64c5a4f41075fd396c590b7227235e",
+      "byte_length": 64,
+      "character_length": 64,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Annual Leave Policy 2023"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_pto_2026_td": {
+      "document_id": "doc_ec_pto_2026_td",
+      "chunk_id": "doc_ec_pto_2026_td_c0000",
+      "source_record_id": "ec_td_006",
+      "source_record_ids": [
+        "ec_td_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "25d218fff0ccab85e6c0ac752b0ff63b63dc6278c5301a7e02ea97a8ecfaecd7",
+      "byte_length": 114,
+      "character_length": 114,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Annual Leave Policy 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_pwd_iam_test": {
+      "document_id": "doc_ec_pwd_iam_test",
+      "chunk_id": "doc_ec_pwd_iam_test_c0000",
+      "source_record_id": "ec_test_005",
+      "source_record_ids": [
+        "ec_test_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "657349a0e171dc70a1bcf247b661606e2b48774a72d5d6f189e01a0b12ddb31a",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "IAM Access Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_pwd_infosec_test": {
+      "document_id": "doc_ec_pwd_infosec_test",
+      "chunk_id": "doc_ec_pwd_infosec_test_c0000",
+      "source_record_id": "ec_test_005",
+      "source_record_ids": [
+        "ec_test_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "fcbb5f6468ab50aa2725eca08aa0baba68d4044c0c06dbbe18bc4ad52ea6e31b",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Infosec Password Guidance"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_retention_2024_test": {
+      "document_id": "doc_ec_retention_2024_test",
+      "chunk_id": "doc_ec_retention_2024_test_c0000",
+      "source_record_id": "ec_test_006",
+      "source_record_ids": [
+        "ec_test_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "04424f9f6aa1cf45e1da2bacc8e9137c8a5081f8a00290f27adbd80c31d46b32",
+      "byte_length": 63,
+      "character_length": 63,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Data Retention Policy 2024"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_retention_2026_test": {
+      "document_id": "doc_ec_retention_2026_test",
+      "chunk_id": "doc_ec_retention_2026_test_c0000",
+      "source_record_id": "ec_test_006",
+      "source_record_ids": [
+        "ec_test_006"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "a0243b653b84377c10370efee4af1f2cdf3756b0a4a543cae995eef7a43faec5",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Data Retention Standard 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_router_fam_td": {
+      "document_id": "doc_ec_router_fam_td",
+      "chunk_id": "doc_ec_router_fam_td_c0000",
+      "source_record_id": "ec_td_004",
+      "source_record_ids": [
+        "ec_td_004"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "0c8cb059b183c809067cdf01c4813cd1c283e04f53b82a092918a0862e820999",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "OmniRouter Platform Overview"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_router_x300_td": {
+      "document_id": "doc_ec_router_x300_td",
+      "chunk_id": "doc_ec_router_x300_td_c0000",
+      "source_record_id": "ec_td_001",
+      "source_record_ids": [
+        "ec_td_001"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "25851c533fa02c652bb11944c59d271165a5aceca1586a085b542525bd7bfd4c",
+      "byte_length": 88,
+      "character_length": 88,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "OmniRouter X300 Hardware Specifications"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_corp_test": {
+      "document_id": "doc_ec_scope_corp_test",
+      "chunk_id": "doc_ec_scope_corp_test_c0000",
+      "source_record_id": "ec_test_008",
+      "source_record_ids": [
+        "ec_test_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "f1dec16ff46fd61f3ba8f597a4c1137f75c47c7936fc7a91072f4fccf24db154",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Development Environment Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_ct_cal": {
+      "document_id": "doc_ec_scope_ct_cal",
+      "chunk_id": "doc_ec_scope_ct_cal_c0000",
+      "source_record_id": "ec_cal_008",
+      "source_record_ids": [
+        "ec_cal_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "0b4f0ee72aff3dc4ce599dc7a69a9884e5bf1dea21f5d32ca937de5bc3eb20e6",
+      "byte_length": 91,
+      "character_length": 91,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Independent Contractor Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_ft_cal": {
+      "document_id": "doc_ec_scope_ft_cal",
+      "chunk_id": "doc_ec_scope_ft_cal_c0000",
+      "source_record_id": "ec_cal_008",
+      "source_record_ids": [
+        "ec_cal_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "9703bb9c45a3cc97e6efa7cc86614b957ccd32b28bbfa5514219115bec79789d",
+      "byte_length": 97,
+      "character_length": 97,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Full-Time Staff Expense Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_prod_test": {
+      "document_id": "doc_ec_scope_prod_test",
+      "chunk_id": "doc_ec_scope_prod_test_c0000",
+      "source_record_id": "ec_test_008",
+      "source_record_ids": [
+        "ec_test_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "632e769bf713ab69b86dc1bc8fd47fbf726732e9e6ee0d4f355b9b319a0abb09",
+      "byte_length": 114,
+      "character_length": 114,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Production Environment Security Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_uk_td": {
+      "document_id": "doc_ec_scope_uk_td",
+      "chunk_id": "doc_ec_scope_uk_td_c0000",
+      "source_record_id": "ec_td_008",
+      "source_record_ids": [
+        "ec_td_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5dcc2b1e77dc5efc963cd60eb8634f23d2efc3501ddfef3445b4da9fba782105",
+      "byte_length": 81,
+      "character_length": 81,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "UK International Employee Handbook"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_scope_us_td": {
+      "document_id": "doc_ec_scope_us_td",
+      "chunk_id": "doc_ec_scope_us_td_c0000",
+      "source_record_id": "ec_td_008",
+      "source_record_ids": [
+        "ec_td_008"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "494c50ec5ae8669e016b8bc940daab1e1f0d63602dc81ab6d57d831601e7bd1e",
+      "byte_length": 68,
+      "character_length": 68,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "US Domestic Employee Handbook"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_sec_fam_test": {
+      "document_id": "doc_ec_sec_fam_test",
+      "chunk_id": "doc_ec_sec_fam_test_c0000",
+      "source_record_id": "ec_test_004",
+      "source_record_ids": [
+        "ec_test_004"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "302026be8731c552339d157d4e7f2d990336d72104d2cf24f47ea45b25cfebed",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "SecureGate Security Suite Manual"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_sec_std_cal": {
+      "document_id": "doc_ec_sec_std_cal",
+      "chunk_id": "doc_ec_sec_std_cal_c0000",
+      "source_record_id": "ec_cal_002",
+      "source_record_ids": [
+        "ec_cal_002"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "7659723cb345febb74e7d5363bee4908fffbcf540b288bb6d778a3d19ab184eb",
+      "byte_length": 89,
+      "character_length": 89,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "CloudArmor Standard Plan Details"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_server_rx700_test": {
+      "document_id": "doc_ec_server_rx700_test",
+      "chunk_id": "doc_ec_server_rx700_test_c0000",
+      "source_record_id": "ec_test_001",
+      "source_record_ids": [
+        "ec_test_001"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "4a81d16da1fc3775d6ef836acc7046451184381ac9282ef1d06b846b0b776dd1",
+      "byte_length": 96,
+      "character_length": 96,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "PowerEdge RX700 Specification Sheet"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_switch_s200_cal": {
+      "document_id": "doc_ec_switch_s200_cal",
+      "chunk_id": "doc_ec_switch_s200_cal_c0000",
+      "source_record_id": "ec_cal_001",
+      "source_record_ids": [
+        "ec_cal_001"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "e8bc9af7b5d35b29b38a72ea2b9b518704d1a2ead3d2aa37253352e2f27fc795",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "CoreSwitch Pro-200 Hardware Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_warranty_2025_test": {
+      "document_id": "doc_ec_warranty_2025_test",
+      "chunk_id": "doc_ec_warranty_2025_test_c0000",
+      "source_record_id": "ec_test_007",
+      "source_record_ids": [
+        "ec_test_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "af64dc575b2c7a829783eb45b4ff87eaaa016a11bfee739aa5165f198fc1a650",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Warranty Terms 2025"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_warranty_2026_test": {
+      "document_id": "doc_ec_warranty_2026_test",
+      "chunk_id": "doc_ec_warranty_2026_test_c0000",
+      "source_record_id": "ec_test_007",
+      "source_record_ids": [
+        "ec_test_007"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "1f49d82a9d16885884675a229e74d0898e048965d0b7df4b4df497c0da056b23",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Warranty Terms 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_wfh_hr_td": {
+      "document_id": "doc_ec_wfh_hr_td",
+      "chunk_id": "doc_ec_wfh_hr_td_c0000",
+      "source_record_id": "ec_td_005",
+      "source_record_ids": [
+        "ec_td_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "5e072eed980c2a02fc8c94b36e7e3128f9fa9a6627446f0409e6576e3247e424",
+      "byte_length": 82,
+      "character_length": 82,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate HR Telework Guideline"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_ec_wfh_ops_td": {
+      "document_id": "doc_ec_wfh_ops_td",
+      "chunk_id": "doc_ec_wfh_ops_td_c0000",
+      "source_record_id": "ec_td_005",
+      "source_record_ids": [
+        "ec_td_005"
+      ],
+      "source_dataset_path": "benchmark/entity_conflict_benchmark_v1.json",
+      "text_sha256": "28b88430e6376f5774cf73b07411a4ab0b0078292533f9d855ed5ed951b14248",
+      "byte_length": 83,
+      "character_length": 83,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Operations Working Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_fin_asset_deprec_part1": {
+      "document_id": "doc_fin_asset_deprec_part1",
+      "chunk_id": "doc_fin_asset_deprec_part1_c0000",
+      "source_record_id": "ef2-fin-008",
+      "source_record_ids": [
+        "ef2-fin-008",
+        "ef2-fin-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "a6892a2b51890e91ad4243beed70859b1ce6a7a9aca31fcbc5fd94a56cdbee3e",
+      "byte_length": 112,
+      "character_length": 112,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Fixed Asset Capitalization Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_fin_asset_deprec_part2": {
+      "document_id": "doc_fin_asset_deprec_part2",
+      "chunk_id": "doc_fin_asset_deprec_part2_c0000",
+      "source_record_id": "ef2-fin-008",
+      "source_record_ids": [
+        "ef2-fin-008",
+        "ef2-fin-009"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "2476506df9e08b00d2f1158fcd35ab862aee8faef49ddba1d1921a1b84ef3278",
+      "byte_length": 110,
+      "character_length": 110,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Depreciation Schedules Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_fin_receipt_rules": {
+      "document_id": "doc_fin_receipt_rules",
+      "chunk_id": "doc_fin_receipt_rules_c0000",
+      "source_record_id": "ef2-fin-004",
+      "source_record_ids": [
+        "ef2-fin-004",
+        "ef2-fin-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "391fccae749c6df3eef9b562c47facf78c0d4d1d904c3e58600cbfe6ed583f63",
+      "byte_length": 162,
+      "character_length": 162,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Receipt Retention and Documentation Protocol"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_fin_signoff_matrix": {
+      "document_id": "doc_fin_signoff_matrix",
+      "chunk_id": "doc_fin_signoff_matrix_c0000",
+      "source_record_id": "ef2-fin-006",
+      "source_record_ids": [
+        "ef2-fin-006",
+        "ef2-fin-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "c891c399c9e17cafa33a6582e2d7e865b91d14f9175ae11eca9750f81a3f6f55",
+      "byte_length": 171,
+      "character_length": 171,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Financial Delegation of Authority"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_fin_travel_allowances": {
+      "document_id": "doc_fin_travel_allowances",
+      "chunk_id": "doc_fin_travel_allowances_c0000",
+      "source_record_id": "ef2-fin-001",
+      "source_record_ids": [
+        "ef2-fin-001",
+        "ef2-fin-002",
+        "ef2-fin-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "dbf5b1a175d1e0a19204028c586f3a2799deb06f6aa635f83b3c12e5860c2d95",
+      "byte_length": 182,
+      "character_length": 182,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Travel & Expense Manual 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_exec_memo": {
+      "document_id": "doc_hr_exec_memo",
+      "chunk_id": "doc_hr_exec_memo_c0000",
+      "source_record_id": "ef2-hr-004",
+      "source_record_ids": [
+        "ef2-hr-004"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "71e0da1dd859e593a873d6472eefd2f1bb3659b0cdba55894440afc000b760c1",
+      "byte_length": 107,
+      "character_length": 107,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Executive Directive Q1"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_leave_2026": {
+      "document_id": "doc_hr_leave_2026",
+      "chunk_id": "doc_hr_leave_2026_c0000",
+      "source_record_id": "ef2-hr-001",
+      "source_record_ids": [
+        "ef2-hr-001",
+        "ef2-hr-002",
+        "ef2-hr-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "ff198bc659512bd06d21df6a956613e321b2495cd8a9c30746c98a76b708beac",
+      "byte_length": 348,
+      "character_length": 348,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Leave and Attendance Policy 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_probation_terms": {
+      "document_id": "doc_hr_probation_terms",
+      "chunk_id": "doc_hr_probation_terms_c0000",
+      "source_record_id": "ef2-hr-006",
+      "source_record_ids": [
+        "ef2-hr-006",
+        "ef2-hr-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "74186680a4ae145863995a37fb66f6838f0f3562a2f404fd66dd157cac31cf3d",
+      "byte_length": 151,
+      "character_length": 151,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Probationary Employment Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_remote_allowance": {
+      "document_id": "doc_hr_remote_allowance",
+      "chunk_id": "doc_hr_remote_allowance_c0000",
+      "source_record_id": "ef2-hr-005",
+      "source_record_ids": [
+        "ef2-hr-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "9e883568c55b7374e71c1d960a3cbf2c54344d97a32aea3273227a76b3f8fff7",
+      "byte_length": 110,
+      "character_length": 110,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Remote Setup Allowance Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_remote_guideline": {
+      "document_id": "doc_hr_remote_guideline",
+      "chunk_id": "doc_hr_remote_guideline_c0000",
+      "source_record_id": "ef2-hr-004",
+      "source_record_ids": [
+        "ef2-hr-004"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "0fff4461c11b165b96963a3d355aca4ec127aac30cb44a303c67f0e2dba7c870",
+      "byte_length": 81,
+      "character_length": 81,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Flexible Work Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_severance_doc1": {
+      "document_id": "doc_hr_severance_doc1",
+      "chunk_id": "doc_hr_severance_doc1_c0000",
+      "source_record_id": "ef2-hr-008",
+      "source_record_ids": [
+        "ef2-hr-008",
+        "ef2-hr-009",
+        "ef2-hr-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "a917da385afd58d41bf687a113624c5df8389d17716b9e61096ad6cabc1164bb",
+      "byte_length": 94,
+      "character_length": 94,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Involuntary Termination Schedule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_hr_severance_doc2": {
+      "document_id": "doc_hr_severance_doc2",
+      "chunk_id": "doc_hr_severance_doc2_c0000",
+      "source_record_id": "ef2-hr-008",
+      "source_record_ids": [
+        "ef2-hr-008"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "d3b3dab5d7a7cdc8153b7c55f40d0375d5ac2374a7059a1531d99ed4ea68b7eb",
+      "byte_length": 121,
+      "character_length": 121,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Executive Health Benefit Continuation"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_med_coldchain_protocol": {
+      "document_id": "doc_med_coldchain_protocol",
+      "chunk_id": "doc_med_coldchain_protocol_c0000",
+      "source_record_id": "ef2-med-001",
+      "source_record_ids": [
+        "ef2-med-001",
+        "ef2-med-002",
+        "ef2-med-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "efdfc709ffd883212096d765e99ca58e1f25b5208ecb42d66292dddcd23b3629",
+      "byte_length": 253,
+      "character_length": 249,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical Biological Cold Chain Storage Protocol"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_med_ed_triage_flow": {
+      "document_id": "doc_med_ed_triage_flow",
+      "chunk_id": "doc_med_ed_triage_flow_c0000",
+      "source_record_id": "ef2-med-006",
+      "source_record_ids": [
+        "ef2-med-006",
+        "ef2-med-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "a4394d0d15576e9b7b258b079ddf53570448eadd8be0fb2e6fcbe35a31240b2f",
+      "byte_length": 194,
+      "character_length": 194,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Emergency Severity Index Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_med_hipaa_breach": {
+      "document_id": "doc_med_hipaa_breach",
+      "chunk_id": "doc_med_hipaa_breach_c0000",
+      "source_record_id": "ef2-med-008",
+      "source_record_ids": [
+        "ef2-med-008",
+        "ef2-med-009"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "aeafce88908de07a6e154ce31d0c24e41b910a737cf5fb0b343e666e85040341",
+      "byte_length": 165,
+      "character_length": 165,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Breach Notification Mandate"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_med_hipaa_phi": {
+      "document_id": "doc_med_hipaa_phi",
+      "chunk_id": "doc_med_hipaa_phi_c0000",
+      "source_record_id": "ef2-med-008",
+      "source_record_ids": [
+        "ef2-med-008",
+        "ef2-med-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "9a4a1f284b97e3139d029ec9e06e0680079e8444a3702b88e6d966c881e840b8",
+      "byte_length": 159,
+      "character_length": 159,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "HIPAA Minimum Necessary Rule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_med_record_retention": {
+      "document_id": "doc_med_record_retention",
+      "chunk_id": "doc_med_record_retention_c0000",
+      "source_record_id": "ef2-med-004",
+      "source_record_ids": [
+        "ef2-med-004",
+        "ef2-med-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "4cce790f7e93eab43beaa1f6013a76006e4c3a9f348882772aa75d8df559deac",
+      "byte_length": 228,
+      "character_length": 228,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Hospital Medical Record Retention Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_prod_applecare_analog": {
+      "document_id": "doc_prod_applecare_analog",
+      "chunk_id": "doc_prod_applecare_analog_c0000",
+      "source_record_id": "ef2-prod-008",
+      "source_record_ids": [
+        "ef2-prod-008"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "cec556565863fb4e4d1397a864e54745120c982c82ac9086bfc52e30c9d1a6ab",
+      "byte_length": 135,
+      "character_length": 135,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Extended Protection Plan Coverage"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_prod_battery_charging": {
+      "document_id": "doc_prod_battery_charging",
+      "chunk_id": "doc_prod_battery_charging_c0000",
+      "source_record_id": "ef2-prod-004",
+      "source_record_ids": [
+        "ef2-prod-004",
+        "ef2-prod-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "3990ee56a8290a16298b110c5def89d1155b1c65388263042d14b05984843110",
+      "byte_length": 158,
+      "character_length": 158,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Battery & Power Management Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_prod_display_spec": {
+      "document_id": "doc_prod_display_spec",
+      "chunk_id": "doc_prod_display_spec_c0000",
+      "source_record_id": "ef2-prod-001",
+      "source_record_ids": [
+        "ef2-prod-001",
+        "ef2-prod-002",
+        "ef2-prod-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "c2f93a0f57926b0f5f545c7e9a148e216e2792717f3691c43ca6added481ab8a",
+      "byte_length": 161,
+      "character_length": 161,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "ProTablet Ultra Technical Specifications"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_prod_warranty_terms": {
+      "document_id": "doc_prod_warranty_terms",
+      "chunk_id": "doc_prod_warranty_terms_c0000",
+      "source_record_id": "ef2-prod-008",
+      "source_record_ids": [
+        "ef2-prod-008",
+        "ef2-prod-009",
+        "ef2-prod-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "97c42edffb896300b6233d5a637b8c4a9dfc316c4d071431cbd47176a656e0b9",
+      "byte_length": 129,
+      "character_length": 129,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Limited Hardware Warranty"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_prod_waterproof_ingress": {
+      "document_id": "doc_prod_waterproof_ingress",
+      "chunk_id": "doc_prod_waterproof_ingress_c0000",
+      "source_record_id": "ef2-prod-006",
+      "source_record_ids": [
+        "ef2-prod-006",
+        "ef2-prod-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "efb19f2ce03b14557f5a7b7f6ac6a8b71ee04ce098f5d516c2d6b7c48a62c191",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Ingress Protection & Environmental Testing"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_cond_01": {
+      "document_id": "doc_rob_ca_cond_01",
+      "chunk_id": "doc_rob_ca_cond_01_c0000",
+      "source_record_id": "rob-calib-004",
+      "source_record_ids": [
+        "rob-calib-004"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "ccd775b8e13e47bf9aaeade0869e4614ee4776429f08feee4b2f280975ac9fcf",
+      "byte_length": 138,
+      "character_length": 138,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "First Class Flight Travel Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_conf_a": {
+      "document_id": "doc_rob_ca_conf_a",
+      "chunk_id": "doc_rob_ca_conf_a_c0000",
+      "source_record_id": "rob-calib-009",
+      "source_record_ids": [
+        "rob-calib-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "b3b41aab974063fe8b1dbce8f05ae8cb6ffab87110b9aea1da0de658f5602667",
+      "byte_length": 84,
+      "character_length": 84,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cache Memory Sizing Reference"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_conf_b": {
+      "document_id": "doc_rob_ca_conf_b",
+      "chunk_id": "doc_rob_ca_conf_b_c0000",
+      "source_record_id": "rob-calib-009",
+      "source_record_ids": [
+        "rob-calib-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "959701acc9c734b995a100642e6526e9da301fa159f90c4a3e1ef067799a247a",
+      "byte_length": 89,
+      "character_length": 89,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "High Availability Configuration Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_dist_noise1": {
+      "document_id": "doc_rob_ca_dist_noise1",
+      "chunk_id": "doc_rob_ca_dist_noise1_c0000",
+      "source_record_id": "rob-calib-010",
+      "source_record_ids": [
+        "rob-calib-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "9b840ea231f1c2a6d1e8803ab7d37290277b70476254f8081f91fd4d09aef683",
+      "byte_length": 61,
+      "character_length": 61,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Hospital Cafeteria Hours"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_dist_noise2": {
+      "document_id": "doc_rob_ca_dist_noise2",
+      "chunk_id": "doc_rob_ca_dist_noise2_c0000",
+      "source_record_id": "rob-calib-010",
+      "source_record_ids": [
+        "rob-calib-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "816002caedb3fd9195c1cc204eb9db9f38c1029813fe31724abb43fb76b64b17",
+      "byte_length": 86,
+      "character_length": 86,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Patient Visitor Badging Protocol"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_dist_target": {
+      "document_id": "doc_rob_ca_dist_target",
+      "chunk_id": "doc_rob_ca_dist_target_c0000",
+      "source_record_id": "rob-calib-010",
+      "source_record_ids": [
+        "rob-calib-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "eb21cd3f23d1c52c7617cf9e06ee2b6493a1b1df68f02ecb53459e17f866342f",
+      "byte_length": 88,
+      "character_length": 88,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Adult Immunization Schedule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_ent_01": {
+      "document_id": "doc_rob_ca_ent_01",
+      "chunk_id": "doc_rob_ca_ent_01_c0000",
+      "source_record_id": "rob-calib-003",
+      "source_record_ids": [
+        "rob-calib-003"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "7c9f2ae2e10db9811826aabbe746d662dd890c3bd7d7c2fa3a539950fb5ba587",
+      "byte_length": 96,
+      "character_length": 96,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "PostgreSQL Replica Documentation"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_ex_01": {
+      "document_id": "doc_rob_ca_ex_01",
+      "chunk_id": "doc_rob_ca_ex_01_c0000",
+      "source_record_id": "rob-calib-013",
+      "source_record_ids": [
+        "rob-calib-013"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "2847862d0ec45817f1728ddc46ec2cd670b847acc720c6f1edf71a75f97a9bd9",
+      "byte_length": 136,
+      "character_length": 136,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Database Query Throttling Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_mult_a": {
+      "document_id": "doc_rob_ca_mult_a",
+      "chunk_id": "doc_rob_ca_mult_a_c0000",
+      "source_record_id": "rob-calib-008",
+      "source_record_ids": [
+        "rob-calib-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "5f184b607b2fc603243707966ed9006e4414822093b528cdb2ad0e8c849600b2",
+      "byte_length": 100,
+      "character_length": 100,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Kubernetes Cluster Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_mult_b": {
+      "document_id": "doc_rob_ca_mult_b",
+      "chunk_id": "doc_rob_ca_mult_b_c0000",
+      "source_record_id": "rob-calib-008",
+      "source_record_ids": [
+        "rob-calib-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "6b51fe3538a06ea248e72705bb9baba2b821aa9b77cd54fbfdb9dca68d57f4c9",
+      "byte_length": 106,
+      "character_length": 106,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Key Rotation Timetable"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_neg_01": {
+      "document_id": "doc_rob_ca_neg_01",
+      "chunk_id": "doc_rob_ca_neg_01_c0000",
+      "source_record_id": "rob-calib-005",
+      "source_record_ids": [
+        "rob-calib-005"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "e70d67b68eca8f465b0d36aa4fb5f27cade5fa646c25cec5c53d2df209a49a99",
+      "byte_length": 134,
+      "character_length": 134,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical Audit Findings"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_part_01": {
+      "document_id": "doc_rob_ca_part_01",
+      "chunk_id": "doc_rob_ca_part_01_c0000",
+      "source_record_id": "rob-calib-007",
+      "source_record_ids": [
+        "rob-calib-007"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "e2c09f114a7552d08e8b48bec57147638124619f0c61286d92cded416a0642eb",
+      "byte_length": 105,
+      "character_length": 105,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Tuition Assistance Program"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_prec_draft": {
+      "document_id": "doc_rob_ca_prec_draft",
+      "chunk_id": "doc_rob_ca_prec_draft_c0000",
+      "source_record_id": "rob-calib-002",
+      "source_record_ids": [
+        "rob-calib-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "078f178dd5a32ff14c0685615f1c9a804e803c0a77b7f9823e967d1494475441",
+      "byte_length": 122,
+      "character_length": 122,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Working Group Discussion Draft 2025"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_prec_ratified": {
+      "document_id": "doc_rob_ca_prec_ratified",
+      "chunk_id": "doc_rob_ca_prec_ratified_c0000",
+      "source_record_id": "rob-calib-002",
+      "source_record_ids": [
+        "rob-calib-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "0ab2f09101f0ce687ac19a25f22463f57f70003c7063576e8a58eddf101ba865",
+      "byte_length": 156,
+      "character_length": 156,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Ratified Employee Code of Conduct 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_sub_a": {
+      "document_id": "doc_rob_ca_sub_a",
+      "chunk_id": "doc_rob_ca_sub_a_c0000",
+      "source_record_id": "rob-calib-012",
+      "source_record_ids": [
+        "rob-calib-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "744f480d09f0967010ac43dd4c96afdfdaa6c359f3baab80955c5c799c883450",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Storage Array Enclosure Form Factor"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_sub_b": {
+      "document_id": "doc_rob_ca_sub_b",
+      "chunk_id": "doc_rob_ca_sub_b_c0000",
+      "source_record_id": "rob-calib-012",
+      "source_record_ids": [
+        "rob-calib-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "908ef4a708410f3604cf52139dfc82be60ca7d49a36bc51016cfb58023dbfad9",
+      "byte_length": 78,
+      "character_length": 78,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Storage Drive Density"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_time_01": {
+      "document_id": "doc_rob_ca_time_01",
+      "chunk_id": "doc_rob_ca_time_01_c0000",
+      "source_record_id": "rob-calib-001",
+      "source_record_ids": [
+        "rob-calib-001"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "d14e4f07faa336d64c753162fb6ea3bb1bed89226f04d98aa70b11da9a26c373",
+      "byte_length": 150,
+      "character_length": 150,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "TLS Encryption Standard 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_trunc_payload": {
+      "document_id": "doc_rob_ca_trunc_payload",
+      "chunk_id": "doc_rob_ca_trunc_payload_c0000",
+      "source_record_id": "rob-calib-011",
+      "source_record_ids": [
+        "rob-calib-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "852a3fe4616771c1ff9944f021e9ca43e702ee3adad493f0a1f44f3cc5cd200e",
+      "byte_length": 119,
+      "character_length": 119,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Wire Transfer Approval Authority"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_trunc_preamble": {
+      "document_id": "doc_rob_ca_trunc_preamble",
+      "chunk_id": "doc_rob_ca_trunc_preamble_c0000",
+      "source_record_id": "rob-calib-011",
+      "source_record_ids": [
+        "rob-calib-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "083bb1efa04911f176bc01b0a7e9d4324679cd3076d41cd0b4b7124a2b5698a7",
+      "byte_length": 452,
+      "character_length": 452,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Treasury Overview"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_ca_unit_01": {
+      "document_id": "doc_rob_ca_unit_01",
+      "chunk_id": "doc_rob_ca_unit_01_c0000",
+      "source_record_id": "rob-calib-006",
+      "source_record_ids": [
+        "rob-calib-006"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "126c97c283a71f3345f50bf74676aef7da383474e1d9034fba87de0fb392ff19",
+      "byte_length": 89,
+      "character_length": 89,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Mobile Workstation Battery Spec"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_cond_01": {
+      "document_id": "doc_rob_te_cond_01",
+      "chunk_id": "doc_rob_te_cond_01_c0000",
+      "source_record_id": "rob-test-004",
+      "source_record_ids": [
+        "rob-test-004"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "4ba5f3f875ae19e0e0b56ebb35f753763e8c5e8b5a77bc42ac6944aa9ec8389d",
+      "byte_length": 137,
+      "character_length": 137,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Sabbatical Leave Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_conf_a": {
+      "document_id": "doc_rob_te_conf_a",
+      "chunk_id": "doc_rob_te_conf_a_c0000",
+      "source_record_id": "rob-test-009",
+      "source_record_ids": [
+        "rob-test-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "b36976b84c0b7d1f15750fffdccd3a0f6b5dbf36d0adfe5fb93d96a4de16e96e",
+      "byte_length": 91,
+      "character_length": 91,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Access Management Standard Doc 12"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_conf_b": {
+      "document_id": "doc_rob_te_conf_b",
+      "chunk_id": "doc_rob_te_conf_b_c0000",
+      "source_record_id": "rob-test-009",
+      "source_record_ids": [
+        "rob-test-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "7b14904103a834520f59aba7090160f456fee51361adccad63b1628a5c8b67d3",
+      "byte_length": 91,
+      "character_length": 91,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Identity Governance Policy Sec 3"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_dist_noise1": {
+      "document_id": "doc_rob_te_dist_noise1",
+      "chunk_id": "doc_rob_te_dist_noise1_c0000",
+      "source_record_id": "rob-test-010",
+      "source_record_ids": [
+        "rob-test-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "763bbab951ba1ff28a479532780709154d56c0d60a10a3675eaddcd718cbd9fe",
+      "byte_length": 87,
+      "character_length": 87,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Holiday Observance"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_dist_noise2": {
+      "document_id": "doc_rob_te_dist_noise2",
+      "chunk_id": "doc_rob_te_dist_noise2_c0000",
+      "source_record_id": "rob-test-010",
+      "source_record_ids": [
+        "rob-test-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "21fd56c8d90185dad7756169284ea9a737acdb30600e1bce06dd2695e673a7a9",
+      "byte_length": 85,
+      "character_length": 85,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Printer Toner Replacement"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_dist_target": {
+      "document_id": "doc_rob_te_dist_target",
+      "chunk_id": "doc_rob_te_dist_target_c0000",
+      "source_record_id": "rob-test-010",
+      "source_record_ids": [
+        "rob-test-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "4b09ff40da0b0cd162ac2edbc58e3c8f707ae40f4da4881c64f1c13b13b5d8e3",
+      "byte_length": 103,
+      "character_length": 103,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Distributed Cache Eviction"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_ent_01": {
+      "document_id": "doc_rob_te_ent_01",
+      "chunk_id": "doc_rob_te_ent_01_c0000",
+      "source_record_id": "rob-test-003",
+      "source_record_ids": [
+        "rob-test-003"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "48436953eb698c0e6f1ced623966be0a2114fb747696b9f98f42349222fe7a84",
+      "byte_length": 84,
+      "character_length": 84,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "OmniRouter X500 Product Sheet"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_ex_01": {
+      "document_id": "doc_rob_te_ex_01",
+      "chunk_id": "doc_rob_te_ex_01_c0000",
+      "source_record_id": "rob-test-013",
+      "source_record_ids": [
+        "rob-test-013"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "136ec9be466ca659b3583f461973dfafcf342532cdcdb814d393ddf993906189",
+      "byte_length": 128,
+      "character_length": 128,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Database Direct Access Security Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_mult_a": {
+      "document_id": "doc_rob_te_mult_a",
+      "chunk_id": "doc_rob_te_mult_a_c0000",
+      "source_record_id": "rob-test-008",
+      "source_record_ids": [
+        "rob-test-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "6ce09e99bcf950eb717d24216a5a5eb8e25acaa82eda2ec4ac765eac4073ad0c",
+      "byte_length": 89,
+      "character_length": 89,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Catering Expense Allowance"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_mult_b": {
+      "document_id": "doc_rob_te_mult_b",
+      "chunk_id": "doc_rob_te_mult_b_c0000",
+      "source_record_id": "rob-test-008",
+      "source_record_ids": [
+        "rob-test-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "1eab1acd9ddd968cd2ae40fc22d1c8adf5dda86eddc3baf10d773b85ca19bb7e",
+      "byte_length": 94,
+      "character_length": 94,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Expense Voucher Timelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_neg_01": {
+      "document_id": "doc_rob_te_neg_01",
+      "chunk_id": "doc_rob_te_neg_01_c0000",
+      "source_record_id": "rob-test-005",
+      "source_record_ids": [
+        "rob-test-005"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "1090f2057b9ed7023939b5f8a5c15e58dd8fa446f6644a55724a9e2bf21ef1c6",
+      "byte_length": 92,
+      "character_length": 92,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "API Gateway Authentication Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_part_01": {
+      "document_id": "doc_rob_te_part_01",
+      "chunk_id": "doc_rob_te_part_01_c0000",
+      "source_record_id": "rob-test-007",
+      "source_record_ids": [
+        "rob-test-007"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "ba53cdd81e6c9fdbfc98e9d6ca60a214b0378e318fd2483318bca10e40f1c0fd",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Ruggedized Smartphone Datasheet"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_prec_draft": {
+      "document_id": "doc_rob_te_prec_draft",
+      "chunk_id": "doc_rob_te_prec_draft_c0000",
+      "source_record_id": "rob-test-002",
+      "source_record_ids": [
+        "rob-test-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "07fe795e59636245465ef78feafafac7f4b15780fffa48f6a7be177328c7211e",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Marketing Asset Hosting Draft Memo 2025"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_prec_ratified": {
+      "document_id": "doc_rob_te_prec_ratified",
+      "chunk_id": "doc_rob_te_prec_ratified_c0000",
+      "source_record_id": "rob-test-002",
+      "source_record_ids": [
+        "rob-test-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "62309099f3efd849a490673d18fc4bb82186530cff01c68973cd0f18930f562f",
+      "byte_length": 134,
+      "character_length": 134,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Enterprise Cloud Architecture Standard (Ratified 2026)"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_sub_a": {
+      "document_id": "doc_rob_te_sub_a",
+      "chunk_id": "doc_rob_te_sub_a_c0000",
+      "source_record_id": "rob-test-012",
+      "source_record_ids": [
+        "rob-test-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "59fa8a75afb61ce8458171d06173529f0c0136b30e6fbbbe76b117f02ef86656",
+      "byte_length": 117,
+      "character_length": 117,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Core Work Hours Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_sub_b": {
+      "document_id": "doc_rob_te_sub_b",
+      "chunk_id": "doc_rob_te_sub_b_c0000",
+      "source_record_id": "rob-test-012",
+      "source_record_ids": [
+        "rob-test-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "163811cc707cbf582e7c941e00bcf2d38148efb7a4ac1d01f0442a49a46954f5",
+      "byte_length": 110,
+      "character_length": 110,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Flexible Scheduling Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_time_01": {
+      "document_id": "doc_rob_te_time_01",
+      "chunk_id": "doc_rob_te_time_01_c0000",
+      "source_record_id": "rob-test-001",
+      "source_record_ids": [
+        "rob-test-001"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "a1590d241c1dfbe76a2083e8a6c089316713cd1daad2921d63e328612a4720c9",
+      "byte_length": 157,
+      "character_length": 157,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Mileage Reimbursement 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_trunc_payload": {
+      "document_id": "doc_rob_te_trunc_payload",
+      "chunk_id": "doc_rob_te_trunc_payload_c0000",
+      "source_record_id": "rob-test-011",
+      "source_record_ids": [
+        "rob-test-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "a256339d9a92259e56af3815e55a4b88f4f3ee68ff4aeb63f64d5661bed849ee",
+      "byte_length": 138,
+      "character_length": 138,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Specimen Centrifugation Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_trunc_preamble": {
+      "document_id": "doc_rob_te_trunc_preamble",
+      "chunk_id": "doc_rob_te_trunc_preamble_c0000",
+      "source_record_id": "rob-test-011",
+      "source_record_ids": [
+        "rob-test-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "6a6f566e3010627ae9b1b21fd188c9e6609505adbed5270b1ff80596e536dd54",
+      "byte_length": 505,
+      "character_length": 505,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical Pathology Laboratory Manual Introduction"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_te_unit_01": {
+      "document_id": "doc_rob_te_unit_01",
+      "chunk_id": "doc_rob_te_unit_01_c0000",
+      "source_record_id": "rob-test-006",
+      "source_record_ids": [
+        "rob-test-006"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "e3fdd7e92003fb7b1146fe77a68148a371be290cfeb2532c5918be9284907daf",
+      "byte_length": 90,
+      "character_length": 90,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Clinical Lab Reference Intervals"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_cond_01": {
+      "document_id": "doc_rob_tr_cond_01",
+      "chunk_id": "doc_rob_tr_cond_01_c0000",
+      "source_record_id": "rob-train-004",
+      "source_record_ids": [
+        "rob-train-004"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "85c8d154d497f0cb7d85d52b2f20b38613550a9c54132afacbda2cdf03b01f47",
+      "byte_length": 144,
+      "character_length": 144,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "International Relocation Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_conf_a": {
+      "document_id": "doc_rob_tr_conf_a",
+      "chunk_id": "doc_rob_tr_conf_a_c0000",
+      "source_record_id": "rob-train-009",
+      "source_record_ids": [
+        "rob-train-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "80061d56ebc495254892c34e40850755526da510fd94349891bd8b86fd45cdb2",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Employee Handbook Sec 4.1"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_conf_b": {
+      "document_id": "doc_rob_tr_conf_b",
+      "chunk_id": "doc_rob_tr_conf_b_c0000",
+      "source_record_id": "rob-train-009",
+      "source_record_ids": [
+        "rob-train-009"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "7db2de0f4658925a27a4272144d28b927a64adc00ed01ecb09c6809a3b50259d",
+      "byte_length": 95,
+      "character_length": 95,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Departure Procedure Sec 9"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_dist_noise1": {
+      "document_id": "doc_rob_tr_dist_noise1",
+      "chunk_id": "doc_rob_tr_dist_noise1_c0000",
+      "source_record_id": "rob-train-010",
+      "source_record_ids": [
+        "rob-train-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "45f8ad092db62164251d7d39c96ab4f2f1bd69573bd6e6d64b577432d6d09276",
+      "byte_length": 89,
+      "character_length": 89,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Facility Janitorial Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_dist_noise2": {
+      "document_id": "doc_rob_tr_dist_noise2",
+      "chunk_id": "doc_rob_tr_dist_noise2_c0000",
+      "source_record_id": "rob-train-010",
+      "source_record_ids": [
+        "rob-train-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "4b695a36445206f92070d63770e4e201a5f94d774d9e72ddcd9aeaa508104019",
+      "byte_length": 88,
+      "character_length": 88,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Visitor Parking Pass Procedure"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_dist_target": {
+      "document_id": "doc_rob_tr_dist_target",
+      "chunk_id": "doc_rob_tr_dist_target_c0000",
+      "source_record_id": "rob-train-010",
+      "source_record_ids": [
+        "rob-train-010"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "594cf19338dad2b3ffbf513bfe4c075c00ac50c82227ba103831f2c1b517dc54",
+      "byte_length": 86,
+      "character_length": 86,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Server RAM Configuration"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_ent_01": {
+      "document_id": "doc_rob_tr_ent_01",
+      "chunk_id": "doc_rob_tr_ent_01_c0000",
+      "source_record_id": "rob-train-003",
+      "source_record_ids": [
+        "rob-train-003"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "a3e0496e582c49a89257c7288107ae1bdc75c6b950156b7d0a770b3ee2d1b33f",
+      "byte_length": 98,
+      "character_length": 98,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "HealthGuard Silver Formulary Summary"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_ex_01": {
+      "document_id": "doc_rob_tr_ex_01",
+      "chunk_id": "doc_rob_tr_ex_01_c0000",
+      "source_record_id": "rob-train-013",
+      "source_record_ids": [
+        "rob-train-013"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "2afb5d900905852dfbe8b5b83bba8794512d5ec8ca10d15214f9cc692fc40b7f",
+      "byte_length": 149,
+      "character_length": 149,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Annual Professional Development Grant"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_mult_a": {
+      "document_id": "doc_rob_tr_mult_a",
+      "chunk_id": "doc_rob_tr_mult_a_c0000",
+      "source_record_id": "rob-train-008",
+      "source_record_ids": [
+        "rob-train-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "5607d3107e4cc4a49ed1d47fb9f0154a2d2717944aacae5375c97404cf06f879",
+      "byte_length": 85,
+      "character_length": 85,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Compiler Infrastructure Project"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_mult_b": {
+      "document_id": "doc_rob_tr_mult_b",
+      "chunk_id": "doc_rob_tr_mult_b_c0000",
+      "source_record_id": "rob-train-008",
+      "source_record_ids": [
+        "rob-train-008"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "9c559d766248fa0f8fd06d2e9afccf318a5e943c26c28e6cf763ef202922a983",
+      "byte_length": 109,
+      "character_length": 109,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Performance Benchmark Report"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_neg_01": {
+      "document_id": "doc_rob_tr_neg_01",
+      "chunk_id": "doc_rob_tr_neg_01_c0000",
+      "source_record_id": "rob-train-005",
+      "source_record_ids": [
+        "rob-train-005"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "6e3762646e947e373a89e589969d18cd3723bd14158b0dfe50ae2e9afc9bb061",
+      "byte_length": 118,
+      "character_length": 118,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Storage Volume Security Standards"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_part_01": {
+      "document_id": "doc_rob_tr_part_01",
+      "chunk_id": "doc_rob_tr_part_01_c0000",
+      "source_record_id": "rob-train-007",
+      "source_record_ids": [
+        "rob-train-007"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "cd3f5b3dae3ebdc470a7725ef86c97db57204df9935905156cde47ee999282a5",
+      "byte_length": 88,
+      "character_length": 88,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cloud Firewall Capabilities"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_prec_global": {
+      "document_id": "doc_rob_tr_prec_global",
+      "chunk_id": "doc_rob_tr_prec_global_c0000",
+      "source_record_id": "rob-train-002",
+      "source_record_ids": [
+        "rob-train-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "ebcb36e8e5147f884d2a6d6495d762c1fd08807831d796acd20a29ddfab18b2f",
+      "byte_length": 155,
+      "character_length": 155,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Global Information Security Master Policy (Ratified 2026)"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_prec_local": {
+      "document_id": "doc_rob_tr_prec_local",
+      "chunk_id": "doc_rob_tr_prec_local_c0000",
+      "source_record_id": "rob-train-002",
+      "source_record_ids": [
+        "rob-train-002"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "531ac3a41fd26d729a6df27f543f9ccbaed63af08857cf1917ab6f151b72b9b2",
+      "byte_length": 115,
+      "character_length": 115,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Regional Branch Draft Memo (Unapproved 2025)"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_sub_a": {
+      "document_id": "doc_rob_tr_sub_a",
+      "chunk_id": "doc_rob_tr_sub_a_c0000",
+      "source_record_id": "rob-train-012",
+      "source_record_ids": [
+        "rob-train-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "a98046cc6ce3dcd9dca092420d4316d8c25cdd9141f249e895cb131995b2aec0",
+      "byte_length": 101,
+      "character_length": 101,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Standard Paid Time Off Notice Rules"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_sub_b": {
+      "document_id": "doc_rob_tr_sub_b",
+      "chunk_id": "doc_rob_tr_sub_b_c0000",
+      "source_record_id": "rob-train-012",
+      "source_record_ids": [
+        "rob-train-012"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "635895e6fd8baf9e9ff56431e9249cdb3a4827f67fb8fc7de1589a59118dd4e7",
+      "byte_length": 84,
+      "character_length": 84,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Emergency Medical Absence Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_time_01": {
+      "document_id": "doc_rob_tr_time_01",
+      "chunk_id": "doc_rob_tr_time_01_c0000",
+      "source_record_id": "rob-train-001",
+      "source_record_ids": [
+        "rob-train-001"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "448cd0ad99986e047f4eb9872fd59145b0d528da9f2459fe152983668c27ced9",
+      "byte_length": 155,
+      "character_length": 155,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Travel Policy FY2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_trunc_payload": {
+      "document_id": "doc_rob_tr_trunc_payload",
+      "chunk_id": "doc_rob_tr_trunc_payload_c0000",
+      "source_record_id": "rob-train-011",
+      "source_record_ids": [
+        "rob-train-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "bc670de3783020e1eb4399d0819079e3922326995652250d77d7e6ebef355d22",
+      "byte_length": 143,
+      "character_length": 143,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Critical Medication Storage Requirements"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_trunc_preamble": {
+      "document_id": "doc_rob_tr_trunc_preamble",
+      "chunk_id": "doc_rob_tr_trunc_preamble_c0000",
+      "source_record_id": "rob-train-011",
+      "source_record_ids": [
+        "rob-train-011"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "844bf02de53798c6144eb7ef7d43178b49b4ca3f0a6772c990d64fb3fdaded72",
+      "byte_length": 565,
+      "character_length": 565,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Medical Facility Regulatory Background Vol 1"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_rob_tr_unit_01": {
+      "document_id": "doc_rob_tr_unit_01",
+      "chunk_id": "doc_rob_tr_unit_01_c0000",
+      "source_record_id": "rob-train-006",
+      "source_record_ids": [
+        "rob-train-006"
+      ],
+      "source_dataset_path": "benchmark/robustness_benchmark_v1.json",
+      "text_sha256": "1f433e91f66481ffcc97cd1bb170db8630df1c5f6653f7dd5158ab40772bba6b",
+      "byte_length": 103,
+      "character_length": 103,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Gateway Network Interface Specification"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_sec_aws_iam_baseline": {
+      "document_id": "doc_sec_aws_iam_baseline",
+      "chunk_id": "doc_sec_aws_iam_baseline_c0000",
+      "source_record_id": "ef2-sec-004",
+      "source_record_ids": [
+        "ef2-sec-004",
+        "ef2-sec-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "8f4ed9ac4785dd22865ada9690572e47ad2bced94c9b20cdf40f656aa1725d0c",
+      "byte_length": 208,
+      "character_length": 208,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "AWS IAM Architecture Baseline"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_sec_kms_policy": {
+      "document_id": "doc_sec_kms_policy",
+      "chunk_id": "doc_sec_kms_policy_c0000",
+      "source_record_id": "ef2-sec-008",
+      "source_record_ids": [
+        "ef2-sec-008",
+        "ef2-sec-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "928152d8e97a820538bb8906941901adea174cd64ad7c092adfd16b5728dafb4",
+      "byte_length": 120,
+      "character_length": 120,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Key Management Specification"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_sec_password_standard": {
+      "document_id": "doc_sec_password_standard",
+      "chunk_id": "doc_sec_password_standard_c0000",
+      "source_record_id": "ef2-sec-001",
+      "source_record_ids": [
+        "ef2-sec-001",
+        "ef2-sec-002",
+        "ef2-sec-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "b1d2b4c7f25e6b7c95f2a7379bb329981ac388ad538b935eb7310707031069a0",
+      "byte_length": 214,
+      "character_length": 214,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Identity & Access Credential Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_sec_tls_config": {
+      "document_id": "doc_sec_tls_config",
+      "chunk_id": "doc_sec_tls_config_c0000",
+      "source_record_id": "ef2-sec-008",
+      "source_record_ids": [
+        "ef2-sec-008",
+        "ef2-sec-009"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "8b011004bfecd067501e73f04f3c7e92e250e6f74431d21dcc378c48a1d80952",
+      "byte_length": 105,
+      "character_length": 105,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Transport Security Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_sec_vpc_firewall": {
+      "document_id": "doc_sec_vpc_firewall",
+      "chunk_id": "doc_sec_vpc_firewall_c0000",
+      "source_record_id": "ef2-sec-006",
+      "source_record_ids": [
+        "ef2-sec-006",
+        "ef2-sec-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "77389e351711b4b529ebc73a5f12352dd7e3a5c7562617ee7df7aea1ce65aeb7",
+      "byte_length": 203,
+      "character_length": 203,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "VPC Perimeter Defense Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_tech_kafka_messaging": {
+      "document_id": "doc_tech_kafka_messaging",
+      "chunk_id": "doc_tech_kafka_messaging_c0000",
+      "source_record_id": "ef2-tech-004",
+      "source_record_ids": [
+        "ef2-tech-004",
+        "ef2-tech-005"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "691e1c74e8b43bab6e1fd2e6b12916dcc7876e85729feb32d0bf18c607798ca1",
+      "byte_length": 175,
+      "character_length": 175,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Apache Kafka Streaming Specifications"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_tech_postgres_isolation": {
+      "document_id": "doc_tech_postgres_isolation",
+      "chunk_id": "doc_tech_postgres_isolation_c0000",
+      "source_record_id": "ef2-tech-001",
+      "source_record_ids": [
+        "ef2-tech-001",
+        "ef2-tech-002",
+        "ef2-tech-003"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "de3cf41dc9c80cf095bad02a0c518e2c4c304c1cf3b938b82327ce293a91e56c",
+      "byte_length": 257,
+      "character_length": 257,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "PostgreSQL Concurrency Control Architecture"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_tech_redis_memory": {
+      "document_id": "doc_tech_redis_memory",
+      "chunk_id": "doc_tech_redis_memory_c0000",
+      "source_record_id": "ef2-tech-006",
+      "source_record_ids": [
+        "ef2-tech-006",
+        "ef2-tech-007"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "3231fbe6e9243b0518fd32630cdfad5338194dca7ebef40aa68358120c189af8",
+      "byte_length": 155,
+      "character_length": 155,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Redis Memory Optimization Guide"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_tech_storage_perf": {
+      "document_id": "doc_tech_storage_perf",
+      "chunk_id": "doc_tech_storage_perf_c0000",
+      "source_record_id": "ef2-tech-008",
+      "source_record_ids": [
+        "ef2-tech-008",
+        "ef2-tech-009"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "d835ab68fbbefecc3649dc496e3b8b65f9e16c4033d39732a0195a73b968e5ef",
+      "byte_length": 106,
+      "character_length": 106,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cloud Object Store Performance SLA"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_tech_storage_security": {
+      "document_id": "doc_tech_storage_security",
+      "chunk_id": "doc_tech_storage_security_c0000",
+      "source_record_id": "ef2-tech-008",
+      "source_record_ids": [
+        "ef2-tech-008",
+        "ef2-tech-010"
+      ],
+      "source_dataset_path": "benchmark/benchmark_dataset_v1.json",
+      "text_sha256": "d755f5029952eaced7c4de264ed2a4d7bdf9403f935060c54b262b4e2349a892",
+      "byte_length": 116,
+      "character_length": 116,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Cloud Object Store Security Whitepaper"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_db_conn_a": {
+      "document_id": "doc_test_db_conn_a",
+      "chunk_id": "doc_test_db_conn_a_c0000",
+      "source_record_id": "me-030",
+      "source_record_ids": [
+        "me-030"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "dddda024074cce9f471893351021a417086ec3660f3de424a2dfcba76885a467",
+      "byte_length": 70,
+      "character_length": 70,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Connection Pooling Reference"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_db_conn_b": {
+      "document_id": "doc_test_db_conn_b",
+      "chunk_id": "doc_test_db_conn_b_c0000",
+      "source_record_id": "me-030",
+      "source_record_ids": [
+        "me-030"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "0485e5527f5b2f3f69a5db3889676513a31068453d8295e89eb6faba26fe58df",
+      "byte_length": 91,
+      "character_length": 91,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "High Concurrency Governor Settings"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_fin_dinner_01": {
+      "document_id": "doc_test_fin_dinner_01",
+      "chunk_id": "doc_test_fin_dinner_01_c0000",
+      "source_record_id": "me-026",
+      "source_record_ids": [
+        "me-026"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "8f2a04df19f97de78990860eb3fed91e2176e05eca56edd31c1bb6b19b7043ec",
+      "byte_length": 83,
+      "character_length": 83,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Client Entertainment Spending Cap"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_fin_dinner_02": {
+      "document_id": "doc_test_fin_dinner_02",
+      "chunk_id": "doc_test_fin_dinner_02_c0000",
+      "source_record_id": "me-026",
+      "source_record_ids": [
+        "me-026"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "16db8f98139c3a6c4eda540350d199fb44821fdf48f18d9735ebb1b4e6797a24",
+      "byte_length": 103,
+      "character_length": 103,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Attendee Documentation Submission"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_hr_review_01": {
+      "document_id": "doc_test_hr_review_01",
+      "chunk_id": "doc_test_hr_review_01_c0000",
+      "source_record_id": "me-025",
+      "source_record_ids": [
+        "me-025"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "7b05a2d4dff0cc107cd50a0448985fd4559c88cc792426b64b9e4fb2e1647b9e",
+      "byte_length": 95,
+      "character_length": 95,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Performance Evaluation Timetable"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_hr_volunteer": {
+      "document_id": "doc_test_hr_volunteer",
+      "chunk_id": "doc_test_hr_volunteer_c0000",
+      "source_record_id": "me-032",
+      "source_record_ids": [
+        "me-032"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "b2e222d6c5f3e4cd7001304ca82466f64cd1bdfd76cd75655b4e44198496ca2a",
+      "byte_length": 106,
+      "character_length": 106,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Social Responsibility Leave"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_med_egfr_01": {
+      "document_id": "doc_test_med_egfr_01",
+      "chunk_id": "doc_test_med_egfr_01_c0000",
+      "source_record_id": "me-028",
+      "source_record_ids": [
+        "me-028"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "fe581c323db186d8e3f92f7bd0a7251bb778794704d6a2dcaa2837e5e8c0b218",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Renal Function Contrast Screening"
+      },
+      "duplicate_content_group": "dup_group_fe581c323db1"
+    },
+    "doc_test_med_egfr_01_dup": {
+      "document_id": "doc_test_med_egfr_01_dup",
+      "chunk_id": "doc_test_med_egfr_01_dup_c0000",
+      "source_record_id": "me-028",
+      "source_record_ids": [
+        "me-028"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "fe581c323db186d8e3f92f7bd0a7251bb778794704d6a2dcaa2837e5e8c0b218",
+      "byte_length": 99,
+      "character_length": 99,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Renal Function Contrast Screening Mirror"
+      },
+      "duplicate_content_group": "dup_group_fe581c323db1"
+    },
+    "doc_test_med_ors_a": {
+      "document_id": "doc_test_med_ors_a",
+      "chunk_id": "doc_test_med_ors_a_c0000",
+      "source_record_id": "me-033",
+      "source_record_ids": [
+        "me-033"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "3c19cb91e2ad85bea48a39ef11c3d7bf8f0a80e70fea1fa71031ac15119857e0",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Oral Rehydration Formulation"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_med_ors_b": {
+      "document_id": "doc_test_med_ors_b",
+      "chunk_id": "doc_test_med_ors_b_c0000",
+      "source_record_id": "me-033",
+      "source_record_ids": [
+        "me-033"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "afd35ce6a6028548cb8c63f2009bc41bafe57a52a74664f1151a6dd91cfe905c",
+      "byte_length": 129,
+      "character_length": 129,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Pediatric Gastroenteritis Warnings"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_pg_wal_01": {
+      "document_id": "doc_test_pg_wal_01",
+      "chunk_id": "doc_test_pg_wal_01_c0000",
+      "source_record_id": "me-024",
+      "source_record_ids": [
+        "me-024"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "adc536c8db3a57d2aaef8a8930f2b7ade5a867ba0e3e15da39d3798c2e98fe74",
+      "byte_length": 83,
+      "character_length": 83,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "PostgreSQL WAL Default Sizing"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_poe_01": {
+      "document_id": "doc_test_poe_01",
+      "chunk_id": "doc_test_poe_01_c0000",
+      "source_record_id": "me-023",
+      "source_record_ids": [
+        "me-023"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "992e112dc75335c4e69cc3bce787e391188c397ad6671f0eb8d570b563f96107",
+      "byte_length": 84,
+      "character_length": 84,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "VoIP Phone Hardware Datasheet"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_prod_nvme_a": {
+      "document_id": "doc_test_prod_nvme_a",
+      "chunk_id": "doc_test_prod_nvme_a_c0000",
+      "source_record_id": "me-029",
+      "source_record_ids": [
+        "me-029"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "3f49541319db75e8cd852584bf9ed393baa345182083f293857b454e2d6a6ab7",
+      "byte_length": 80,
+      "character_length": 80,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Storage Array Enclosure Datasheet"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_prod_nvme_b": {
+      "document_id": "doc_test_prod_nvme_b",
+      "chunk_id": "doc_test_prod_nvme_b_c0000",
+      "source_record_id": "me-029",
+      "source_record_ids": [
+        "me-029"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "417eb817c4ecf1ae9d82c73bc25799f4b301a5c1a8700f959358ce0f68659b71",
+      "byte_length": 91,
+      "character_length": 91,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Chassis Drive Bay Specifications"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_badge": {
+      "document_id": "doc_test_sec_badge",
+      "chunk_id": "doc_test_sec_badge_c0000",
+      "source_record_id": "me-031",
+      "source_record_ids": [
+        "me-031"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "2e0348d90ff1e3c1259ca88e7dcdedab31910f692d5581eca13422db922c6f35",
+      "byte_length": 78,
+      "character_length": 78,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Facility Badge Protocols"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_root_01": {
+      "document_id": "doc_test_sec_root_01",
+      "chunk_id": "doc_test_sec_root_01_c0000",
+      "source_record_id": "me-027",
+      "source_record_ids": [
+        "me-027"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "93bde9eddbd7964446cfc9024f2fdf0f7bb541d1b3ad624e221dd43cde1af249",
+      "byte_length": 79,
+      "character_length": 79,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Root Account Hardware Tokens"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_root_02": {
+      "document_id": "doc_test_sec_root_02",
+      "chunk_id": "doc_test_sec_root_02_c0000",
+      "source_record_id": "me-027",
+      "source_record_ids": [
+        "me-027"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ad2f229b477cbc2f7cecca970b37c1749c173c22d371d1176366e2aa6866f085",
+      "byte_length": 82,
+      "character_length": 82,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Dual Custody Credential Storage"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_root_03": {
+      "document_id": "doc_test_sec_root_03",
+      "chunk_id": "doc_test_sec_root_03_c0000",
+      "source_record_id": "me-027",
+      "source_record_ids": [
+        "me-027"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "a50f1640278012cad7b3556f6d44a59f020403d4a3098fa5183967a1426cd421",
+      "byte_length": 71,
+      "character_length": 71,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Root Login Security Alerts"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_tls": {
+      "document_id": "doc_test_sec_tls",
+      "chunk_id": "doc_test_sec_tls_c0000",
+      "source_record_id": "me-031",
+      "source_record_ids": [
+        "me-031"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "23e8c73d210300acdace1e494dbdbb631a37c74984100ab5cb9c15d2925b308d",
+      "byte_length": 66,
+      "character_length": 66,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "API Encryption Standards"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_test_sec_trash": {
+      "document_id": "doc_test_sec_trash",
+      "chunk_id": "doc_test_sec_trash_c0000",
+      "source_record_id": "me-031",
+      "source_record_ids": [
+        "me-031"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "8a7d76a12e32e4f264111a1351f701cff3f7247aa76bff6189127ae076c597a2",
+      "byte_length": 68,
+      "character_length": 68,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Server Room Janitorial Guidelines"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_cafeteria": {
+      "document_id": "doc_train_cafeteria",
+      "chunk_id": "doc_train_cafeteria_c0000",
+      "source_record_id": "me-009",
+      "source_record_ids": [
+        "me-009"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "f6303cfd0b208597e2ef332ba3d4093b393564d0dc80e4adc49e82a172a85d57",
+      "byte_length": 71,
+      "character_length": 71,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Corporate Cafeteria Schedule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_cam_ip": {
+      "document_id": "doc_train_cam_ip",
+      "chunk_id": "doc_train_cam_ip_c0000",
+      "source_record_id": "me-010",
+      "source_record_ids": [
+        "me-010"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ee86364966e7eacf9ceb1427b91e53c88db8bf2e57773fc2a6e00907bbaae9f5",
+      "byte_length": 85,
+      "character_length": 85,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Security Camera Ingress Protection"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_fin_01": {
+      "document_id": "doc_train_fin_01",
+      "chunk_id": "doc_train_fin_01_c0000",
+      "source_record_id": "me-002",
+      "source_record_ids": [
+        "me-002"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "0c5d210b7c8e5d56f688c3dd82f6c14194ab251ff5d5c5215805e587191b7d21",
+      "byte_length": 86,
+      "character_length": 86,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Domestic Travel Per Diem Schedule"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_fin_hotel": {
+      "document_id": "doc_train_fin_hotel",
+      "chunk_id": "doc_train_fin_hotel_c0000",
+      "source_record_id": "me-009",
+      "source_record_ids": [
+        "me-009"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "5aa014cd3c87e7d93fa4b1c75e1cc24825a724bf6409a3caed68b592f608812f",
+      "byte_length": 109,
+      "character_length": 109,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Executive Travel Policy"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_hr_01": {
+      "document_id": "doc_train_hr_01",
+      "chunk_id": "doc_train_hr_01_c0000",
+      "source_record_id": "me-001",
+      "source_record_ids": [
+        "me-001"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "d7d978ccf5acac2ef5de42bd83ee24e9d55b9bfb9c8f9e88048cc1b54d6c5755",
+      "byte_length": 87,
+      "character_length": 87,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Bereavement Leave Standard"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_hr_accrual_a": {
+      "document_id": "doc_train_hr_accrual_a",
+      "chunk_id": "doc_train_hr_accrual_a_c0000",
+      "source_record_id": "me-007",
+      "source_record_ids": [
+        "me-007"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "ffbb9d34fecee960028c81d715c8a1bdb148d329ff4b71e0759f330641f23b10",
+      "byte_length": 97,
+      "character_length": 97,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Monthly Accrual Table"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_hr_accrual_b": {
+      "document_id": "doc_train_hr_accrual_b",
+      "chunk_id": "doc_train_hr_accrual_b_c0000",
+      "source_record_id": "me-007",
+      "source_record_ids": [
+        "me-007"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "b87c21a299ccbc4d24db1e53828f9ae7e5f8037fac3f9a9d4c745b2eaace196d",
+      "byte_length": 90,
+      "character_length": 90,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Annual Vacation Summary"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_med_01": {
+      "document_id": "doc_train_med_01",
+      "chunk_id": "doc_train_med_01_c0000",
+      "source_record_id": "me-003",
+      "source_record_ids": [
+        "me-003"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "bb7541939d90d93313a34b962b75923de13dde15333d4103bdd1fb57caec1d39",
+      "byte_length": 78,
+      "character_length": 78,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Fasting Glucose Reference Range"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_pg_repl_a": {
+      "document_id": "doc_train_pg_repl_a",
+      "chunk_id": "doc_train_pg_repl_a_c0000",
+      "source_record_id": "me-011",
+      "source_record_ids": [
+        "me-011"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "d59974278dd0c7537dce145232073bb049af7da650cf0ba7b465dd24b991d188",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "PostgreSQL Streaming Replication"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_pg_repl_b": {
+      "document_id": "doc_train_pg_repl_b",
+      "chunk_id": "doc_train_pg_repl_b_c0000",
+      "source_record_id": "me-011",
+      "source_record_ids": [
+        "me-011"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "cfaa12e1017150c3eb671e86ca8c557360955dd0e62b598977413f3a5016a6b7",
+      "byte_length": 83,
+      "character_length": 83,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Read-Only Standby Restrictions"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_prod_01": {
+      "document_id": "doc_train_prod_01",
+      "chunk_id": "doc_train_prod_01_c0000",
+      "source_record_id": "me-006",
+      "source_record_ids": [
+        "me-006"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "302146ff469c73354199d3df0ad1976396b72175551b797a7e18d977b163fcda",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Server Power Architecture"
+      },
+      "duplicate_content_group": "dup_group_302146ff469c"
+    },
+    "doc_train_prod_01_dup": {
+      "document_id": "doc_train_prod_01_dup",
+      "chunk_id": "doc_train_prod_01_dup_c0000",
+      "source_record_id": "me-006",
+      "source_record_ids": [
+        "me-006"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "302146ff469c73354199d3df0ad1976396b72175551b797a7e18d977b163fcda",
+      "byte_length": 93,
+      "character_length": 93,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Server Power Architecture Copy"
+      },
+      "duplicate_content_group": "dup_group_302146ff469c"
+    },
+    "doc_train_sec_01": {
+      "document_id": "doc_train_sec_01",
+      "chunk_id": "doc_train_sec_01_c0000",
+      "source_record_id": "me-004",
+      "source_record_ids": [
+        "me-004"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "0725bc20c44f9ba46db62f137db261e6cefa9f602a9701155de393496d9d1d9e",
+      "byte_length": 92,
+      "character_length": 92,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Database Credential Hygiene"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_sec_02": {
+      "document_id": "doc_train_sec_02",
+      "chunk_id": "doc_train_sec_02_c0000",
+      "source_record_id": "me-004",
+      "source_record_ids": [
+        "me-004"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "2593d3221d5e603fe7fef3e57f25515dd5b459b77a779a89adf874b7e3b28f77",
+      "byte_length": 108,
+      "character_length": 108,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Security Log Auditing Standards"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_sec_conf_a": {
+      "document_id": "doc_train_sec_conf_a",
+      "chunk_id": "doc_train_sec_conf_a_c0000",
+      "source_record_id": "me-008",
+      "source_record_ids": [
+        "me-008"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "38db28f3094e836790477ed5f255584febe7ffbdec03c528c6515bd902c3f25a",
+      "byte_length": 113,
+      "character_length": 113,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Contractor Onboarding Guidelines 2025"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_sec_conf_b": {
+      "document_id": "doc_train_sec_conf_b",
+      "chunk_id": "doc_train_sec_conf_b_c0000",
+      "source_record_id": "me-008",
+      "source_record_ids": [
+        "me-008"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "6b57c4a1877df8b33313d93223057946c4d0b2fbc854134d906cdff6a4fd4c77",
+      "byte_length": 126,
+      "character_length": 126,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Zero Trust Security Standard 2026"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_supplies": {
+      "document_id": "doc_train_supplies",
+      "chunk_id": "doc_train_supplies_c0000",
+      "source_record_id": "me-009",
+      "source_record_ids": [
+        "me-009"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "d79957695a5fb72e092b87e264f7ec5a543f4e8f924413aad4a24fab87ab64c0",
+      "byte_length": 90,
+      "character_length": 90,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Office Supply Ordering"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_tech_01": {
+      "document_id": "doc_train_tech_01",
+      "chunk_id": "doc_train_tech_01_c0000",
+      "source_record_id": "me-005",
+      "source_record_ids": [
+        "me-005"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "b2decac3635c2b6bfe4533b6c99373a9f3c478a159171306ad036ea26951be0b",
+      "byte_length": 73,
+      "character_length": 73,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "WAL Storage Configuration"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_tech_02": {
+      "document_id": "doc_train_tech_02",
+      "chunk_id": "doc_train_tech_02_c0000",
+      "source_record_id": "me-005",
+      "source_record_ids": [
+        "me-005"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "770b65cd0496f28c9eaa4ea9f2a0b361f629d1447ab6dbd4ed46b0bde378ccc8",
+      "byte_length": 92,
+      "character_length": 92,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "WAL Compression Pipeline"
+      },
+      "duplicate_content_group": null
+    },
+    "doc_train_tech_03": {
+      "document_id": "doc_train_tech_03",
+      "chunk_id": "doc_train_tech_03_c0000",
+      "source_record_id": "me-005",
+      "source_record_ids": [
+        "me-005"
+      ],
+      "source_dataset_path": "benchmark/multi_evidence_benchmark_v1.json",
+      "text_sha256": "d16742dd658fff890f85fb67d79f945c78fd9550fc31bd8b2ca7478a189f2344",
+      "byte_length": 110,
+      "character_length": 110,
+      "source_type": "embedded_policy_excerpt",
+      "is_excerpt": true,
+      "effective_date": null,
+      "source_url": null,
+      "original_metadata": {
+        "title": "Disaster Recovery Replication"
+      },
+      "duplicate_content_group": null
+    }
+  }
+}
