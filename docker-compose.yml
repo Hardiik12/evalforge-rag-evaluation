@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data/rag_eval.db
+      UPLOAD_DIR: /app/data/uploads
+    volumes:
+      - rag_eval_data:/app/data
+volumes:
+  rag_eval_data:
