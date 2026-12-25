@@ -96,6 +96,58 @@ def test_protected_routes_accept_valid_service_token():
         assert resp2.status_code == 200
 
 
+def test_dual_and_conflicting_authentication_headers():
+    """Verify matching dual headers succeed while conflicting, malformed, or blank headers return 401."""
+    with TestClient(app) as client:
+        # Matching dual headers succeed
+        resp_match = client.get(
+            "/api/v1/documents/",
+            headers={
+                "X-EvalForge-Service-Token": settings.service_token,
+                "Authorization": f"Bearer {settings.service_token}",
+            },
+        )
+        assert resp_match.status_code == 200
+
+        # Conflicting dual headers (valid custom header + wrong Bearer token) must fail 401
+        resp_conflict = client.get(
+            "/api/v1/documents/",
+            headers={
+                "X-EvalForge-Service-Token": settings.service_token,
+                "Authorization": "Bearer different_invalid_token",
+            },
+        )
+        assert resp_conflict.status_code == 401
+        assert "conflicting" in resp_conflict.json()["detail"].lower()
+
+        # Valid custom header + malformed Authorization header must fail 401
+        resp_malformed = client.get(
+            "/api/v1/documents/",
+            headers={
+                "X-EvalForge-Service-Token": settings.service_token,
+                "Authorization": "Basic dXNlcjpwYXNz",
+            },
+        )
+        assert resp_malformed.status_code == 401
+
+        # Blank X-EvalForge-Service-Token must fail 401 even if Bearer is valid
+        resp_blank = client.get(
+            "/api/v1/documents/",
+            headers={
+                "X-EvalForge-Service-Token": "   ",
+                "Authorization": f"Bearer {settings.service_token}",
+            },
+        )
+        assert resp_blank.status_code == 401
+
+        # Bearer with empty token
+        resp_empty_bearer = client.get(
+            "/api/v1/documents/",
+            headers={"Authorization": "Bearer   "},
+        )
+        assert resp_empty_bearer.status_code == 401
+
+
 def test_fail_closed_when_token_unset(monkeypatch):
     """Verify verify_service_token fails closed with 500 when service token is unset or empty."""
     from unittest.mock import MagicMock

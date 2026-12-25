@@ -30,24 +30,50 @@ async def verify_service_token(
         )
 
     provided_token: str | None = None
-    if x_evalforge_service_token is not None:
+    if isinstance(x_evalforge_service_token, str):
         token_candidate = x_evalforge_service_token.strip()
-        if token_candidate:
-            provided_token = token_candidate
+        if not token_candidate:
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Authentication failed: empty X-EvalForge-Service-Token header",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+        provided_token = token_candidate
 
-    if provided_token is None and authorization is not None:
+    bearer_token: str | None = None
+    if isinstance(authorization, str):
         parts = authorization.strip().split()
         if len(parts) == 2 and parts[0].lower() == "bearer":
             bearer_candidate = parts[1].strip()
-            if bearer_candidate:
-                provided_token = bearer_candidate
-        else:
-            # Malformed Authorization header
+            if not bearer_candidate:
+                raise HTTPException(
+                    status_code=status.HTTP_401_UNAUTHORIZED,
+                    detail="Authentication failed: malformed Authorization header, expected 'Bearer <token>'",
+                    headers={"WWW-Authenticate": "Bearer"},
+                )
+            bearer_token = bearer_candidate
+        elif provided_token is None:
             raise HTTPException(
                 status_code=status.HTTP_401_UNAUTHORIZED,
                 detail="Authentication failed: malformed Authorization header, expected 'Bearer <token>'",
                 headers={"WWW-Authenticate": "Bearer"},
             )
+        else:
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Authentication failed: conflicting or malformed Authorization header",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+
+    if provided_token is not None and bearer_token is not None:
+        if not secrets.compare_digest(provided_token, bearer_token):
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Authentication failed: conflicting authentication headers",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+    elif provided_token is None:
+        provided_token = bearer_token
 
     if not provided_token:
         raise HTTPException(
